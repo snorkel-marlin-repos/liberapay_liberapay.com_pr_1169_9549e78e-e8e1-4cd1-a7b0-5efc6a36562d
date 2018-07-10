@@ -1,0 +1,28 @@
+from liberapay.utils import get_participant
+
+[---]
+
+if not user.is_admin:
+    raise response.error(403)
+
+participant = get_participant(state, restrict=True)
+accounts = participant.get_accounts_elsewhere()
+i = 0
+errors = []
+for account in accounts.values():
+    try:
+        account.refresh_user_info()
+    except Exception as e:
+        errors.append(str(e))
+        continue
+    i += 1
+
+[---] text/plain
+Updated {{i}} accounts.
+
+% if errors
+Errors:
+% for msg in errors
+- {{ msg }}
+% endfor
+% endif

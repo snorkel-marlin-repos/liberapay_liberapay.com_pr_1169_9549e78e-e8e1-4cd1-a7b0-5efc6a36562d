@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /log-in?back_to=*
+Disallow: /sign-in?back_to=*
+Disallow: /*.json
+Disallow: /*/income/
+Disallow: /*?page=*

@@ -1,0 +1,59 @@
+from liberapay.utils import get_int, get_participant
+
+get_unread = lambda notifs: [n for n in notifs if n['is_new']]
+
+[---]
+
+request.allow('GET', 'POST')
+
+participant = get_participant(state, restrict=True)
+
+if request.method == 'POST':
+    body = request.body
+    if body.get('mark_all_as_read') == 'true':
+        until = get_int(body, 'until', 0)
+        participant.mark_notifications_as_read(until=until)
+    else:
+        participant.remove_notification(body['remove'])
+    response.redirect(request.line.uri)
+
+# The notifications use inline styles, tell the browser to accept them
+csp = response.headers[b'Content-Security-Policy']
+csp = csp.allow(b'style-src', b"'unsafe-inline'")
+response.headers[b'Content-Security-Policy'] = csp
+
+# NOTE: don't factor the render_notifications() call here, it'll break escaping
+
+[---] application/json via json_dump
+participant.render_notifications(state)
+
+[---] text/html
+% extends "templates/base.html"
+
+% block content
+<form action="" method="POST">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}" />
+    % set notifs = participant.render_notifications(state)
+    % set unread_notifications = get_unread(notifs)
+    % if len(unread_notifications) > 0
+        <input type="hidden" name="until" value="{{ unread_notifications[0].id }}" />
+    % endif
+    <button class="btn btn-primary" name="mark_all_as_read" value="true"
+        {{ 'disabled' if not unread_notifications }}>{{
+        _("Mark all notifications as read")
+    }}</button><br>
+    <br>
+    % for notif in notifs
+        <div class="alert alert-{{ notif.type }} {{ 'alert-read' if not notif.is_new else '' }}">
+            <h3 class="alert-header">
+                <span class="title">{{ notif.subject|safe }}</span>
+                <small>{{ format_datetime(notif.ts) if notif.ts }}</small>
+                <button class="close" name="remove" value="{{ notif.id }}">&times;</button>
+            </h3>
+            {{ notif.html|safe }}
+        </div>
+    % else
+        <p>{{ _("No notifications to show.") }}</p>
+    % endfor
+</form>
+% endblock

@@ -1,0 +1,4112 @@
+
+msgid ""
+msgstr ""
+"Language-Team: Finnish "
+"<https://hosted.weblate.org/projects/liberapay/core/fi/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.6.0\n"
+
+#, python-brace-format
+msgid "The {language} translation of this page is not yet complete."
+msgstr "Tämä sivu ei ole kokonaan käännetty suomeksi."
+
+msgid "Greetings,"
+msgstr "Hei,"
+
+msgid "Something not right? Reply to this email for help."
+msgstr "Onko jossain ongelmia? Voit vastata tähän sähköpostiin kysyäksesi ohjeita."
+
+msgid "Change your email settings"
+msgstr "Muuta sähköpostiasetuksia"
+
+msgid "Someone wants to donate to you on Liberapay"
+msgstr "Joku haluaa lahjoittaa sinulle Liberapay-palvelussa"
+
+msgid "Someone wants to donate to you on Liberapay, but you need to fill out the identity form before we can legally start to collect money for you."
+msgstr "Joku haluaa lahjoittaa sinulle Liberapay-palvelussa, mutta sinun täytyy täyttä henkilöllisyyslomake, ennen kuin voimme lain mukaan alkaa kerätä sinulle rahaa."
+
+msgid "Fill identity form"
+msgstr "Täytä henkilöllisyyslomake"
+
+msgid "If you do not wish to receive donations on Liberapay, you can reject them by editing your profile accordingly."
+msgstr "Jos et halua vastaanottaa lahjoituksia Liberapay-palvelussa, voit hylätä ne muokkaamalla profiiliasi vastaavasti."
+
+msgid "Edit your profile"
+msgstr "Muokkaa profiiliasi"
+
+#, python-brace-format
+msgid "You have received approximately {0} this week"
+msgstr "Olet saanut tällä viikolla noin {0}"
+
+#, python-brace-format
+msgid "You have received {0} this week"
+msgstr "Olet saanut tällä viikolla {0}"
+
+#, python-brace-format
+msgid "{0} was given to you personally."
+msgstr "Olet saanut {0} henkilökohtaisia lahjoituksia."
+
+msgid "You are not a member of any team, so you haven't received any money for participation in teams."
+msgstr "Et ole minkään ryhmän jäsen, joten et ole saanut rahaa ryhmiin osallistumisista."
+
+#, python-brace-format
+msgid "No money was given to you for your role in the {0} team."
+msgid_plural "No money was given to you for your roles in the {n} teams you are a member of."
+msgstr[0] "Et ole saanut rahaa liittyen rooliisi {0} ryhmässä."
+msgstr[1] "Et ole saanut rahaa liittyen rooleihisi {n} ryhmässä."
+
+#, python-brace-format
+msgid "{0} was given to you for your role in the {1} team."
+msgstr "Olet saanut {0} roolistasi ryhmässä {1}."
+
+#, python-brace-format
+msgid "{0} was given to you for your roles in the following teams:"
+msgstr "Olet saanut {0} rooleistasi seuraavissa ryhmissä:"
+
+#, python-brace-format
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#, python-brace-format
+msgid "You now have {0} in your wallet."
+msgstr "Lompakossasi on nyt {0}."
+
+msgid "See your account's transaction logs"
+msgstr "Tarkastele tilisi tapahtumia"
+
+#, python-brace-format
+msgid "- {0}: {1}"
+msgstr "- {0}: {1}"
+
+#, python-brace-format
+msgid "Your invoice to {0} has been accepted - Liberapay"
+msgstr "Laskusi (vastaanottaja: {0}) on hyväksytty ­– Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been accepted."
+msgstr "{amount} maksupyyntösi (maksaja: {addressee_name}) on hyväksytty."
+
+#, python-brace-format
+msgid "Unfortunately the wallet of {0} does not contain enough money to pay you right now, but as soon as it does you will be paid automatically."
+msgstr "Valitettavasti lompakossa ”{0}” ei tällä hetkellä riitä kate maksuun, mutta saat maksun automaattisesti heti, kun kate riittää."
+
+msgid "View the invoice"
+msgstr "Näytä lasku"
+
+#, python-brace-format
+msgid "Your invoice to {0} has been accepted and paid - Liberapay"
+msgstr "Laskusi (vastaanottaja: {0}) on hyväksytty ja maksettu – Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been accepted, and the money has been transferred to your wallet."
+msgstr "{amount} maksupyyntösi (maksaja: {addressee_name}) on hyväksytty, ja raha on siirretty lompakkoosi."
+
+msgid "Withdraw the money"
+msgstr "Nosta rahat"
+
+msgid "However you cannot withdraw the money yet as it is still in quarantine."
+msgstr "Et voi kuitenkaan nostaa rahaa vielä, koska se on karanteenissa."
+
+#, python-brace-format
+msgid "Your invoice to {0} has been rejected - Liberapay"
+msgstr "Laskusi (kohde: {0}) on hylätty – Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been rejected."
+msgstr "{amount} maksupyyntösi (maksaja: {addressee_name}) on hylätty."
+
+#, python-brace-format
+msgid "Reason: “{0}”"
+msgstr "Syy: ”{0}”"
+
+msgid "Log in to Liberapay"
+msgstr "Kirjaudu Liberapay-palveluun"
+
+#, python-brace-format
+msgid "Someone (hopefully you) requested access to the {0} account on Liberapay."
+msgstr "Joku (toivottavasti sinä) on pyytänyt käyttöoikeuksia tiliin {0} Liberapay-palvelussa."
+
+msgid "Follow this link to proceed:"
+msgstr "Jatka klikkaamalla tätä linkkiä:"
+
+#, python-brace-format
+msgid "Please note that the link is only valid for {0}."
+msgstr "Huomioi, että tämä linkki toimii vain {0} ajan."
+
+msgid "It's time to top up your Liberapay wallet"
+msgstr "On aika panna rahaa Liberapay-lompakkoosi"
+
+#, python-brace-format
+msgid "You have {0} left in your Liberapay wallet, but you need at least {1} to cover your donations next week."
+msgstr "Liberapay-lompakossasi on jäljellä {0}, mutta seuraavan viikon lahjoituksiisi tarvitaan vähintään {1}."
+
+msgid "Add money"
+msgstr "Katteen lisäys"
+
+#, python-brace-format
+msgid "Invoice from {0} on Liberapay"
+msgstr "Lasku lähettäjältä {0} Liberapay-palvelussa"
+
+#, python-brace-format
+msgid "{sender_name} has submitted an invoice for a payment of {amount}."
+msgstr "{sender_name} on toimittanut laskun {amount} maksusta."
+
+#, python-brace-format
+msgid "Description: {0}"
+msgstr "Kuvaus: {0}"
+
+msgid "Unsubscribe"
+msgstr "Keskeytä tilaus"
+
+msgid "The password of your Liberapay account is weak"
+msgstr "Liberapay-tilisi salasana on heikko"
+
+msgid "We have detected that your password is a commonly used one. It appears many times in various leaked databases, which makes it very insecure."
+msgstr "Salasanasi on varsin yleinen. Se sijaitsee lukuisissa julki tulleissa salasanatietokannoissa, mikä tekee siitä turvattoman."
+
+msgid "We have detected that your password has been compromised: it appears in one or more public data leaks."
+msgstr "Salasanasi on turvaton. Se esiintyy monissa julki vuotaneissa salasanatietokannoissa."
+
+#, python-brace-format
+msgid "You should {link_start}change your password{link_end} now."
+msgstr "Sinun tulisi pikimmiten {link_start}vaihtaa salasanasi{link_end}."
+
+msgid "Bank wire to your Liberapay wallet"
+msgstr "Siirrä rahaa Liberapay-lompakkoosi pankkisiirrolla"
+
+#, python-brace-format
+msgid "We are ready to receive the funds. Please send exactly {0} to the following account using the reference code below so we'll know the money came from you:"
+msgstr "Olemme valmiita vastaanottamaan rahat. Lähetä tarkalleen {0} seuraavalle tilille käyttäen alla mainittua viitekoodia, jotta tiedämme, että raha tuli sinulta:"
+
+msgid "IBAN (International Bank Account Number)"
+msgstr "IBAN (Kansainvälinen pankkitilinumero)"
+
+msgid "BIC (Bank Identifier Code)"
+msgstr "BIC (Pankkitunnistekoodi)"
+
+msgid "Wire Reference Code"
+msgstr "Pankkisiirron viite (Wire Reference Code)"
+
+msgid "Destination Country"
+msgstr "Kohdemaa"
+
+msgid "Bank Account Owner Name"
+msgstr "Pankkitilin haltijan nimi"
+
+msgid "Bank Account Owner Address"
+msgstr "Pankkitilin haltijan osoite"
+
+msgid "The bank wire to your Liberapay wallet has expired"
+msgstr "Pankkisiirto Liberapay-lompakkoosi on vanhentunut"
+
+#, python-brace-format
+msgid "On {date} you declared that you were going to transfer {money_amount} from your bank account to your Liberapay wallet, but the money never arrived."
+msgstr "{date} ilmoitit, että aiot siirtää {money_amount} pankkitililtäsi Liberapay-lompakkoosi, mutta rahaa ei koskaan saapunut."
+
+msgid "If you forgot to do it you can initiate a new payment:"
+msgstr "Jos unohdit tehdä siirron, voit käynnistää uuden maksun:"
+
+msgid "Try again"
+msgstr "Yritä uudelleen"
+
+msgid "The bank wire to your Liberapay wallet has failed"
+msgstr "Pankkisiirto Liberapay-lompakkoosi on epäonnistunut"
+
+#, python-brace-format
+msgid "The attempt to transfer {0} from your bank account has failed with the following error message:"
+msgstr "Yritys siirtää {0} pankkitililtäsi epäonnistui. Virheilmoitus:"
+
+msgid "You can try again, possibly with another payment method, by clicking on the link below:"
+msgstr "Voit yrittää uudelleen – käyttäen mahdollisesti eri maksumenetelmää – klikkaamalla alla olevaa linkkiä:"
+
+msgid "The bank wire to your Liberapay wallet has succeeded"
+msgstr "Pankkisiirto Liberapay-lompakkoosi on onnistunut"
+
+#, python-brace-format
+msgid "We're happy to report that the transfer from your bank account has succeeded. Of the {0} that were sent, {1} went into your Liberapay wallet, and {2} were paid in fees."
+msgstr "Iloksemme voimme ilmoittaa, että siirto pankkitilitäsi on onnistunut. Lähetetty summa oli {0}. Tästä {1} meni Liberapay-lompakkoosi, ja {2} meni rahansiirtokuluihin."
+
+msgid "View receipt"
+msgstr "Näytä kuitti"
+
+msgid "The direct debit payment to your Liberapay wallet has failed"
+msgstr "Suoraveloitus Liberapay-lompakkoosi on epäonnistunut"
+
+msgid "The direct debit payment to your Liberapay wallet has succeeded"
+msgstr "Suoraveloitus Liberapay-lompakkoosi on onnistunut"
+
+#, python-brace-format
+msgid "{0} from {1} has joined Liberapay!"
+msgstr "{0}, maasta/paikasta/palvelusta {1}, liittyi Liberapay-palveluun!"
+
+#, python-brace-format
+msgid "Your pledge to give {0} every week to {1} will be turned into action now that they have joined Liberapay. Huzzah!"
+msgstr "Lupauksesi lahjoittaa {0} viikoittain kohteeseen {1} muuttuu toimenpiteeksi nyt kun tämä on liittynyt Liberapay-palveluun. Hurraa!"
+
+#, python-brace-format
+msgid "Follow this link to view {0}'s profile:"
+msgstr "Käyttäjän {0} profiilin näkee tästä linkistä:"
+
+msgid "A team you're a member of has been modified"
+msgstr "Ryhmää, jonka jäsen olet, on muokattu"
+
+#, python-brace-format
+msgid "The reference currency used by the team “{0}” has been changed from {1} to {2} by {3}."
+msgstr "Ryhmän ”{0}” viitevaluutta on vaihtunut. Vanha: {1}, uusi: {2}. Vaihtaja: {3}."
+
+msgid "You have been invited to join a team on Liberapay"
+msgstr "Sinut on kutsuttu liittymään ryhmään Liberapay-palvelussa"
+
+#, python-brace-format
+msgid "{0} has invited you to join the {1} team."
+msgstr "{0} on kutsunut sinut liittymään ryhmään {1}."
+
+msgid "See the team's profile"
+msgstr "Tarkastele ryhmän profiilia"
+
+msgid "Accept"
+msgstr "Hyväksy"
+
+msgid "Refuse"
+msgstr "Hylkää"
+
+msgid "A team you're a member of has been renamed"
+msgstr "Ryhmän, jonka jäsen olet, nimi on vaihdettu"
+
+#, python-brace-format
+msgid "The team “{0}” has been renamed to “{1}” by {2}."
+msgstr "Ryhmä ”{0}” on nyt nimeltään ”{1}”. Vaihtaja: {2}."
+
+msgid "Email address verification - Liberapay"
+msgstr "Sähköpostiosoitteen tarkistus – Liberapay"
+
+#, python-brace-format
+msgid "We've received a request to associate the email address {0} to the Liberapay account whose current address is {1}. Sound familiar?"
+msgstr "Olemme vastaanottaneet pyynnön liittää sähköpostiosoite {0} Liberapay-tiliin, jonka tämänhetkinen osoite on {1}. Kuulostaako tutulta?"
+
+#, python-brace-format
+msgid "A Liberapay account was created on {0} with the email address {1}. Was it you?"
+msgstr "Liberapay-tili luotiin {0} sähköpostiosoitteella {1}. Olitko se sinä?"
+
+msgid "Yes, proceed"
+msgstr "Kyllä, jatka"
+
+#, python-brace-format
+msgid "Please note that the verification code contained in this message is only valid for {time_interval}."
+msgstr "Huomioithan, että tässä viestissä oleva tarkistuskoodi toimii vain {time_interval} ajan."
+
+msgid "Follow this link to validate your email address:"
+msgstr "Klikkaa tätä linkkiä vahvistaaksesi sähköpostiosoitteesi toiminta:"
+
+#, python-brace-format
+msgid "Connecting {0} to {1} on Liberapay"
+msgstr "Yhdistetään {0} tiliin {1} Liberapay-palvelussa"
+
+#, python-brace-format
+msgid "We are connecting {0} to the {1} account on Liberapay. This is a notification sent to {2} because that is the primary email address we have on file."
+msgstr "Yhdistimme osoitteen {0} tiliin {1} Liberapay-palvelussa. Tämä tiedote on lähetetty osoitteeseen {2}, koska se on tiedossamme oleva kyseisen tilin pääsähköpostiosoite."
+
+msgid "Withdrawal initiated"
+msgstr "Nosto aloitettu"
+
+#, python-brace-format
+msgid "We have initiated a transfer of {0} from your Liberapay wallet to your bank account. Please note that it can take several business days for the transaction to complete."
+msgstr "Olemme käynnistäneet {0} siirron Liberapay-lompakostasi pankkitilillesi. Huomioithan, että toimenpiteessä voi kestää useita työpäiviä."
+
+msgid "Withdrawal failure"
+msgstr "Nosto epäonnistui"
+
+#, python-brace-format
+msgid "We tried to transfer {0} from your Liberapay wallet to your bank account, but the transfer failed with this message:"
+msgstr "Yritimme siirtää {0} Liberapay-lompakostasi pankkitilillesi, mutta siirto epäonnistui. Syy:"
+
+#, python-brace-format
+msgid "You can try again: {0}"
+msgstr "Voit yrittää uudelleen: {0}"
+
+msgid "Looks like you've found a bug! Sorry for the inconvenience, we'll get it fixed ASAP!"
+msgstr "Taisit löytää bugin! Pahoittelemme häiriötä. Korjaamme sen mahdollisimman pian!"
+
+#, python-brace-format
+msgid "The details of this error have been recorded. If you decide to contact us please include the following error identification code in your message: {0}."
+msgstr "Virheen tiedot on tallennettu. Jos haluat ottaa meihin yhteyttä, sisällytä viestissäsi tämä virhetunniste: {0}."
+
+msgid "When I receive money"
+msgstr "Kun rahaa saapuu"
+
+msgid "When there isn't enough money in my wallet to cover my donations"
+msgstr "Kun lompakossa ei riitä kate lahjoituksiin"
+
+msgid "When a transfer to my bank account is initiated"
+msgstr "Kun siirto pankkitilille on aloitettu"
+
+msgid "When a transfer to my bank account fails"
+msgstr "Kun siirto pankkitilille epäonnistuu"
+
+msgid "When someone I pledge to joins Liberapay"
+msgstr "Kun joku, jolle olen tehnyt lahjoituslupauksen, liittyy Liberapay-palveluun"
+
+msgid "When someone invites me to join a team"
+msgstr "Kun joku kutsuu liittymään ryhmään"
+
+msgid "When a bank wire transfer to my Liberapay wallet fails"
+msgstr "Kun pankkisiirto Liberapay-lompakkoon epäonnistuu"
+
+msgid "When a bank wire transfer to my Liberapay wallet succeeds"
+msgstr "Kun pankkisiirto Liberapay-lompakkoon onnistuu"
+
+msgid "When a bank wire transfer to my Liberapay wallet expires"
+msgstr "Kun pankkisiirto Liberapay-lompakkoon vanhenee"
+
+msgid "When a direct debit from my bank account fails"
+msgstr "Kun suoraveloitus pankkitililtä epäonnistuu"
+
+msgid "When a direct debit from my bank account succeeds"
+msgstr "Kun suoraveloitus pankkitililtä onnistuu"
+
+msgid "Expense Report"
+msgstr "Kustannusraportti"
+
+msgid "Draft"
+msgstr "Luonnos"
+
+msgid "Sent (awaiting approval)"
+msgstr "Lähetetty (odottaa hyväksyntää)"
+
+msgid "Retracted"
+msgstr "Peruttu"
+
+msgid "Accepted (awaiting payment)"
+msgstr "Hyväksytty (odottaa maksua)"
+
+msgid "Paid"
+msgstr "Maksettu"
+
+msgid "Rejected"
+msgstr "Hylätty"
+
+msgid "Individual"
+msgstr "Yksityinen"
+
+msgid "Organization"
+msgstr "Järjestö"
+
+msgid "Team"
+msgstr "Ryhmä"
+
+msgid "Direct Debit"
+msgstr "Suoraveloitus"
+
+msgid "Bank Wire"
+msgstr "Pankkisiirto"
+
+msgid "Credit Card"
+msgstr "Luottokortti"
+
+msgid "Hide total giving from others."
+msgstr "Piilota annettujen lahjoitusten summa muilta."
+
+msgid "Hide total receiving from others."
+msgstr "Piilota vastaanotettujen lahjoitusten summa muilta."
+
+msgid "Hide this profile from search results on Liberapay."
+msgstr "Piilota tämä profiili Liberapay-palvelun hakutuloksista."
+
+msgid "Tell web search engines not to index this profile."
+msgstr "Ohjeista Internetin hakukoneita ohittamaan tämä profiili."
+
+msgid "Prevent this profile from being listed on Liberapay."
+msgstr "Piilota tämän profiili Liberapayn listoista."
+
+msgid "Symbolic"
+msgstr "Symbolinen"
+
+msgid "Small"
+msgstr "Pieni"
+
+msgid "Medium"
+msgstr "Keskinkertainen"
+
+msgid "Large"
+msgstr "Suuri"
+
+msgid "Maximum"
+msgstr "Mittava"
+
+#, python-brace-format
+msgid "You've consumed your quota of requests, you can try again in {0}."
+msgstr "Olet tehnyt liian paljon palvelupyyntöjä; voit yrittää uudestaan vasta {0} kuluttua."
+
+msgid "You're making requests too fast, please try again later."
+msgstr "Aiheutat palvelupyyntöjä liian nopeasti; yritä myöhemmin uudelleen."
+
+#, python-brace-format
+msgid "{0} returned an error, please try again later."
+msgstr "{0} palautti virheen. Yritä myöhemmin uudelleen."
+
+msgid "example@mastodon.social"
+msgstr "example@mastodon.social"
+
+#, python-brace-format
+msgid "Is {0} really a {1} server? It is currently not acting like one."
+msgstr "Onko {0} todellakin {1}-palvelin? Se ei toimi niin kuin olisi."
+
+msgid "You need to sign in first"
+msgstr "Sinun pitää ensin kirjautua sisään"
+
+msgid "You need to log in"
+msgstr "Sisäänkirjautuminen vaaditaan"
+
+msgid "We're unable to process your request right now, sorry."
+msgstr "Anteeksi, mutta pyyntösi käsittely ei juuri nyt onnistu."
+
+msgid "You need to provide a username!"
+msgstr "Käyttäjänimi on pakollinen!"
+
+#, python-brace-format
+msgid "The username '{0}' is too long."
+msgstr "Käyttäjänimi ”{0}” on liian pitkä."
+
+#, python-brace-format
+msgid "The username '{0}' contains invalid characters."
+msgstr "Käyttäjänimessä ”{0}” on erikoismerkkejä, jotka eivät kelpaa."
+
+#, python-brace-format
+msgid "The username '{0}' is restricted."
+msgstr "Käyttäjänimi ”{0}” on varattu muuhun käyttöön."
+
+#, python-brace-format
+msgid "The username '{0}' is already taken."
+msgstr "Käyttäjätunnus ”{0}” on jo käytössä."
+
+#, python-brace-format
+msgid "The username '{0}' begins with a restricted character."
+msgstr "Käyttäjänimessä ”{0}” alkaa merkillä, joka on varattu muuhun käyttöön."
+
+#, python-brace-format
+msgid "The username '{0}' ends with the forbidden suffix '{1}'."
+msgstr "Käyttäjätunnuksen ’{0}’ lopussa oleva merkkisarja ’{1}’ ei ole sallittu."
+
+msgid "You've already changed your username many times recently, please retry later (e.g. in a week) or contact support@liberapay.com."
+msgstr "Olet vaihtanut käyttäjätunnustasi liian usein viime aikoina. Yritä uudestaan myöhemmin (esim. viikon kuluttua), tai ota yhteyttä asiakaspalveluun: support@liberapay.com (englanniksi)."
+
+#, python-brace-format
+msgid "The value '{0}' is too long."
+msgstr "Arvo ’{0}’ on liian pitkä."
+
+#, python-brace-format
+msgid "The value '{0}' contains the following forbidden characters: {1}."
+msgstr "Arvo ’{0}’ sisältää seuraavia kiellettyjä merkkejä: {1}."
+
+#, python-brace-format
+msgid "{0} is already connected to a different Liberapay account."
+msgstr "{0} on jo liitetty muuhun Liberapay-tiliin."
+
+msgid "You cannot remove your primary email address."
+msgstr "Pääasiallista sähköpostiosoitetta ei voi poistaa."
+
+#, python-brace-format
+msgid "The email address '{0}' is not verified."
+msgstr "Sähköpostiosoitetta ”{0}” ei ole vielä tarkastettu toimivaksi."
+
+msgid "You've reached the maximum number of email addresses we allow."
+msgstr "Sinulla on jo niin monta sähköpostiosoitetta kuin sallimme."
+
+#, python-brace-format
+msgid "'{0}' is not a valid email address."
+msgstr "”{0}” ei ole kelpuutettu sähköpostiosoite."
+
+#, python-brace-format
+msgid "The email address {0} is already connected to your account."
+msgstr "Sähköpostiosoite ”{0}” on jo kytketty käyttäjätiliisi."
+
+#, python-brace-format
+msgid "A verification email has already been sent to {email_address} recently."
+msgstr "Sähköpostiosoitteeseen ”{email_address}” on jo hiljattain lähetetty varmistussähköposti."
+
+msgid "You are not allowed to add another email address right now, please try again in a few days."
+msgstr "Et pysty juuri nyt lisäämään sähköpostiosoitteita. Yritä uudelleen muutaman päivän kuluttua."
+
+msgid "There have been too many attempts to log in from your IP address or country recently. Please try again in an hour and email support@liberapay.com if the problem persists."
+msgstr "IP-osoitteestasi tai verkostasi on yritetty kirjautua liian monta kertaa viime aikoina. Yritä tunnin kuluttua uudestaan. Mikäli ongelma ei ratkea, ota yhteyttä osoitteseen support@liberapay.com ."
+
+msgid "You have consumed your quota of email logins, please try again tomorrow, or contact support@liberapay.com."
+msgstr "Olet saavuttanut rajan sallittuja sähköpostiosoitekirjautumisia. Yritä huomenna uudelleen, tai ota yhteyttä asiakaspalveluun: support@liberapay.com (englanniksi)."
+
+msgid "There have been too many attempts to log in to this account recently, please try again in a few hours or log in via email."
+msgstr "Tälle tilille on jo yritetty kirjautua liian monta kertaa hiljattain. Yritä uudelleen muutaman tunnin kuluttua, tai kirjaudu sähköpostiosoitteen avulla."
+
+msgid "Too many accounts have been created recently. This either means that a lot of people are trying to join Liberapay today, or that an attacker is trying to overload our system. As a result we have to ask you to come back later (e.g. in a few hours), or send an email to support@liberapay.com. We apologize for the inconvenience."
+msgstr "Viime aikoina on perustettu liikaa tilejä. Tämä tarkoittaa, että sangen monet yrittävät liittyä Liberapay-palveluun tänään, tai sitten joku yrittää hyökätä ja ylikuormittaa järjestelmäämme. Siksi pyydämme sinua palaamaan myöhemmin (esim. muutaman tunnin kuluttua), tai lähetä sähköpostia osoitteeseen support@liberapay.com (englanniksi). Olemme pahoillamme tästä haitasta."
+
+msgid "You've already created several teams recently, please come back in a week."
+msgstr "Olet luonut viime aikoina aika monta ryhmää. Palaathan viikon kuluttua."
+
+#, python-brace-format
+msgid "The password must be at least {0} and at most {1} characters long."
+msgstr "Salasanan tulee olla {0}—{1} merkkiä pitkä."
+
+msgid "You can't donate to yourself."
+msgstr "Et voi lahjoittaa itsellesi."
+
+#, python-brace-format
+msgid "There is no user named {0}."
+msgstr "Käyttäjää {0} ei ole."
+
+#, python-brace-format
+msgid "'{0}' is not a valid weekly donation amount (min={1}, max={2})"
+msgstr "{0} ei ole sallittu viikoittainen lahjoitussumma (rajat: {1}—{2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid monthly donation amount (min={1}, max={2})"
+msgstr "{0} ei ole sallittu kuukausittainen lahjoitussumma (rajat: {1}—{2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid yearly donation amount (min={1}, max={2})"
+msgstr "{0} ei ole sallittu vuosittainen lahjoitussumma (rajat: {1}—{2})"
+
+#, python-brace-format
+msgid "The user {0} doesn't accept donations."
+msgstr "Käyttäjä {0} ei ota vastaan lahjoituksia."
+
+#, python-brace-format
+msgid "Donations to {username} must be in {main_currency}, not {rejected_currency}."
+msgstr "Lahjoitukset käyttäjälle {username} tulee tehdä valuutassa {main_currency}. {rejected_currency} ei kelpaa."
+
+msgid "It seems you're trying to delete something that doesn't exist."
+msgstr "Vaikuttaa siltä, että yrität poistaa jotain mitä ei ole olemassa."
+
+msgid "There isn't enough money in your wallet."
+msgstr "Lompakossasi ei riitä kate."
+
+#, python-brace-format
+msgid "You can't withdraw more than {0} at this time."
+msgstr "Tällä hetkellä et voi nostaa enempää kuin {0}."
+
+msgid "The transaction's fee would exceed its amount."
+msgstr "Rahansiirron kulut ylittäisivät sen summan."
+
+msgid "Sorry, we're running payday right now, and we're not set up to do payouts while payday is running. Please check back in a few hours."
+msgstr "Pahoittelemme, mutta meillä on juuri nyt käynnissä Maksupäivä. Maksupäivän aikana emme voi toimeksipanna uusia maksuja. Yritä uudelleen muutaman tunnin kuluttua."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid number."
+msgstr "”{0}” ei ole kelvollinen luku. Tarkasta mm. käytetty desimaalierotin."
+
+#, python-brace-format
+msgid "\"{0}\" is not a properly formatted number. Perhaps you meant {list_of_suggestions}?"
+msgstr "”{0}” ei ole oikein muotoiltu lukuarvo. Tarkoititko ehkä {list_of_suggestions}?"
+
+#, python-brace-format
+msgid "\"{0}\" is not a properly formatted number."
+msgstr "”{0}” ei ole oikein muotoiltu lukuarvo."
+
+#, python-brace-format
+msgid "The \"{0}\" community already exists."
+msgstr "Yhteisö ”{0}” on jo olemassa."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid community name."
+msgstr "”{0}” ei kelpaa yhteisön nimeksi."
+
+#, python-brace-format
+msgid "Transferring the money failed, sorry. Please contact support@liberapay.com if the problem persists. Error message: {0}"
+msgstr "Anteeksi nyt, mutta rahansiirto epäonnistui. Ota yhteyttä osoitteeseen support@liberapay.com (englanniksi), jos ongelma ei ratkea. Syy: {0}"
+
+msgid "You are not allowed to do this because your account is currently suspended."
+msgstr "Toimenpide on estetty, koska tilisi toiminta on tällä hetkellä jäädytetty."
+
+msgid "You've already changed your main currency recently, please retry later (e.g. in a week) or contact support@liberapay.com."
+msgstr "Olet hiljattain vaihtanut päävaluuttaasi. Yritä uudelleen myöhemmin (esim. viikossa), tai ota yhteyttä asiakaspalveluun support@liberapay.com (englanniksi)."
+
+msgid "There have been too many attempts to perform this action recently, please retry later (e.g. in a week) or contact support@liberapay.com if you require assistance."
+msgstr "Tätä toimintoa on yritetty liian monta kertaa viime aikoina. Yritä uudelleen myöhemmin (esim. viikon kuluttua), tai ota yhteyttä osoitteeseen support@liberapay.com."
+
+msgid "You're sending requests at an unusually fast pace. Please retry in a few seconds, and contact support@liberapay.com if the problem persists."
+msgstr "Lähetät pyyntöjä epätavallisen nopeaan tahtiin. Yritä muutaman sekunnin kuluttua uudelleen. Ongelman jatkuessa ota yhteys osoitteeseen support@liberaypay.com."
+
+#, python-brace-format
+msgid "'{0}' doesn't seem to be a valid user id on {platform}."
+msgstr "”{0}” ei vaikuta olevan validi käyttäjätunnus {platform}-palvelussa."
+
+#, python-brace-format
+msgid "There doesn't seem to be a user named {0} on {1}."
+msgstr "Palvelussa {1} ei näytä olevan käyttäjää nimeltä {0}."
+
+msgid "Bad username or password."
+msgstr "Virheellinen käyttäjätunnus tai salasana."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid email address."
+msgstr "”{0}” ei ole kelvollinen sähköpostiosoite."
+
+#, python-brace-format
+msgid "{0} is linked to a team account. It's not possible to log in as a team."
+msgstr "{0} on kytketty ryhmätunnukseen. Ryhmänä ei ole mahdollista kirjautua."
+
+#, python-brace-format
+msgid "We didn't find any account whose primary email address is {0}."
+msgstr "Järjestelmästä ei löydy tunnusta, jonka pääsähköpostiosoite olisi {0}."
+
+msgid "This login link is expired or invalid."
+msgstr "Kirjautumislinkki on vanhentunut tai viallinen."
+
+msgid "You are not authorized to access this page."
+msgstr "Sinulla ei ole käyttöoikeuksia tähän sivuun."
+
+msgid "Forbidden"
+msgstr "Kielletty"
+
+msgid "Not Found"
+msgstr "Ei löydy"
+
+msgid "Too Many Requests"
+msgstr "Liikaa palvelupyyntöjä"
+
+msgid "Internal Server Error"
+msgstr "Palvelimen sisäinen virhe"
+
+msgid "Upstream Error"
+msgstr "Tietolähdehäiriö"
+
+msgid "Service Unavailable"
+msgstr "Palveluhäiriö"
+
+msgid "Gateway Timeout"
+msgstr "Gateway ei vastaa"
+
+msgid "Processing your request failed because our server was unable to communicate with a service located on another machine. This is a temporary issue, please try again later."
+msgstr "Pyyntösi käsittely epäonnistui, koska palvelimemme ei saanut yhteyttä toisella koneella sijaitsevaan palveluun. Tämä on tilapäinen häiriö. Yritä myöhemmin uudelleen."
+
+msgid "This account is closed"
+msgstr "Tämä tili on suljettu"
+
+msgid "Are you the account owner?"
+msgstr "Oletko tilin omistaja?"
+
+msgid "Log in to reopen your account."
+msgstr "Kirjaudu avataksesi tili uudelleen."
+
+msgid "Log in"
+msgstr "Kirjautuminen"
+
+msgid "You need an account for this. Please fill one of the forms below."
+msgstr "Tarvitset tilin tätä varten. Täytä yksi seuraavista lomakkeista."
+
+msgid "Create an account"
+msgstr "Tilin luominen"
+
+msgid "Use an existing account"
+msgstr "Olemassaolevan tilin käyttäminen"
+
+msgid "We're currently experiencing technical failures. As a result most things don't work. Sorry for the inconvenience, we'll get everything back to normal ASAP."
+msgstr "Meillä on tällä hetkellä hieman teknisiä vaikeuksia. Siksi kaikki ei nyt aivan toimi. Pahoittelemme tästä aiheutuvaa vaivaa, mutta yritämme korjata kaiken mahdollisimman pian."
+
+msgid "Liberapay is currently in read-only mode as we are migrating the database. This shouldn't take more than a few minutes."
+msgstr "Liberapay-palveluun ei voi tällä hetkellä tehdä muutoksia, koska siirrämme tietokantaa. Tässä kestänee vain muutama minuutti."
+
+msgid "Toggle navigation"
+msgstr "Navigaatio pois/esiin"
+
+msgid "Homepage"
+msgstr "Kotisivu"
+
+msgid "Explore"
+msgstr "Tutustu"
+
+msgid "Search"
+msgstr "Etsi"
+
+msgid "About"
+msgstr "Tietoja"
+
+msgid "Contact Us"
+msgstr "Ota yhteyttä"
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "Legal"
+msgstr "Lakiasiat"
+
+msgid "Find great people to donate to"
+msgstr "Etsi upeita ihmisiä, joille lahjoittaa"
+
+msgid "Whose work do you appreciate? See if they're on Liberapay"
+msgstr "Kenen työtä arvostat? Katso, ovatko he Liberapay-palvelussa"
+
+msgid "Communities"
+msgstr "Yhteisöt"
+
+#, python-brace-format
+msgid "with {n} other"
+msgid_plural "with {n} others"
+msgstr[0] "{n} toisen kanssa"
+msgstr[1] "{n} muun kanssa"
+
+msgid "Leave"
+msgstr "Eroa"
+
+msgid "Explore communities"
+msgstr "Tutki yhteisöjä"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+msgid "Confirm"
+msgstr "Hyväksy"
+
+msgid "Accounts Elsewhere"
+msgstr "Tilit muualla"
+
+msgid "Connecting the accounts you own on other platforms makes your Liberapay profile easier to find, and helps to demonstrate that you are who you claim to be."
+msgstr "Yhdistäminen muissa palveluissa oleviin tileihisi helpottaa Liberapay-profiilisi löytämistä. Se myös auttaa sen todistamisessa, että olet kuka väität olevasi."
+
+#, python-brace-format
+msgid "{0} owns the following accounts on other platforms:"
+msgstr "Käyttäjän {0} tilejä muissa palveluissa:"
+
+msgid "Name of the team"
+msgstr "Ryhmän nimi"
+
+msgid "Email of the team (optional)"
+msgstr "Ryhmän sähköpostiosoite (vapaaehtoinen)"
+
+#, python-brace-format
+msgid "Enable {0}limits on team takes{1}"
+msgstr "Aktivoi {0}rajat ryhmän nostoille{1}"
+
+msgid "Create"
+msgstr "Luo"
+
+msgid "Disconnect"
+msgstr "Erota"
+
+msgid "This is not supported yet"
+msgstr "Tätä ei vielä tueta"
+
+msgid "Connect"
+msgstr "Yhdistä"
+
+msgid "Drop files here"
+msgstr "Tiputa tiedostot tähän"
+
+msgid "Processing dropped files…"
+msgstr "Käsitellään tiedostoja…"
+
+msgid "Add a file"
+msgstr "Lisää tiedosto"
+
+msgid "Edit filename"
+msgstr "Muokkaa tiedoston nimeä"
+
+msgid "Retry"
+msgstr "Yritä uudelleen"
+
+msgid "Delete"
+msgstr "Poista"
+
+msgid "Close"
+msgstr "Sulje"
+
+msgid "No"
+msgstr "Ei"
+
+msgid "Yes"
+msgstr "Kyllä"
+
+msgid "Ok"
+msgstr "Ok"
+
+#, python-brace-format
+msgid "You have uploaded {n} document of this type:"
+msgid_plural "You have uploaded {n} documents of this type:"
+msgstr[0] "Olet ladannut {n} tiedoston tätä tyyppiä:"
+msgstr[1] "Olet ladannut {n} tiedostoa, joiden tyyppi on:"
+
+#, python-brace-format
+msgid "Document #{id} is awaiting validation."
+msgstr "Dokumentti #{id} odottaa hyväksyntää."
+
+#, python-brace-format
+msgid "Document #{id} has been validated."
+msgstr "Dokumentti #{id} on hyväksytty."
+
+#, python-brace-format
+msgid "Document #{id} has been rejected: {refused_reason_type} - {refused_reason_message}."
+msgstr "Dokumentti #{id} on hylätty: {refused_reason_type} – {refused_reason_message}."
+
+msgid "If you need assistance you can send an email to support@liberapay.com."
+msgstr "Jos tarvitset apua, lähetä sähköpostia osoitteeseen support@liberapay.com (englanniksi)."
+
+msgid "Occupation"
+msgstr "Ammatti"
+
+msgid "Your main professional activity."
+msgstr "Pääasiallinen toimialueesi."
+
+msgid "Income Range"
+msgstr "Tulorajat"
+
+#, python-brace-format
+msgid "Less than {0}"
+msgstr "Alle {0}"
+
+#, python-brace-format
+msgid "More than {0}"
+msgstr "Yli {0}"
+
+#, python-brace-format
+msgid "Between {0} and {1}"
+msgstr "{0} ja {1} väliltä"
+
+msgid "How much money you earn per year, approximately."
+msgstr "Paljonko rahaa suunnilleen tienaat vuosittain."
+
+msgid "Postal Address"
+msgstr "Postiosoite"
+
+msgid "Identity Proof"
+msgstr "Todiste henkilöllisyydestä"
+
+msgid "Passport, or ID Card (front and back), or UK driving licence."
+msgstr "Passi, henkilökortti (etu- ja takapuoli), tai EU-ajokortti."
+
+msgid "Organization Information"
+msgstr "Järjestön tiedot"
+
+msgid "Headquarters Address"
+msgstr "Päämajan osoite"
+
+msgid "Articles of Association"
+msgstr "Yhtiöjärjestys"
+
+msgid "Certified articles of association (Statute) - formal memorandum stated by the entrepreneurs, in which the following information is mentioned: business name, activity, registered address, shareholding."
+msgstr "Virallinen yhtiöjärjestys (Säädös) — virallinen yrittäjän antama lausuma, josta ilmenee seuraavat tiedot: yrityksen nimi, toimiala, rekisteröity osoite, osakeomistus."
+
+msgid "Registration Proof"
+msgstr "(Yhteisön) rekisteröintitodistus"
+
+msgid "Extract from the Company Register issued within the last three months."
+msgstr "Alle kolme kuukautta vanha kaupparekisteriote."
+
+msgid "Proof of registration from the official authority."
+msgstr "Rekisteröinnin todiste viralliselta taholta."
+
+msgid "Shareholder Declaration"
+msgstr "Osakkeenhaltijan ilmoitus"
+
+#, python-brace-format
+msgid "Please download and fill the {link_start}shareholder declaration form{link_end}."
+msgstr "Lataa ja täytä {link_start}osakkeenomistajan ilmoituslomake{link_end}."
+
+msgid "Legal Representative Information"
+msgstr "Lakiasiaedustajan tiedot"
+
+msgid "The following fields are about the organization's legal representative (you, probably)."
+msgstr "Seuraavat kentät koskevat järjestön laillista edustajaa (todennäköisesti sinua)."
+
+msgid "Email"
+msgstr "Sähköpostiosoite"
+
+#, python-brace-format
+msgid "The following file formats are supported: {0}."
+msgstr "Seuraavat tiedostotyypit kelpaavat: {0}."
+
+#, python-brace-format
+msgid "The maximum size of each file is {0}MB."
+msgstr "Tiedoston maksimikoko on {0} MB."
+
+msgid "We need to know who you are in order to comply with financial regulations. Only authorized personnel will be able to see this information, we will not show it to other users or anyone else unless required by law."
+msgstr "Meidän pitää tuntea sinut finanssilainsäädännöllisistä syistä johtuen. Vain järjestelmän hallinnoijilla on pääsy näihin tietoihin; emme näytä niitä muille käyttäjille, ellei laki sitä edellytä."
+
+msgid "Given Name"
+msgstr "Etunimi"
+
+msgid "Family Name"
+msgstr "Sukunimi"
+
+msgid "Country (residence)"
+msgstr "Asuinmaa"
+
+msgid "Country (nationality)"
+msgstr "Kansallisuus"
+
+msgid "Date of Birth"
+msgstr "Syntymäpäivä"
+
+msgid "YYYY-MM-DD"
+msgstr "VVVV-KK-PP"
+
+msgid "Are you acting as the representative of an organization?"
+msgstr "Toimitko järjestön edustajana?"
+
+msgid "Yes, I represent a business or nonprofit."
+msgstr "Kyllä, edustan yritystä tai yhdistystä."
+
+msgid "Organization Type"
+msgstr "Järjestön tyyppi"
+
+msgid "Business"
+msgstr "Yritys"
+
+msgid "Organization Name"
+msgstr "Järjestön nimi"
+
+#, python-brace-format
+msgid "I agree to {0}MangoPay's Terms of Service{1}"
+msgstr "Hyväksyn {0}MangoPayn palvelusäännöt{1}"
+
+msgid "The following repositories are currently displayed on your profile:"
+msgstr "Seuraavat repositoriot näytetään tällä hetkellä profiilissasi:"
+
+msgid "We can import a list of your team's repositories from:"
+msgstr "Voimme ladata ryhmäsi repositoriolistan näistä:"
+
+msgid "We can import a list of your repositories from:"
+msgstr "Voimme ladata repositoriolistasi näistä:"
+
+msgid "username"
+msgstr "käyttäjätunnus"
+
+msgid "Go"
+msgstr "Siirry"
+
+msgid "We've sent you a single-use login link. Check your inbox, open the provided link in a new tab, then come back to this page and click on the button below to carry on with what you wanted to do."
+msgstr "Lähetimme sinulle kertakäyttöisen kirjautumislinkin. Tarkista sähköpostilaatikkosi, avaa saamasi linkki uudessa välilehdessä, ja palaa sitten tälle sivulle ja klikkaa alla olevaa nappia, jatkaaksesi mitä olitkin tekemässä."
+
+msgid "Carry on"
+msgstr "Jatka"
+
+#, python-brace-format
+msgid "You're still not logged in as {0}."
+msgstr "Et edelleenkään ole kirjautunut tunnuksella {0}."
+
+msgid "Email address"
+msgstr "Sähköpostiosoite"
+
+msgid "Password (optional)"
+msgstr "Salasana (ei pakollinen)"
+
+msgid "Leave the previous field empty if your account doesn't have a password, or if you've lost it. We'll send you a login link via email."
+msgstr "Jätä edellinen kenttä tyhjäksi, jos tililläsi ei ole salasanaa tai olet hukannut sen. Lähetämme sinulle sähköpostitse kirjautumislinkin."
+
+msgid "Members"
+msgstr "Jäseniä"
+
+msgid "View income shares"
+msgstr "Näytä tulo-osuudet"
+
+msgid "Introduction"
+msgstr "Esittely"
+
+msgid "Money"
+msgstr "Raha-asiat"
+
+msgid "Teams"
+msgstr "Ryhmät"
+
+msgid "Stats"
+msgstr "Tilastot"
+
+msgid "Feeds"
+msgstr "Tapahtumasyötteet"
+
+msgid "Contact"
+msgstr "Yhteydenotto"
+
+msgid "Security"
+msgstr "Tietoturva"
+
+msgid "Overview"
+msgstr "Yleiskatsaus"
+
+msgid "Organizations"
+msgstr "Järjestöt"
+
+msgid "Individuals"
+msgstr "Henkilöt"
+
+msgid "Unclaimed Donations"
+msgstr "Lunastamattomat lahjoitukset"
+
+msgid "Repositories"
+msgstr "Repositoriot"
+
+msgid "Social Networks"
+msgstr "Sosiaaliset verkot"
+
+msgid "Name"
+msgstr "Nimi"
+
+msgid "Avatar"
+msgstr "Avatar"
+
+msgid "Currencies"
+msgstr "Valuutat"
+
+msgid "Goal"
+msgstr "Tavoite"
+
+msgid "Statement"
+msgstr "Esittely"
+
+msgid "Privacy"
+msgstr "Yksityisyydensuoja"
+
+msgid "Switch to another language"
+msgstr "Vaihda käyttökieltä"
+
+#, python-brace-format
+msgid "({x_percent} translated)"
+msgstr "({x_percent} käännetty)"
+
+msgid "Help us translate Liberapay"
+msgstr "Auta Liberapay-palvelun kääntämisessä"
+
+msgid "Profile"
+msgstr "Profiili"
+
+msgid "Giving"
+msgstr "Antaminen"
+
+msgid "Receiving"
+msgstr "Vastaanottaminen"
+
+msgid "Wallet"
+msgstr "Lompakko"
+
+msgid "Withdraw money"
+msgstr "Rahan nosto"
+
+msgid "Settings"
+msgstr "Asetukset"
+
+msgid "Identity"
+msgstr "Henkilöllisyys"
+
+msgid "Emails"
+msgstr "Sähköpostit"
+
+msgid "Widgets"
+msgstr "Leikkeet"
+
+msgid "Notifications"
+msgstr "Ilmoitukset"
+
+msgid "Create a new community"
+msgstr "Luo uusi yhteisö"
+
+msgid "Create a new team"
+msgstr "Luo uusi ryhmä"
+
+msgid "Please try again in a few minutes."
+msgstr "Yritä uudelleen muutaman minuutin kuluttua."
+
+msgid "Previous"
+msgstr "Edellinen"
+
+msgid "Next"
+msgstr "Seuraava"
+
+msgid "First"
+msgstr "Ensimmäinen"
+
+msgid "Last"
+msgstr "Viimeinen"
+
+msgid "View More"
+msgstr "Näytä lisää"
+
+msgid "Print"
+msgstr "Tulosta"
+
+msgid "Setting a password allows you to log in directly, instead of waiting for a single-use link sent via email. Keep in mind that Liberapay is a financial service, use a strong password!"
+msgstr "Salasanan asettaminen mahdollistaa suorat kirjautumiset, niin ettei tarvitse odotella sähköpostiin saapuvaa kertakäyttöistä linkkiä. Muistathan, että Liberapay-palvelussa käsitellään rahaa, joten käytä vahvaa salasanaa!"
+
+msgid "Current password"
+msgstr "Tämänhetkinen salasana"
+
+msgid "New password"
+msgstr "Uusi salasana"
+
+msgid "This new password is not safe"
+msgstr "Tämä uusi salasana ei ole turvallinen"
+
+msgid "We have detected that your current password is easy to guess, and thus insecure."
+msgstr "Salasanasi on helppo arvata, ja täten turvaton."
+
+msgid "Do you still want to use this password?"
+msgstr "Haluatko yhä käyttää tätä salasanaa?"
+
+msgid "No, cancel"
+msgstr "En, peruuta"
+
+msgid "People who contribute to the commons need you to support their work. Building free software, spreading free knowledge, these things take time and cost money, not only to do the initial work, but also to maintain it over time."
+msgstr "Yhteistä hyvää rakentavat sisällöntuottajat tarvitsevat tukeasi. Ilmaisen ohjelmiston tuottamiseen, tiedon jakamiseen ilmaiseksi ym. kuluu aikaa ja rahaa: ei vain itse työhön alunperin, vaan myös sen pitkäaikaiseen ylläpitoon."
+
+msgid "Liberapay's recurrent donations system is designed to provide a stable crowdfunded basic income to creators, enabling them to keep doing great work that benefits everyone. Ready to contribute? Then let's get started:"
+msgstr "Liberapayn toistuvien lahjoitusten järjestelmän ydin on yhteisölähtöisessä vakaassa perustoimeentulossa sisällöntuottajille, jotta nämä voivat keskittyä upeaan työhönsä kaikille yhteiseksi hyväksi. Oletko valmis osallistumaan? Aloitetaanpa sitten:"
+
+msgid "Address"
+msgstr "Osoite"
+
+msgid "Address (second line)"
+msgstr "Osoite (toinen rivi)"
+
+msgid "City"
+msgstr "Kaupunki"
+
+msgid "Region"
+msgstr "Alue / lääni"
+
+msgid "Postal Code"
+msgstr "Postinumero"
+
+msgid "Alphanumeric (with no spaces)"
+msgstr "Aakkosin ja numeroin (ei välilyöntejä)"
+
+msgid "Country"
+msgstr "Maa"
+
+msgid "Patrons"
+msgstr "Tukijoita"
+
+msgid "Income"
+msgstr "Tulot"
+
+msgid "per week"
+msgstr "viikossa"
+
+msgid "Pledges"
+msgstr "Maksulupaukset"
+
+msgid "Sum"
+msgstr "Yhteensä"
+
+msgid "View"
+msgstr "Näytä"
+
+msgid "The changes have been saved."
+msgstr "Muutokset on tallennettu."
+
+#, python-brace-format
+msgid "Goal: {0}"
+msgstr "Tavoite: {0}"
+
+#, python-brace-format
+msgid "Income: {0}/week"
+msgstr "Tulot: {0} viikossa"
+
+msgid "Mission accomplished!"
+msgstr "Päämäärä on saavutettu!"
+
+#, python-brace-format
+msgid "Joined {0} ago."
+msgstr "Liittynyt {0} sitten."
+
+#, python-brace-format
+msgid "Closed {0} ago."
+msgstr "Suljettu {0} sitten."
+
+#, python-brace-format
+msgid "{0} doesn't publish how much they give."
+msgstr "{0} ei julkaise antamiensa lahjoitusten summaa."
+
+#, python-brace-format
+msgid "{0} gives {1} per week."
+msgstr "{0} lahjoittaa viikoittain {1}."
+
+msgid "This user doesn't accept donations."
+msgstr "Tämä käyttäjä ei ota vastaan lahjoituksia."
+
+#, python-brace-format
+msgid "{0} has {n} patron."
+msgid_plural "{0} has {n} patrons."
+msgstr[0] "Käyttäjällä {0} on {n} tukija."
+msgstr[1] "Käyttäjällä {0} on {n} tukijaa."
+
+#, python-brace-format
+msgid "{0}'s goal is to receive {1} per week."
+msgstr "Käyttäjän {0} päämäärä on saada {1} viikossa."
+
+#, python-brace-format
+msgid "{0} receives {1} per week from {n} patron."
+msgid_plural "{0} receives {1} per week from {n} patrons."
+msgstr[0] "{0} saa {1} viikossa yhdeltä tukijalta."
+msgstr[1] "{0} saa {1} viikossa {n} tukijalta."
+
+#, python-brace-format
+msgid "Donating ({amount})"
+msgstr "Lahjoitat ({amount})"
+
+msgid "Donate"
+msgstr "Lahjoita"
+
+#, python-brace-format
+msgid "{platform} rejected our request to access your data. Reconnecting your {platform} account should fix the problem."
+msgstr "{platform} hylkäsi pyyntömme lukea tietojasi. Yhteyden uusiminen palveluun {platform} korjannee ongelman."
+
+msgid "Reconnect"
+msgstr "Yhdistä uudelleen"
+
+msgid "(fork)"
+msgstr "(haara)"
+
+msgid "Updated this week"
+msgstr "Päivitetty tällä viikolla"
+
+#, python-brace-format
+msgid "Updated {0} ago"
+msgstr "Päivitetty {0} sitten"
+
+msgid "Unlist"
+msgstr "Poista listaus"
+
+msgid "Show on your profile"
+msgstr "Näytä profiilissasi"
+
+msgid "Pledge"
+msgstr "Tee maksulupaus"
+
+msgid "You are in sandbox mode, do not input any real payment or personal data!"
+msgstr "Olet kokeilumoodissa, älä syötä mitään oikeita maksutietoja tai henkilökohtaisia tietoa!"
+
+msgid "Search Liberapay"
+msgstr "Etsi Liberapay-palvelusta"
+
+msgid "Log In or Create Account"
+msgstr "Kirjaudu tai luo tili"
+
+msgid "Sign out"
+msgstr "Kirjaudu ulos"
+
+msgid "Please input your email address:"
+msgstr "Syötä sähköpostiosoitteesi:"
+
+msgid "and select your preferred currency:"
+msgstr "ja syötä haluamasi valuutta:"
+
+#, python-brace-format
+msgid "By creating a Liberapay account you accept our {0}Terms of Service{1}."
+msgstr "Luomalla Liberapay-tilin hyväksyt {0}käyttöehtomme{1}."
+
+msgid "Enter a username"
+msgstr "Syötä käyttäjätunnus"
+
+msgid "Invite"
+msgstr "Kutsu"
+
+msgid "Explore teams"
+msgstr "Tutki ryhmiä"
+
+msgid "About teams"
+msgstr "Tietoa ryhmistä"
+
+#, python-brace-format
+msgid "Your nominal take from the {0} team is limited to {1} this week. {2}Why?{3}"
+msgstr "Nimellinen osuutesi {0}-ryhmästä on rajattu {1} arvoon tällä viikolla. {2}Miksi?{3}"
+
+msgid "Last Payday"
+msgstr "Viimeisin Maksupäivä"
+
+msgid "Next Payday"
+msgstr "Seuraava Maksupäivä"
+
+msgid "Member"
+msgstr "Jäsen"
+
+msgid "Nominal Take"
+msgstr "Nimellinen osuus"
+
+msgid "Actual Take"
+msgstr "Todellinen osuus"
+
+msgid "Update my nominal take"
+msgstr "Päivitä nimellistä osuuttani"
+
+msgid "Unclaimed income stays in the wallets of donors, it does not accrue in the team account. As teams are not legal entities, we cannot hold money in their names."
+msgstr "Lunastamattomat tulot pysyvät lahjoittajien lompakoissa; ne eivät kerry ryhmätilille. Koska ryhmät eivät ole oikeushenkilöitä, emme voi säilyttää rahaa niiden nimissä."
+
+msgid "Leftover"
+msgstr "Jäännös"
+
+#, python-brace-format
+msgid "You are currently donating {money_amount} per week to {name}, but they no longer accept donations in {currency}. You can input a new amount in {new_currency} below, or stop the donation."
+msgstr "Lahjoitat {money_amount} viikoittain käyttäjälle {name}, mutta tämä ei enää ota vastaan {currency}-määräisiä lahjoituksia. Voit syöttää alle uuden summan {new_currency}-valuutassa tai keskeyttää lahjoituksen."
+
+msgid "Modify"
+msgstr "Muuta"
+
+msgid "Stop"
+msgstr "Pysäytä"
+
+#, python-brace-format
+msgid "You are currently donating {money_amount} per week to {name}, but they no longer accept donations in {currency}. You can select or input a new amount in {new_currency} below, or stop the donation by clicking on the Stop button."
+msgstr "Lahjoitat {money_amount} viikoittain käyttäjälle {name}, mutta tämä ei enää ota vastaan {currency}-määräisiä lahjoituksia. Voit valita tai syöttää alle uuden summan {new_currency}-valuutassa tai keskeyttää lahjoituksen klikkaamalla Stop-nappia."
+
+#, python-brace-format
+msgid "You are currently donating {0} per week to {1}. You can select or input a different amount below, or stop the donation by clicking on the Stop button."
+msgstr "Tällä hetkellä lahjoitat {0} viikoittain kohteeseen {1}. Voit valita tai muuttaa määrää alla, tai pysäyttää lahjoituksen Pysäytä-napilla."
+
+msgid "Please select or input an amount:"
+msgstr "Valitse tai syötä määrä:"
+
+msgid "Amount"
+msgstr "Määrä"
+
+msgid "per month"
+msgstr "kuukaudessa"
+
+msgid "per year"
+msgstr "vuodessa"
+
+#, python-brace-format
+msgid "{0} per week ~ {1} per month ~ {2} per year"
+msgstr "{0} viikoittain ~ {1} kuukausittain ~ {2} vuosittain"
+
+msgid "Custom"
+msgstr "Vapaavalintainen"
+
+msgid "Modify the donation"
+msgstr "Muuta lahjoitusta"
+
+msgid "Next step →"
+msgstr "Seuraava vaihe →"
+
+msgid "Stop the donation"
+msgstr "Pysäytä lahjoitus"
+
+msgid "Subscribe"
+msgstr "Tilaa"
+
+#, python-brace-format
+msgid "Subscribe to updates from {0}?"
+msgstr "Tilaatko yhteisön {0} tiedotteet?"
+
+msgid "← Go back"
+msgstr "← Paluu"
+
+msgid "Please confirm"
+msgstr "Vahvista toimenpide"
+
+msgid "Save"
+msgstr "Tallenna"
+
+msgid "Dashboard"
+msgstr "Hallintapaneeli"
+
+#, python-brace-format
+msgid "Donate to {0} via Liberapay"
+msgstr "Lahjoita käyttäjälle {0} Liberapay-palvelun avulla"
+
+#, python-brace-format
+msgid "Support {username}'s work with a recurrent donation."
+msgstr "Tue käyttäjän {username} työtä toistuvalla lahjoituksella."
+
+#, python-brace-format
+msgid "Donate to {0}"
+msgstr "Lahjoita käyttäjälle {0}"
+
+msgid "This account is temporarily suspended, donations to it will not be processed."
+msgstr "Tämä tili on väliaikaisesti jäädytetty. Lahjoituksia kyseiselle tilille ei käsitellä."
+
+#, python-brace-format
+msgid "{0} currently receives {1} per week, they need your help to reach their funding goal ({2} per week)."
+msgstr "{0} saa tällä hetkellä {1} viikossa, mutta tavoite on {2} viikossa. Voit auttaa tavoitteen saavuttamisessa."
+
+msgid "Be the first to contribute!"
+msgstr "Ole ensimmäinen osallistuja!"
+
+#, python-brace-format
+msgid "{0} currently receives {1} per week."
+msgstr "{0} saa tällä hetkellä {1} viikossa."
+
+msgid "Recipient Identity"
+msgstr "Vastaanottajan henkilöllisyys"
+
+#, python-brace-format
+msgid "We have confirmed through an automated verification process that {0} has control of the following accounts on other platforms:"
+msgstr "Automatiikkamme on varmistanut, että käyttäjällä {0} on käyttöoikeus seuraaviin eri palveluiden tileihin:"
+
+msgid "Frequently Asked Questions"
+msgstr "Usein kysyttyjä kysymyksiä (FAQ)"
+
+msgid "What payment methods are available?"
+msgstr "Mitä maksumenetelmiä tuemme?"
+
+msgid "We currently support most credit and debit cards (VISA and MasterCard), as well as bank wires (in euros) and direct debits (SEPA only). More options will be added in the future."
+msgstr "Tuemme tällä hetkellä useimpia credit- ja debit-kortteja (VISA ja MasterCard), sekä pankkisiirtoja (euroissa) ja suoraveloituksia (vain SEPA). Lisää on tulossa tulevaisuudessa."
+
+msgid "How do recurrent donations work?"
+msgstr "Miten toistuvat lahjoitukset toimivat?"
+
+msgid "Can I make a one-time donation?"
+msgstr "Voinko tehdä kertaluonteisen lahjoituksen?"
+
+msgid "No, but you can stop your donation at any time, and it will de facto cease if you don't top up your account when needed."
+msgstr "Ei, mutta voit keskeyttää lahjoituksen milloin vain haluat. Käytännössä lahjoitus keskeytyy myös, mikäli et lisää tilillesi tarvittaessa katetta."
+
+msgid "Is this platform legit and secure?"
+msgstr "Onko tämä palvelu luotettava ja turvallinen?"
+
+#, python-brace-format
+msgid "Yes. Liberapay is run by a non-profit organisation {0}legally registered{1} in France, we comply with the European Union's financial regulations, and the security of our service is of paramount importance to us."
+msgstr "Kyllä. Liberapay-palvelua pyörittää Ranskassa {0}laillisesti rekisteröity{1} voittoa tavoittelematon yhdistys, joka noudattaa Euroopan Unionin rahankäsittelyyn liittyvää lainsäädäntöä, ja palvelumme tietoturva on meille ensisijaisen tärkeää."
+
+#, python-brace-format
+msgid "We were unable to get an avatar for you from {0}."
+msgstr "Emme onnistuneet lataamaan avatar-kuvaasi palvelusta {0}."
+
+#, python-brace-format
+msgid "Your new avatar URL is: {0}"
+msgstr "Uusi avatar-osoitteesi on: {0}"
+
+msgid "Modify your Libravatar"
+msgstr "Muuta Libravatariasi"
+
+msgid "What is Libravatar?"
+msgstr "Mikä on Libravatar?"
+
+msgid "Avatar source"
+msgstr "Avatarin lähde"
+
+msgid "Avatar email (for Libravatar only)"
+msgstr "Avatar-sähköposti (vain Libravatar)"
+
+msgid "The submitted settings are incoherent."
+msgstr "Asetuksesi ovat epäjohdonmukaiset."
+
+#, python-brace-format
+msgid "You currently receive the equivalent of {money_amount} per week from donations in foreign currencies. These donations will not be converted to your main currency."
+msgstr "Tällä hetkellä vastaanotat {money_amount} arvosta lahjoituksia vieraissa valuutoissa viikoittain. Näitä lahjoituksia ei muunneta päävaluutallesi."
+
+msgid "Which currencies should your donors be allowed to send you, and which one do you prefer?"
+msgstr "Mitä valuuttoja sinulle saa lahjoittaa, ja mitä otat mieluiten vastaan?"
+
+msgid "accept"
+msgstr "kelpaa"
+
+msgid "prefer"
+msgstr "suositeltu"
+
+msgid "Accepting foreign currencies can complicate things for you, but rejecting them can discourage some donors."
+msgstr "On yksinkertaisempaa ottaa vastaan vain kotivaluuttaa, mutta vieraiden valuuttojen hylkääminen voi karkoittaa osan lahjoittajista."
+
+msgid ""
+"Warning: Doing this will remove all the tips you are currently receiving.\n"
+"\n"
+"That cannot be undone!"
+msgstr ""
+"Huom: Tämä poistaa kaikki lahjat, joita tällä hetkellä vastaanotat.\n"
+"\n"
+"Toimenpidettä ei voi purkaa!"
+
+msgid "I'm grateful for gifts, but don't have a specific funding goal."
+msgstr "Arvostan lahjoituksia, mutta minulla ei ole tiettyä rahoituspäämäärää."
+
+msgid "I'm here as a patron."
+msgstr "Olen täällä tukijana."
+
+msgid "I'm here as a patron, and politely decline to receive gifts."
+msgstr "Olen täällä vain tukijana, ja kohteliaasti kieltäydyn ottamasta vastaan lahjoja."
+
+#, python-brace-format
+msgid "My goal is to receive {0}"
+msgstr "Tavoitteeni on saada {0}"
+
+msgid "We're grateful for gifts, but don't have a specific funding goal."
+msgstr "Arvostamme lahjoituksia, mutta meillä ei ole erityistä rahoituspäämäärää."
+
+msgid "We're here as a patron."
+msgstr "Olemme täällä tukijana."
+
+msgid "We're here as a patron, and politely decline to receive gifts."
+msgstr "Olemme tällä tukijana, ja kohteliaasti kieltäydymme ottamasta vastaan lahjoja."
+
+#, python-brace-format
+msgid "Our goal is to receive {0}"
+msgstr "Tavoitteemme on saada {0}"
+
+msgid "Your privacy settings have been changed."
+msgstr "Yksityisyysasetuksesi on muutettu."
+
+msgid "Admin override is on.*"
+msgstr "Admin-ohitus käytössä.*"
+
+msgid "Save changes"
+msgstr "Talleta muutokset"
+
+msgid "*The referencing of Liberapay profiles is subject to admin approval."
+msgstr "*Liberapay-profiileihin viittaaminen riippuu ylläpitäjän hyväksynnästä."
+
+#, python-brace-format
+msgid "The submitted summary is too long ({0} > {1})."
+msgstr "Syötetty tiivistelmä on liian pitkä ({0} > {1})."
+
+msgid "You haven't saved your changes, are you sure you want to discard them?"
+msgstr "Et ole tallentanut muutoksiasi. Haluatko varmasti hylätä ne?"
+
+msgid "This is a preview."
+msgstr "Tämä on esikatselu."
+
+msgid "Excerpt that will be used in social media:"
+msgstr "Lainaus, jota käytetään sosiaalisessa mediassa:"
+
+msgid "Describe your work, why you're asking for donations, etc. We need both a short summary and a full statement."
+msgstr "Kuvaile työtäsi, miksi pyydät lahjoituksia jne. Tarvitsemme lyhyen tiivistelmän sekä koko kuvauksen."
+
+msgid "Liberapay allows you to internationalize your texts. Use the selector below to switch between languages."
+msgstr "Liberapay mahdollistaa tekstien tarjoamisen eri kielellä. Valitse kieli alla."
+
+#, python-brace-format
+msgid "Current language: {0}"
+msgstr "Tämänhetkinen kieli: {0}"
+
+msgid "Short description"
+msgstr "Lyhyt kuvaus"
+
+msgid "Full statement"
+msgstr "Koko kuvaus"
+
+msgid "Markdown supported."
+msgstr "Tukee Markdown-makroja."
+
+msgid "What is Markdown?"
+msgstr "Mikä on Markdown?"
+
+msgid "Preview"
+msgstr "Esikatselu"
+
+msgid "Switch to another language:"
+msgstr "Vaihda kieltä:"
+
+msgid "Switch"
+msgstr "Vaihda"
+
+msgid "Username"
+msgstr "Käyttäjätunnus"
+
+msgid "A unique name, required for users who wish to receive donations."
+msgstr "Yksilöivä nimi, tarvitaan sellaisten käyttäjien kohdalla, jotka haluavat vastaanottaa lahjoituksia."
+
+#, python-brace-format
+msgid "Maximum length is {0}."
+msgstr "Maksimipituus on {0}."
+
+msgid "Allowed characters: latin alphanumerics, dots (.), dashes (-), and underscores (_)."
+msgstr "Sallitut merkit: alfanumeeriset merkit, piste (.), väliviiva (-) ja alleviiva (_)."
+
+msgid "Have you linked to your Liberapay profile from other websites? Be sure to update those links!"
+msgstr "Oletko linkannut Liberapay-profiiliisi muilta web-sivuilta? Muistathan päivittää linkit!"
+
+msgid "Name (optional)"
+msgstr "Nimi (vapaaehtoinen)"
+
+msgid "A name to show alongside your username on your public profile page. It doesn't have to be your legal name."
+msgstr "Nimi, joka näytetään käyttäjänimesi yhteydessä julkisessa profiilissasi. Sen ei tarvitse olla virallinen nimesi."
+
+msgid "The full name of your project or organization. It will be shown alongside the username on the public profile page."
+msgstr "Projektisi tai yhteisösi koko nimi. Se näytetään käyttäjänimen yhteydessä julkisella profiilisivulla."
+
+msgid "Allowed characters: alphanumerics, spaces, and punctuation."
+msgstr "Sallitut merkit: alfanumeeriset merkit, välilyönti ja välimerkit."
+
+msgid "Email settings"
+msgstr "Sähköpostiasetukset"
+
+msgid "Email Address (Private)"
+msgid_plural "Email Addresses (Private)"
+msgstr[0] "Sähköpostiosoite (yksityinen)"
+msgstr[1] "Sähköpostiosoitteet (yksityinen)"
+
+msgid "Primary"
+msgstr "Pääasiallinen"
+
+msgid "Remove"
+msgstr "Poista"
+
+msgid "Unverified"
+msgstr "Varmistamaton"
+
+msgid "Resend email"
+msgstr "Lähetä sähköposti uudelleen"
+
+msgid "Verified"
+msgstr "Varmistettu"
+
+msgid "Set as primary"
+msgstr "Aseta pääasialliseksi"
+
+msgid "Add"
+msgstr "Lisää"
+
+msgid "Send me notifications via email:"
+msgstr "Lähetä ilmoitukset sähköpostilla:"
+
+msgid "Language"
+msgstr "Kieli"
+
+#, python-brace-format
+msgid "The {language} translation of Liberapay is not yet complete, you may receive emails in English instead."
+msgstr "Liberapay-palvelun käännös kielellä {language} on vielä puutteellinen; saatat saada englanninkielisiä sähköposteja."
+
+msgid "You have already added and verified this address."
+msgstr "Olet jo lisännyt ja varmistanut tämän osoitteen."
+
+#, python-brace-format
+msgid "A verification email has been sent to {0}."
+msgstr "Varmistussähköposti on lähetetty osoitteeseen {0}."
+
+msgid "Your notification settings have been changed."
+msgstr "Ilmoitusasetuksesi on tallennettu."
+
+msgid "Success!"
+msgstr "Onnistui!"
+
+msgid "Your email address is now verified."
+msgstr "Sähköpostiosoitteesi on nyt varmistettu."
+
+msgid "Address Taken"
+msgstr "Osoite käytössä"
+
+msgid "This email address is already connected to a different Liberapay account."
+msgstr "Tämä sähköpostiosoite on jo liitetty muuhun Liberapay-tiliin."
+
+msgid "Already Verified"
+msgstr "Varmistettu jo"
+
+msgid "This email address has already been verified."
+msgstr "Tämä sähköpostiosoite on jo varmistettu."
+
+msgid "Expired"
+msgstr "Vanhentunut"
+
+msgid "The verification code has expired."
+msgstr "Tarkistuskoodi on vanhentunut."
+
+msgid "Failure"
+msgstr "Epäonnistui"
+
+msgid "The verification code is invalid."
+msgstr "Varmistuskoodi oli väärä."
+
+msgid "Missing Info"
+msgstr "Tiedot puuttuvat"
+
+msgid "Please check that the link you clicked on or copy-pasted hasn't been truncated or altered in any way."
+msgstr "Tarkista, että klikkaamasi tai copypastettamasi linkki ei ollut rikkinäinen tai jollain tavalla muuttunut."
+
+msgid "Password"
+msgstr "Salasana"
+
+msgid "Manage your email addresses"
+msgstr "Hallinnoi sähköpostiosoitteitasi"
+
+msgid "Liberapay needs your support"
+msgstr "Liberapay tarvitsee tukeasi"
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments and is only funded by the donations to {0}its own account{1}, please consider chipping in:"
+msgstr "Liberapay ei ota siivua maksuista, ja saa rahoituksensa vain {0}omalle tilillensä{1} tehdyistä lahjoituksista. Harkitse osallistuvasi:"
+
+msgid "Support Liberapay"
+msgstr "Tue Liberapay-palvelua"
+
+msgid "Building Liberapay is a lot of work, and there still is much to do, but our developers, translators, and other contributors are severely underpaid, and it's slowing down our progress."
+msgstr "Liberapay-palvelun rakentaminen on työlästä, ja on vielä paljon tehtävää, mutta kehittäjämme, kääntäjämme ja muut osallistujamme eivät saa hommasta paljoakaan rahaa, mikä hidastaa edistymistämme."
+
+#, python-brace-format
+msgid "You give {0} per week."
+msgstr "Annat {0} viikoittain."
+
+#, python-brace-format
+msgid "You have {0} in your Liberapay wallet."
+msgstr "Liberapay-lompakossasi on {0}."
+
+#, python-brace-format
+msgid "Your donations are only funded for another week."
+msgid_plural "Your donations are funded for another {n} weeks."
+msgstr[0] "Lahjoituksesi ovat voimassa enää vain viikon."
+msgstr[1] "Lahjoituksesi ovat voimassa vielä {n} viikkoa."
+
+#, python-brace-format
+msgid "Your donations in {currency} are only funded for another week."
+msgid_plural "Your donations in {currency} are funded for another {n} weeks."
+msgstr[0] "Lahjoituksesi valuutassa {currency} ovat voimassa enää vain viikon."
+msgstr[1] "Lahjoituksesi valuutassa {currency} ovat voimassa vielä {n} viikkoa."
+
+msgid "You need to transfer money to your wallet to fund your donations."
+msgstr "Sinun tulee siirtää rahaa lompakkoosi, jotta lahjoituksillasi olisi katetta."
+
+#, python-brace-format
+msgid "You need to transfer money to your wallet to fund your donations in {currency}."
+msgstr "Sinun tulee siirtää rahaa lompakkoosi, jotta {currency}-määräisillä lahjoituksillasi olisi katetta."
+
+#, python-brace-format
+msgid "Your donations are funded by your income: you receive {income} and give back {donations_amount} (per week)."
+msgstr "Lahjoituksesi rahoitetaan tuloillasi: Saat {income} ja annat eteenpäin {donations_amount} (viikossa)."
+
+#, python-brace-format
+msgid "Your donations in {currency} are funded by your income: you receive {income} and give back {donations_amount} (per week)."
+msgstr "{currency}-määräiset lahjoituksesi rahoitetaan tuloillasi: Saat {income} ja annat eteenpäin {donations_amount} (viikossa)."
+
+msgid "Recipient"
+msgstr "Vastaanottaja"
+
+msgid "Created"
+msgstr "Luotu"
+
+msgid "Modified"
+msgstr "Muutettu"
+
+msgid "Active?"
+msgstr "Aktiivinen?"
+
+msgid "No: the donee hasn't filled the identity form"
+msgstr "Ei, vastaanottaja ei ole täyttänyt henkilöllisyyslomaketta"
+
+msgid "No: the donee's account is temporarily suspended"
+msgstr "Ei, vastaanottajan tili on väliaikaisesti jäädytetty"
+
+msgid "No: the donee's account is closed"
+msgstr "Ei, vastaanottajan tili on suljettu"
+
+msgid "No: the recipient no longer accepts donations"
+msgstr "Ei, kohde ei enää ota vastaan lahjoituksia"
+
+msgid "No: insufficient funds"
+msgstr "Ei, kate ei riitä"
+
+msgid "Recently Cancelled"
+msgstr "Hiljattain peruutettu"
+
+msgid "within the last 30 days"
+msgstr "viimeisen 30 päivän aikana"
+
+msgid "Cancelled"
+msgstr "Peruutettu"
+
+msgid "Are you sure you want to change the type of your account? For legal reasons we will have to create a new account for you in our payment partner's system, and transfer the money from your old account."
+msgstr "Haluatko varmasti muuttaa tilin tyyppiä? Lakiteknisistä syistä meidän pitää tehdä sinulle uusi tili maksukumppanimme järjestelmässä, ja siirtää raha vanhalta tililtäsi."
+
+msgid "We can't change the type of your account during payday, please try again in a few minutes."
+msgstr "Emme voi muuttaa tilisi tyyppiä Maksupäivänä. Odota muutama minuutti."
+
+msgid "Are you sure you want to change your identity information? If you do, you may have to go through the identity verification process again."
+msgstr "Haluatko varmasti muuttaa henkilöllisyystietojasi? Voit joutua käymään henkilöllisyyden tarkistusprosessin läpi uudelleen."
+
+msgid "You haven't filled all the required fields."
+msgstr "Et ole täyttänyt kaikkia pakollisia kenttiä."
+
+msgid "Invalid date of birth."
+msgstr "Syntymäpäivä virheellinen."
+
+msgid "Your identity information has been updated."
+msgstr "Henkilöllisyystietosi on päivitetty."
+
+msgid "Your identity information has been registered."
+msgstr "Henkilöllisyystietosi on kirjattu."
+
+msgid "You have to agree to MangoPay's Terms of Service."
+msgstr "Sinun pitää hyväksyä MangoPayn käyttöehdot."
+
+msgid "JavaScript is required"
+msgstr "JavaScript vaaditaan"
+
+msgid "Level 2"
+msgstr "Taso 2"
+
+msgid "You have completed the identity verification process, the amount of money you can give and receive per year is no longer limited."
+msgstr "Henkilöllisyytesi on tarkastettu, joten tililläsi ei enää ole vuosittaisia rahan lähetys- ja vastaanottamisrajoituksia."
+
+#, python-brace-format
+msgid "If you give more than {0} in a year, or receive more than {1} in a year, or if your account shows signs of suspicious activity, then you will have to provide additional information:"
+msgstr "Jos annat yli {0} vuodessa, tai vastaanotat yli {1} vuodessa, tai tililläsi ilmenee epäilystä herättävää toimintaa, sinun pitää antaa lisätietoja:"
+
+msgid "Income Shares"
+msgstr "Tulo-osuudet"
+
+#, python-brace-format
+msgid "{0} receives {1} per week"
+msgstr "{0} vastaanottaa {1} viikoittain"
+
+msgid "You can't receive money until you've filled the identity form in your account settings."
+msgstr "Et voi vastaanottaa rahaa ennen kuin olet täyttänyt henkilöllisyyslomakkeen tilisi asetuksissa."
+
+#, python-brace-format
+msgid "You are not a member of the {0} team."
+msgstr "Et ole ryhmän {0} jäsen."
+
+#, python-brace-format
+msgid "Your take is now {0} (you can't go higher this week)."
+msgstr "Osuutesi on nyt {0} (et voi ylittää sitä tällä viikolla)."
+
+#, python-brace-format
+msgid "Your take is now {0}."
+msgstr "Osuutesi on nyt {0}."
+
+#, python-brace-format
+msgid "{username}'s profile"
+msgstr "Käyttäjän {username} profiili"
+
+msgid "Edit"
+msgstr "Muokkaa"
+
+msgid "History"
+msgstr "Historia"
+
+#, python-brace-format
+msgid "{0} joined {1} ago."
+msgstr "{0} liittyi {1} sitten."
+
+msgid "No data to show."
+msgstr "Ei näytettäviä tietoja."
+
+msgid "View income history"
+msgstr "Näytä tulohistoria"
+
+msgid "Euros Received Per Week"
+msgstr "Euroa vastaanotettu viikossa"
+
+msgid "weeks"
+msgstr "viikko"
+
+msgid "Number of Patrons Per Week"
+msgstr "Tukijoita viikossa"
+
+msgid "Invoice documents are private."
+msgstr "Tulodokumentit ovat yksityisiä."
+
+msgid "The message is too long."
+msgstr "Viesti on liian pitkä."
+
+#, python-brace-format
+msgid "Invoice #{0}"
+msgstr "Lasku #{0}"
+
+msgid "Please input a short message explaining why you are rejecting this invoice:"
+msgstr "Syötä lyhyt viesti selittääksesi, miksi hylkäät tämän laskun:"
+
+msgid "Short explanation"
+msgstr "Lyhyt selite"
+
+msgid "Reject"
+msgstr "Hylkää"
+
+msgid "The invoice is ready, please check that everything is correct, then click the button below to send it."
+msgstr "Laksu on valmis. Varmista, että kaikki täsmää, ja sitten klikkaa alla olevaa nappia lähettääksesi."
+
+msgid "This invoice has been paid."
+msgstr "Lasku on maksettu."
+
+msgid "This invoice has been rejected."
+msgstr "Lasku on hylätty."
+
+#, python-brace-format
+msgid "From: {0}"
+msgstr "Lähettäjä: {0}"
+
+#, python-brace-format
+msgid "To: {0}"
+msgstr "Kohde: {0}"
+
+#, python-brace-format
+msgid "Date: {0}"
+msgstr "Päiväys: {0}"
+
+#, python-brace-format
+msgid "Amount: {0}"
+msgstr "Määrä: {0}"
+
+msgid "Details:"
+msgstr "Yksityiskohdat:"
+
+msgid "Documents:"
+msgstr "Dokumentit:"
+
+msgid "Download"
+msgstr "Lataa"
+
+msgid "Send"
+msgstr "Lähetä"
+
+msgid "Accept and Pay"
+msgstr "Hyväksy ja maksa"
+
+#, python-brace-format
+msgid "Message: {0}"
+msgstr "Viesti: {0}"
+
+#, python-brace-format
+msgid "Status: {0}"
+msgstr "Tila: {0}"
+
+#, python-brace-format
+msgid "Invoices - {username}"
+msgstr "Laskut – {username}"
+
+msgid "Nothing to show."
+msgstr "Ei näytettävää."
+
+#, python-brace-format
+msgid "You are not allowed to invoice {0}."
+msgstr "Et saa laskuttaa kohdetta {0}."
+
+msgid "The description is too short."
+msgstr "Kuvaus on liian lyhyt."
+
+msgid "The description is too long."
+msgstr "Kuvaus on liian pitkä."
+
+msgid "The details are too long."
+msgstr "Yksityiskohtalistaus on liian pitkä."
+
+#, python-brace-format
+msgid "Invoice {someone}"
+msgstr "Lasku {someone}"
+
+msgid "Nature"
+msgstr "Tyyppi"
+
+msgid "(Liberapay only supports one kind of invoice for now.)"
+msgstr "(Liberapay tukee toistaiseksi vain yhdenlaisia laskuja.)"
+
+msgid "Description"
+msgstr "Kuvaus"
+
+msgid "A short description of the invoice"
+msgstr "Lyhyt kuvaus laskusta"
+
+msgid "Details (optional)"
+msgstr "Yksityiskohdat (vapaaehtoinen)"
+
+msgid "Details of the invoice (e.g. the breakdown of the amount into its components)"
+msgstr "Kuvaus laskun sisällöstä (esim. miten kokonaissumma jakautuu eri työsuoritteisiin)"
+
+msgid "Documents (private)"
+msgstr "Dokumentit (yksityinen)"
+
+msgid "A reimbursement request is more likely to be accepted if you provide proof that the expense actually happened."
+msgstr "Korvauspyyntö hyväksytään todennäköisemmin, jos toimitat todisteen siitä, että kustannus todella tapahtui."
+
+#, python-brace-format
+msgid "Only the administrators of {0} will be able to download these files."
+msgstr "Vain ryhmän {0} ylläpitäjät voivat ladata nämä tiedostot."
+
+#, python-brace-format
+msgid "Allowed file extensions: {0}. Maximum file size: {1}MB."
+msgstr "Sallitut tiedostomuodot: {0}. Tiedoston maksimikoko: {1} MB."
+
+msgid "We will not store these documents forever, archiving them for the long term is your responsibility."
+msgstr "Emme säästä dokumentteja iän kaiken. Niiden pitkäaikainen arkistoiminen on oma velvollisuutesi."
+
+msgid "You are not invited to join this team."
+msgstr "Et ole saanut kutsua tähän ryhmään."
+
+msgid "You have already accepted this invitation."
+msgstr "Olet jo hyväksynyt tämän kutsun."
+
+msgid "You have already refused this invitation."
+msgstr "Olet jo hylännyt tämän kutsun."
+
+msgid "You are not a member of this team."
+msgstr "Et ole tämän ryhmän jäsen."
+
+msgid "User not found."
+msgstr "Käyttäjää ei löytynyt."
+
+msgid "A team can't join a team"
+msgstr "Ryhmä ei voi olla ryhmän jäsen"
+
+msgid "You can't invite an inactive user to join a team."
+msgstr "Et voi kutsua ei-aktiivista käyttäjää ryhmään."
+
+#, python-brace-format
+msgid "{0} has already been invited to join this team {1} ago."
+msgstr "{0} on jo kutsuttu ryhmään {1} sitten."
+
+#, python-brace-format
+msgid "{0} has already refused to join this team {1} ago."
+msgstr "{0} on jo kieltäytynyt liittymästä ryhmään {1} sitten."
+
+#, python-brace-format
+msgid "{0} has been invited to the team."
+msgstr "{0} on kutsuttu ryhmään."
+
+#, python-brace-format
+msgid "{0} is already a member of this team."
+msgstr "{0} on jo tämän ryhmän jäsen."
+
+msgid "Are you sure you want to leave this team?"
+msgstr "Haluatko varmasti lähteä tästä ryhmästä?"
+
+msgid "You are now a member of the team."
+msgstr "Olet nyt ryhmän jäsen."
+
+msgid "Mark all notifications as read"
+msgstr "Merkitse kaikki ilmoitukset luetuiksi"
+
+msgid "No notifications to show."
+msgstr "Ei näytettäviä ilmoituksia."
+
+#, python-brace-format
+msgid "liberapay_receipt_{number}"
+msgstr "liberapay_kuitti_{number}"
+
+msgid "Receipt"
+msgstr "Kuitti"
+
+#, python-brace-format
+msgid "We confirm the receipt of a transfer initiated by {payer} on {date}."
+msgstr "Siirto maksajalta {payer} on vahvistettu saapuneeksi {date}."
+
+#, python-brace-format
+msgid "Of the {0} that were sent, {1} went into the account of {owner_name} ({link}), and {2} were paid in transaction fees."
+msgstr "Lähetetystä {0} summasta {1} meni käyttäjän {owner_name} tilille ({link}) ja {2} meni kuluihin."
+
+msgid "Beneficiaries"
+msgstr "Hyödynsaajat"
+
+#, python-brace-format
+msgid "The money will fund the donations of {name} on Liberapay. The table below shows the donations as they were when the payment was initiated ({datetime}, UTC)."
+msgstr "Summalla rahoitetaan käyttäjän {name} lahjoitukset Liberapay-palvelussa. Allaolevasta taulukosta näkyy lahjoitukset sellaisina kuin ne olivat silloin, kun maksu aloitettiin ({datetime}, UTC)."
+
+msgid "Amount per week"
+msgstr "Viikoittainen määrä"
+
+msgid "Payment Details"
+msgstr "Maksun tiedot"
+
+#, python-brace-format
+msgid "Payment method: {0}"
+msgstr "Maksumenetelmä: {0}"
+
+#, python-brace-format
+msgid "Debited card: {number} ({brand}, {country})"
+msgstr "Veloitettu kortti: {number} ({brand}, {country})"
+
+#, python-brace-format
+msgid "Debited account: {0}"
+msgstr "Veloitettu tili: {0}"
+
+#, python-brace-format
+msgid "Execution date: {0}"
+msgstr "Suorituspäiväys: {0}"
+
+#, python-brace-format
+msgid "Transaction ID: {0}"
+msgstr "Tapahtumatunnus: {0}"
+
+msgid "This document is not an invoice."
+msgstr "Tämä dokumentti ei ole lasku."
+
+#, python-brace-format
+msgid "{0} receives {1} per week."
+msgstr "{0} saa {1} viikoittain."
+
+msgid "You are not a member of any team."
+msgstr "Et ole minkään ryhmän jäsen."
+
+msgid "Details of Donations"
+msgstr "Lahjoitusten yksityiskohtaiset tiedot"
+
+msgid "The table below lists the donations you receive, grouped by amount."
+msgstr "Allaolevassa taulussa listataan vastaanottamasi lahjoitukset määrittäin."
+
+msgid "Tip Amount"
+msgstr "Lahjan summa"
+
+msgid "Count"
+msgstr "Lukumäärä"
+
+msgid "Percentages"
+msgstr "Prosentit"
+
+#, python-brace-format
+msgid "{x_percent} of donations"
+msgstr "{x_percent} lahjoituksista"
+
+#, python-brace-format
+msgid "{x_percent} of total income"
+msgstr "{x_percent} kokonaistuloista"
+
+msgid "Your profile has been updated."
+msgstr "Profiilisi on päivitetty."
+
+#, python-brace-format
+msgid "{username}'s Repositories"
+msgstr "Käyttäjän {username} repositoriot"
+
+msgid "We can also import lists of repositories for your teams:"
+msgstr "Voimme myös noutaa repositoriolistat ryhmistäsi:"
+
+#, python-brace-format
+msgid "You don't have any {platform} account connected to your profile."
+msgstr "Profiiliisi ei ole liitetty yhtään {platform}-tunnusta."
+
+#, python-brace-format
+msgid "Connect {0} account"
+msgstr "Liitä {0}-tili"
+
+#, python-brace-format
+msgid "We found {n} repository in your {platform} account, {time} ago."
+msgid_plural "A list of {n} repositories has been imported from your {platform} account, {time} ago."
+msgstr[0] "Löysimme {n} repositorion {platform}-tililtäsi, {time} sitten."
+msgstr[1] "Toimme {n} repositoriota {platform}-tililtäsi, {time} sitten."
+
+msgid "No repositories found."
+msgstr "Repositorioita ei löytynyt."
+
+msgid "Next Page →"
+msgstr "Seuraava sivu →"
+
+#, python-brace-format
+msgid "Starred Repositories on {platform}"
+msgstr "Tähtimerkityt repositoriot {platform}-palvelussa"
+
+msgid "Starred Repositories"
+msgstr "Tähtimerkityt repositoriot"
+
+msgid "We can import a list of repositories you have starred from:"
+msgstr "Voimme tuoda tähtimerkitsemäsi repositoriot seuraavasta palvelusta:"
+
+#, python-brace-format
+msgid "Your {platform} account needs to be reconnected."
+msgstr "{platform}-tunnuksesi on kytkettävä uudelleen."
+
+#, python-brace-format
+msgid "You have starred {n} repository on {platform}."
+msgid_plural "You have starred {n} repositories on {platform}."
+msgstr[0] "Olet tähtimerkinnyt {n} repositorion palvelussa {platform}."
+msgstr[1] "Olet tähtimerkinnyt {n} repositoriota palvelussa {platform}."
+
+msgid "The BIC you provided appears to be invalid."
+msgstr "Syöttämäsi BIC-koodi näyttäisi olevan virheellinen."
+
+msgid "You still have money in this Liberapay account, please choose a disbursement method below or contact support."
+msgstr "Tällä Liberapay-tililläsi on yhä rahaa. Valitse alta jokin palautusmenetelmä, tai ota yhteyttä tukeen."
+
+msgid "Close Account"
+msgstr "Sulje tili"
+
+msgid "Try Again Later"
+msgstr "Yritä myöhemmin uudelleen"
+
+msgid "Sorry, we're running payday right now, and we're not set up to close accounts while payday is running. Please check back in a few hours."
+msgstr "Pahoittelemme, mutta meillä on juuri nyt käynnissä Maksupäivä. Maksupäivän aikana emme voi sulkea tilejä. Yritä uudelleen muutaman tunnin kuluttua."
+
+#, python-brace-format
+msgid "You have {0} in your wallet. What should we do with it?"
+msgstr "Lompakossasi on {0}. Mitä meidän pitäisi tehdä sen kanssa?"
+
+msgid "Withdraw it"
+msgstr "Nosta tämä summa"
+
+#, python-brace-format
+msgid "Give it to the {0}people I donate to{1}"
+msgstr "Anna se niille {0}joille lahjoitan{1}"
+
+msgid "If neither option works for you, please contact support@liberapay.com."
+msgstr "Jos kumpikaan näistä ei käy, ota yhteyttä asiakaspalveluun: support@liberapay.com (englanniksi)."
+
+msgid "You have a pending transfer to your bank account. If it fails, the money will reappear in your wallet and your account will be automatically reopened."
+msgstr "Sinulla on keskeneräinen pankkisiirto pankkitilillesi. Jos siirto epäonnistuu, raha palautuu lompakkoosi ja tilisi avautuu automaattisesti uudelleen."
+
+msgid "Data retention"
+msgstr "Tietojen säilytys"
+
+msgid "We don't erase your email address and password immediately, so for a while you'll be able to reopen your account by simply logging in, until your account is definitively archived."
+msgstr "Emme tyhjennä sähköpostiosoitettasi ja salasanaasi välittömästi, joten jonkin aikaa pystyt avaamaan tilisi uusiksi yksinkertaisesti kirjautumaan sisään siihen asti, kunnes tilisi todella arkistoidaan."
+
+msgid "We will start to erase the personal data attached to your account 7 days after it is closed. This delay is meant to protect your account from an accidental or malicious closure."
+msgstr "Aloitamme tiliin kytkettyjen henkilötietojen poistamisen seitsemän päivän kuluttua tilin sulkemisesta. Viiveen tarkoitus on suojella tiliä vahingossa tai vahingoittamistarkoituksissa tehdyiltä sulkemisilta."
+
+msgid "Identity information and transaction records are kept for as long as is necessary to comply with all legal obligations."
+msgstr "Henkilötiedot ja tapahtumatietueet säilytetään niin pitkään kuin on tarpeen lakisyistä johtuen."
+
+msgid "We may give your username to someone else if they ask for it, but not for at least a year after you close your account (unless we determine that you've been infringing a trademark)."
+msgstr "Saatamme mainita käyttäjätunnuksesi jollekulle toiselle kysyttäessä, mutta emme ainakaan vuoteen tilisi sulkemisen jälkeen (paitsi jos saamme tietää, että olet loukannut tavaramerkkiä)."
+
+msgid "Ready?"
+msgstr "Oletko valmis?"
+
+msgid "Yes, close my Liberapay account"
+msgstr "Kyllä, sulje Liberapay-tilini"
+
+msgid "Incorrect password"
+msgstr "Väärä salasana"
+
+msgid "Your password has been changed."
+msgstr "Salasanasi on vaihdettu."
+
+msgid "Account"
+msgstr "Tili"
+
+msgid "Account type"
+msgstr "Tilin tyyppi"
+
+msgid "modify"
+msgstr "muuta"
+
+msgid "not modifiable"
+msgstr "ei voi muuttaa"
+
+#, python-brace-format
+msgid "You are now donating {0} per week to {1}. Thank you!"
+msgstr "Lahjoitat nyt {0} viikoittain käyttäjälle {1}. Kiitos!"
+
+#, python-brace-format
+msgid "You are now donating {0} per month to {1}. Thank you!"
+msgstr "Lahjoitat nyt {0} kuukausittain käyttäjälle {1}. Kiitos!"
+
+#, python-brace-format
+msgid "You are now donating {0} per year to {1}. Thank you!"
+msgstr "Lahjoitat nyt {0} vuosittain käyttäjälle {1}. Kiitos!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per week to {1}. Thank you!"
+msgstr "Olet nyt luvannut lahjoittaa {0} viikoittain käyttäjälle {1}. Kiitos!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per month to {1}. Thank you!"
+msgstr "Olet nyt luvannut lahjoittaa {0} kuukausittain käyttäjälle {1}. Kiitos!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per year to {1}. Thank you!"
+msgstr "Olet nyt luvannut lahjoittaa {0} vuosittain käyttäjälle {1}. Kiitos!"
+
+msgid "The donation amount is missing."
+msgstr "Lahjoitussumma puuttuu."
+
+#, python-brace-format
+msgid "Your donation to {0} has been stopped."
+msgstr "Lahjoitus käyttäjälle {0} on pysäytetty."
+
+msgid "Export History"
+msgstr "Lataa historia"
+
+msgid "awaiting confirmation"
+msgstr "odottaa vahvistusta"
+
+msgid "preparing"
+msgstr "valmistelussa"
+
+msgid "pending"
+msgstr "odottaa"
+
+msgid "failed"
+msgstr "epäonnistunut"
+
+msgid "succeeded"
+msgstr "onnistunut"
+
+#, python-brace-format
+msgid "You have approximately {converted_amount} in your account (exactly: {exact_amounts})."
+msgstr "Tililläsi on noin {converted_amount} (tarkalleen {exact_amounts})."
+
+#, python-brace-format
+msgid "You have {money_amount} in your account."
+msgstr "Tililläsi on {money_amount}."
+
+#, python-brace-format
+msgid "Their balance is {0}."
+msgstr "Hänen/heidän saldonsa on {0}."
+
+msgid "Account Statement"
+msgstr "Tiliote"
+
+#, python-brace-format
+msgid "Total money sent: {0}"
+msgstr "Rahaa lähetetty yhteensä: {0}"
+
+#, python-brace-format
+msgid "{money_amount} in recurrent donations to {n} person"
+msgid_plural "{money_amount} in recurrent donations to {n} people"
+msgstr[0] "{money_amount} toistuvassa lahjoituksessa {n} henkilölle"
+msgstr[1] "{money_amount} toistuvissa lahjoituksissa {n} henkilölle"
+
+msgid "Export as CSV"
+msgstr "Lataa CSV-tiedostona"
+
+#, python-brace-format
+msgid "{money_amount} in expense reimbursements to {n} person"
+msgid_plural "{money_amount} in expense reimbursements to {n} people"
+msgstr[0] "{money_amount} kustannushyvityksessä {n} henkilölle"
+msgstr[1] "{money_amount} kustannushyvityksissä {n} henkilölle"
+
+#, python-brace-format
+msgid "Total money received: {0}"
+msgstr "Rahaa vastaanotettu yhteensä: {0}"
+
+#, python-brace-format
+msgid "{money_amount} in recurrent donations from {n} donor"
+msgid_plural "{money_amount} in recurrent donations from {n} donors"
+msgstr[0] "{money_amount} toistuvassa lahjoituksessa {n} lahjoittajalta"
+msgstr[1] "{money_amount} toistuvissa lahjoituksissa {n} lahjoittajalta"
+
+#, python-brace-format
+msgid "{money_amount} in expense reimbursements from {n} organization"
+msgid_plural "{money_amount} in expense reimbursements from {n} organizations"
+msgstr[0] "{money_amount} kulukorvauksissa yhdeltä järjestöltä"
+msgstr[1] "{money_amount} kulukorvauksissa {n} järjestöltä"
+
+msgid "End of day balance"
+msgstr "Tase päivän lopussa"
+
+msgid "Fees"
+msgstr "Kulut"
+
+msgid "The amount you should see on your bank account statement."
+msgstr "Määrä, jonka pitäisi näkyä pankkisi tiliotteella."
+
+msgid "Amount in bank"
+msgstr "Määrä pankissa"
+
+#, python-brace-format
+msgid "Weekly Payday #{0}"
+msgstr "Viikoittainen Maksupäivä №{0}"
+
+msgid "refund"
+msgstr "palautus"
+
+msgid "withdrawal"
+msgstr "otto"
+
+msgid "deposit"
+msgstr "pano"
+
+#, python-brace-format
+msgid "refund of failed withdrawal (error message: {0})"
+msgstr "epäonnistuneen oton palautus (virheilmoitus: {0})"
+
+msgid "canceled"
+msgstr "peruttu"
+
+#, python-brace-format
+msgid "error message: {0}"
+msgstr "virheilmoitus: {0}"
+
+#, python-brace-format
+msgid "anonymous donation for your role in the {0} team"
+msgstr "nimetön lahjoitus roolistasi ryhmässä {0}"
+
+msgid "donation refund"
+msgstr "lahjoituksen palautus"
+
+#, python-brace-format
+msgid "reimbursement of {link_open}expense #{invoice_id}{link_close} from {payer}"
+msgstr "kulukorvaus koskien {link_open}laskua #{invoice_id}{link_close} maksajalta {payer}"
+
+msgid "anonymous donation"
+msgstr "nimetön lahjoitus"
+
+msgid "one-off donation from someone closing their account"
+msgstr "kertaluontoinen lahjoitus tilinsä sulkeneelta"
+
+msgid "chargeback"
+msgstr "takaisinperintä"
+
+msgid "debt repayment"
+msgstr "velan takaisinmaksu"
+
+msgid "currency exchange"
+msgstr "valuutanvaihto"
+
+#, python-brace-format
+msgid "final gift to {0}"
+msgstr "viimeinen lahja→{0}"
+
+#, python-brace-format
+msgid "donation to {0} for their role in the {1} team"
+msgstr "lahjoitus käyttäjälle {0} roolistaan ryhmässä {1}"
+
+msgid "refund of anonymous donation"
+msgstr "nimettömän lahjoituksen palautus"
+
+#, python-brace-format
+msgid "payment of {link_open}expense #{invoice_id}{link_close} to {payee}"
+msgstr "{link_open}laskun #{invoice_id}{link_close} maksu käyttäjälle {payee}"
+
+#, python-brace-format
+msgid "donation to {0}"
+msgstr "lahjoitus→{0}"
+
+msgid "There were no transactions during this period."
+msgstr "Tälle ajanjaksolle ei ole tapahtumia."
+
+msgid "Adding Money"
+msgstr "Rahan lisääminen"
+
+msgid "We don't allow adding money when your donations are already funded by your income. If this is a problem for you please send an email to support@liberapay.com explaining why."
+msgstr "Kun lahjoituksesi saavat katteen jo tuloistasi, emme salli rahan lisäämistä. Jos tämä ei menettele, selitä meille miksi. Sähköposti: support@liberapay.com (englanniksi)."
+
+#, python-brace-format
+msgid "You have a pending {payment_method} payment for {money_amount}. {link_open}Details{link_close}"
+msgstr "Sinulla on jonossa {money_amount} arvoinen {payment_method}-maksu. {link_open}Lisätietoja{link_close}"
+
+msgid "Please choose a payment method to add money:"
+msgstr "Valitse maksumenetelmä rahan lisäämiseksi:"
+
+msgid "Credit/Debit Card"
+msgstr "Credit/Debit -kortti"
+
+msgid "Easy and instantaneous"
+msgstr "Helppo ja välitön"
+
+#, python-brace-format
+msgid "Fees: {0}% + {1}"
+msgstr "Kulut: {0} % + {1}"
+
+msgid "To an account in Europe"
+msgstr "Eurooppalaiselle tilille"
+
+msgid "Currently unavailable"
+msgstr "Tällä hetkellä ei käytettävissä"
+
+msgid "Cheapest for small amounts¹"
+msgstr "Halvin pienille määrille¹"
+
+msgid "Cheaper¹ but cumbersome"
+msgstr "Halvempi¹ mutta kömpelö"
+
+#, python-brace-format
+msgid "Fee: {0}%"
+msgstr "Kulut: {0} %"
+
+msgid "Eurozone only"
+msgstr "Vain euroalue"
+
+msgid "Best for regular payments"
+msgstr "Paras säännöllisiin maksuihin"
+
+msgid "You haven't set up any donations yet, once you do you'll be prompted to add money to your account."
+msgstr "Et ole vielä päättänyt lahjoittaa kenellekään. Sitten kun lahjoitat, sinua pyydetään lisäämään rahaa tilillesi."
+
+msgid "About Fees"
+msgstr "Kuluista"
+
+#, python-brace-format
+msgid "The fees are those of our payment processors, Liberapay is only funded by the donations to {0}its own account{1}."
+msgstr "Nämä kulut koskevat maksunkäsittelyjärjestelmiämme. Liberapay itse saa rahoituksensa pelkästään lahjoituksista {0}omalle tililleen{1}."
+
+msgid "¹ Unless your bank also charges you for the transfer. We have no control or visibility over that."
+msgstr "¹ Paitsi jos oma pankkisi veloittaa sinua siirrosta. Meillä ei ole hallintavaltaa siihen eikä edes mahdollisuutta nähdä kyseisiä kustannuksia."
+
+msgid "An unknown error occurred."
+msgstr "Tuntematon virhe tapahtui."
+
+msgid "The email has been sent."
+msgstr "Sähköposti on lähetetty."
+
+msgid "This payment method is currently unavailable. We apologize for the inconvenience."
+msgstr "Tämä maksumenetelmä ei ole tällä hetkellä käytettävissä. Pahoittelemme häiriötä."
+
+msgid "Why are you trying to put more money into your wallet? Please contact support@liberapay.com if you have a legitimate reason."
+msgstr "Miksi yrität lisätä lompakkoosi rahaa? Kirjoita meille (support@liberapay.com, englanniksi), jos sinulla on pätevä syy."
+
+#, python-brace-format
+msgid "'{0}' is not an acceptable amount (min={1}, max={2})"
+msgstr "”{0}” ei ole kelvollinen määrä. Sallitut rajat: {1}—{2}"
+
+msgid "This bank wire has been canceled."
+msgstr "Pankkisiirto on peruuntunut."
+
+#, python-brace-format
+msgid "The attempt to prepare a bank wire transfer of {0} has failed. Error message: {1}"
+msgstr "Pankkisiirron {0} valmistelu on epäonnistunut. Virheilmoitus: {1}"
+
+msgid "Email me this information"
+msgstr "Lähetä minulle nämä tiedot sähköpostitse"
+
+msgid "Wire reference codes are not reusable. It's not yet possible to set up a recurrent transfer from your bank account to Liberapay."
+msgstr "Pankkiviitteet (wire reference code) ovat kertakäyttöisiä. Ei ole vielä mahdollista järjestää toistuvaa siirtoa pankkitililtäsi Liberapay-palveluun."
+
+msgid "We will send you an email once we know whether your payment has succeeded or failed."
+msgstr "Lähetämme sähköpostin sitten, kun tiedämme onko maksu onnistunut vai epäonnistunut."
+
+msgid "You have disabled some or all email notifications about bank wires."
+msgstr "Olet kieltänyt tietyt pankkisiirtoja koskevat sähköposti-ilmoitukset."
+
+msgid "Changed your mind? Cancel the payment to avoid receiving a failure notification next month:"
+msgstr "Muutitko mieltäsi? Peruuta maksu, jottet saisi ensi kuussa virheilmoitusta:"
+
+msgid "Request in progress, please wait…"
+msgstr "Pyyntö on käsittelyssä, odota…"
+
+#, python-brace-format
+msgid "Adding money to Liberapay via bank wire incurs a fee of {0}% from our payment processor."
+msgstr "Rahan lisääminen Liberapay-lompakkoon pankkisiirrolla aiheuttaa {0} % kulun veloituksen maksunkäsittelijältämme."
+
+msgid "Money sent by bank wire does not arrive instantly, but most transfers are completed within 4 business days."
+msgstr "Pankkisiirrolla lähetetty raha ei saavu välittömästi. Yleensä siirroissa kestää noin neljä arkipäivää."
+
+msgid "Please select a precomputed amount or input a custom one."
+msgstr "Valitse jokin näistä määristä, tai syötä vapaavalintainen määrä."
+
+#, python-brace-format
+msgid "{0} ({2}% fee included)"
+msgstr "{0} (sisältää {2}% kulun veloituksen)"
+
+#, python-brace-format
+msgid "Your donations will be funded for {n} week"
+msgid_plural "Your donations will be funded for {n} weeks"
+msgstr[0] "Lahjoituksillesi on katetta yhdeksi viikoksi"
+msgstr[1] "Lahjoituksillesi on katetta {n} viikoksi"
+
+#, python-brace-format
+msgid "<unused singular (hash=578803aaecf90d69fa606ab0f5a693e9)>"
+msgid_plural "Your donations will be funded for {n} weeks ({0})"
+msgstr[0] "kääk"
+msgstr[1] "Lahjoituksillesi on katetta {n} viikoksi ({0})"
+
+#, python-brace-format
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} kuukausi"
+msgstr[1] "{n} kuukautta"
+
+#, python-brace-format
+msgid "Custom amount (min={0}, max={1})"
+msgstr "Oma määrä ({0}—{1})"
+
+msgid "The provided postal address is incomplete."
+msgstr "Syötetty postiosoite on puutteellinen."
+
+msgid "The saved card data was not sufficient to complete the payment, please input your full card details to retry."
+msgstr "Tallennetut korttitiedot olivat riittämättömät maksun suorittamiseksi. Täytä kaikki tiedot kortista ja yritä uudelleen."
+
+#, python-brace-format
+msgid "{0} have been taken from your credit card, {1} went to your Liberapay wallet, {2} were paid in transaction fees."
+msgstr "{0} nostettiin luottokortillasi. {1} meni Liberapay-lompakkoosi, ja {2} meni rahansiirtokuluihin."
+
+#, python-brace-format
+msgid "The attempt to take {0} from your credit card has failed. Error message: {1}"
+msgstr "Yritys nostaa {0} luottokortiltasi on epäonnistunut. Virheilmoitus: {1}"
+
+msgid "View Receipt"
+msgstr "Näytä kuitti"
+
+#, python-brace-format
+msgid "Adding money to Liberapay via credit/debit card incurs a fee of {0}% + {1}."
+msgstr "Rahan lisääminen Liberapay-lompakkoon luottokortilla aiheuttaa {0} % + {1} kulun veloituksen maksunkäsittelijältämme."
+
+msgid "Card payments are instantenous, and we will attempt to pull the full amount you choose as soon as you click the \"Proceed\" button below."
+msgstr "Korttimaksut ovat välittömiä, ja yritämme lunastaa täyden valitsemasi rahasumman heti, kun klikkaat toimeksiantonappia alla."
+
+msgid "Billing Address (optional)"
+msgstr "Laskutusosoite (ei pakollinen)"
+
+msgid "Card payments can sometimes be rejected when a billing address isn't provided, or if it doesn't match the card holder's address of record. To our knowledge only cards issued in the United States, the United Kingdom and Australia are currently checked in this manner."
+msgstr "Joskus korttimaksu saattaa päätyä hylätyksi, mikäli laskutusosoitetta ei ole syötetty, tai jos se ei täsmää kortinhaltijan tietoihin. Tietääkseemme tämä koskee vain USA:ssa, Yhdistyneessä Kuningaskunnassa sekä Australiassa myönnettyjä kortteja."
+
+msgid "Saved address:"
+msgstr "Tallennettu osoite:"
+
+msgid "Input the billing address"
+msgstr "Syötä laskutusosoite"
+
+msgid "Card"
+msgstr "Kortti"
+
+msgid "Warning: some of the card data you have input seems to be invalid. Proceed anyway?"
+msgstr "Varoitus: osa syöttämistäsi korttitiedoista näyttää virheellisiltä. Jatketaanko silti?"
+
+msgid "The request failed. Please make sure your browser is up-to-date, and disable any extension that blocks requests (e.g. NoScript), then try again."
+msgstr "Pyyntö epäonnistui. Varmista, että selaimesi on ajan tasalla, poista käytöstä pyyntöjä torjuvat laajennukset kuten NoScript, ja yritä uudestaan."
+
+msgid "Card number"
+msgstr "Kortin numero"
+
+msgid "The main number on the card, between 8 and 19 digits"
+msgstr "Kortin päällä lukeva numerosarja, 8—19 numeroa"
+
+msgid "This card number seems to be invalid, are you sure you didn't make a mistake?"
+msgstr "Kortin numero näyttää virheelliseltä. Oletko varma, ettet kirjoittanut väärin?"
+
+msgid "This card number is invalid."
+msgstr "Kortin numero on virheellinen."
+
+msgid "MM/YY"
+msgstr "KK/VV"
+
+msgid "Expiration date (4 digits)"
+msgstr "Päättymisaika (4 numeroa)"
+
+msgid "This expiration date is invalid."
+msgstr "Päättymisaika on virheellinen."
+
+msgid "CVV"
+msgstr "CVV"
+
+msgid "Verification code, usually 3 digits located on the back of the card"
+msgstr "Tarkistuskoodi, yleensä 3 numeron sarja kortin toisella puolella"
+
+msgid "This verification code seems to be invalid, are you sure you didn't make a mistake?"
+msgstr "Tarkistuskoodi vaikuttaa virheelliseltä. Oletko varma, ettet kirjoittanut väärin?"
+
+msgid "Remember the card number for next time"
+msgstr "Pidä kortin numero muistissa seuraavaa kertaa varten"
+
+msgid "Your card data is sent directly to our payment partner's system through an encrypted connection."
+msgstr "Korttisi tiedot lähetetään suoraan maksukumppanimme järjestelmään salatun yhteyden läpi."
+
+#, python-brace-format
+msgid "Direct debits in {currency} are not possible from {country}."
+msgstr "{currency}-määräiset suoraveloitukset eivät ole mahdollisia maasta {country}."
+
+#, python-brace-format
+msgid "{0} have been debited from your bank account, {1} went to your Liberapay wallet, {2} were paid in transaction fees."
+msgstr "{0} on veloitettu pankkitililtäsi. {1} meni Liberapay-lompakkoosi, {2} meni rahansiirtokuluihin."
+
+#, python-brace-format
+msgid "A direct debit of {0} has been initiated. If the transfer is successful {1} will arrive in your Liberapay wallet and {2} will be paid in fees."
+msgstr "{0} suoraveloitus on käynnistetty. Jos siirto onnistuu, {1} saapuu Liberapay-lompakkoosi ja {2} menee kuluihin."
+
+msgid "Direct debits take approximately 4 business days to complete."
+msgstr "Suoraveloitusten toteutumisessa kestää suunnilleen neljä arkipäivää."
+
+#, python-brace-format
+msgid "Adding money to Liberapay via direct debit incurs a fee of {0}."
+msgstr "Rahan lisääminen Liberapay-lompakkoon suoraveloituksella aiheuttaa {0} % kulun veloituksen maksunkäsittelijältämme."
+
+msgid "Bank Account"
+msgstr "Pankkitili"
+
+msgid "IBAN"
+msgstr "IBAN"
+
+msgid "Use another account"
+msgstr "Käytä toista tiliä"
+
+msgid "This IBAN is invalid."
+msgstr "Tämä IBAN on virheellinen."
+
+msgid "The following fields are about the legal owner of the bank account."
+msgstr "Seuraavat kentät koskevat pankkitilin laillista haltijaa."
+
+msgid "The amount cannot be zero."
+msgstr "Määrä ei voi olla nolla."
+
+#, python-brace-format
+msgid "The transaction fee would be high: {0}% ({1}/{2}). Proceed anyway?"
+msgstr "Maksun kulut olisivat korkeat: {0} % ({1}/{2}). Jatketaanko kuitenkin?"
+
+msgid "Withdrawing Money"
+msgstr "Rahan nosto"
+
+#, python-brace-format
+msgid "{0} have been taken from your Liberapay wallet. If the transfer is successful {1} will land in your bank account and {2} will be paid in fees."
+msgstr "Liberapay-lompakostasi on nostettu {0}. Jos siirto onnistuu, pankkitilillesi tupsahtaa {1} ja kuluihin menee {2}."
+
+#, python-brace-format
+msgid "The attempt to send {0} to your bank account has failed. Error message: {1}"
+msgstr "Yritys lähettää {0} pankkitilillesi epäonnistui. Virheilmoitus: {1}"
+
+msgid "Unfortunately you cannot withdraw that money yet, it is still in quarantine."
+msgstr "Valitettavasti et voi nostaa tätä rahaa vielä; se on yhä karanteenissa."
+
+#, python-brace-format
+msgid "Out of that, {0} is available for withdrawal, the rest is still in quarantine."
+msgstr "Tästä summasta {0} on nostettavissa. Loput ovat yhä karanteenissa."
+
+#, python-brace-format
+msgid "We quarantine money for {0} to protect ourselves from credit card fraud, sorry for the inconvenience."
+msgstr "Asetamme rahan karanteeniin suojellaksemme itseämme luottokorttihuijauksilta. Pahoittelemme tästä aiheutuvaa vaivaa. Karanteenin pituus on {0}."
+
+msgid "Which currency do you want to withdraw?"
+msgstr "Mitä valuuttaa haluat nostaa?"
+
+#, python-brace-format
+msgid "Withdrawing euros to a SEPA bank account is free, transfers to other countries cost {0} each. Withdrawing US dollars costs {1} per transfer regardless of the destination country."
+msgstr "Eurojen nostaminen SEPA-tileille on ilmaista; muihin maihin siirrot maksavat {0} / kpl. Yhdysvaltain dollarien nostaminen maksaa {1} siirtoa kohti kohdemaasta riippumatta."
+
+#, python-brace-format
+msgid "Withdrawing euros to a SEPA bank account is free, transfers to other countries cost {0} each."
+msgstr "Eurojen nostaminen SEPA-tileille on ilmaista; muihin maihin siirrot maksavat {0} kpl."
+
+#, python-brace-format
+msgid "Withdrawing US dollars costs {0} per transfer, whatever the destination country is."
+msgstr "Yhdysvaltain dollarien nostaminen maksaa {0} siirtoa kohti kohdemaasta riippumatta."
+
+#, python-brace-format
+msgid "You should keep at least {0} in your wallet to fund your donations this week."
+msgstr "Sinun kannattaa säilyttää ainakin {0} lompakossasi tämän viikon lahjoituksiasi varten."
+
+msgid "Bank account"
+msgstr "Pankkitili"
+
+msgid "Routing Number"
+msgstr "Pankin koodi (routing number / clearingnummer)"
+
+msgid "Account Number"
+msgstr "Tilinumero"
+
+msgid "Bank Account Type"
+msgstr "Tilin tyyppi"
+
+msgid "Bank Name"
+msgstr "Pankin nimi"
+
+msgid "Institution Number"
+msgstr "Laitoksen numero"
+
+msgid "Branch Code"
+msgstr "Haarakoodi (Branch Code / Grenkod)"
+
+msgid "Sort Code"
+msgstr "Pankkinumero (Sort Code / Clearing nummer)"
+
+msgid "SEPA / IBAN"
+msgstr "SEPA / IBAN"
+
+msgid "USA"
+msgstr "USA"
+
+msgid "Canada"
+msgstr "Kanada"
+
+msgid "UK"
+msgstr "Yhdistyneet Kuningaskunnat"
+
+msgid "Other"
+msgstr "Muu"
+
+msgid "checking"
+msgstr "käyttötili"
+
+msgid "savings"
+msgstr "säästötili"
+
+msgid "SWIFT codes are 8 or 11 characters long. The first 6 characters are letters, the rest can be letters or digits. Example: CMBRFR2BCME"
+msgstr "SWIFT-koodit ovat 8—11 merkkiä pitkiä. Ensimmäiset 6 ovat kirjaimia, ja loput voivat olla kirjaimia tai numeroita. Esimerkki: AABAFI22"
+
+msgid "only letters (a-z) and digits (0-9) are allowed"
+msgstr "vain kirjaimet (a–z) ja numerot (0–9) sallittu"
+
+msgid "This account number is invalid."
+msgstr "Tilinumerossa on virhe."
+
+msgid "The bank account must belong to you, sending money to third parties is not allowed."
+msgstr "Tilin täytyy olla omasi. Rahan lähettäminen kolmansille osapuolille ei ole sallittua."
+
+#, python-brace-format
+msgid "Account number: {0}"
+msgstr "Tilinumero: {0}"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Date"
+msgstr "Päiväys"
+
+#, python-brace-format
+msgid "Balance at the beginning: {0}"
+msgstr "Tase alussa: {0}"
+
+#, python-brace-format
+msgid "Fee: {0}"
+msgstr "Kulut: {0}"
+
+#, python-brace-format
+msgid "Balance at the end: {0}"
+msgstr "Tase lopussa: {0}"
+
+#, python-brace-format
+msgid "Account balance: {0}"
+msgstr "Tilin saldo: {0}"
+
+#, python-brace-format
+msgid "I donate {0} per week"
+msgstr "Annan {0} viikossa"
+
+#, python-brace-format
+msgid "I receive {0} per week,{newline} my goal is {1}"
+msgstr "Saan {0} viikossa,{newline}tavoitteeni on {1}"
+
+#, python-brace-format
+msgid "I receive {0} per week"
+msgstr "Saan {0} viikossa"
+
+#, python-brace-format
+msgid "We donate {0} per week"
+msgstr "Lahjoitamme {0} viikossa"
+
+#, python-brace-format
+msgid "We receive {0} per week,{newline} our goal is {1}"
+msgstr "Vastaanotamme {0} viikossa,{newline}tavoitteemme on {1}"
+
+#, python-brace-format
+msgid "We receive {0} per week"
+msgstr "Vastaanotamme {0} viikossa"
+
+msgid "Donation Button"
+msgstr "Lahjoitusnappi"
+
+msgid "Use this code to add a donation button on your website:"
+msgstr "Käytä tätä koodia lisätäksesi lahjoitusnappi web-sivullesi:"
+
+msgid "Here's what it looks like:"
+msgstr "Tältä se näyttää:"
+
+msgid "And here's what it looks like with JavaScript turned off:"
+msgstr "Ja tältä se näyttää ilman JavaScriptiä:"
+
+msgid "Giving & Receiving Widgets"
+msgstr "Web-leikkeet antamiseen ja vastaanottamiseen"
+
+msgid "Use this code to add to your website a widget which displays the amount of donations you're receiving on Liberapay:"
+msgstr "Voit lisätä tämän koodinpätkän web-sivullesi näyttämään vastaanottamiesi lahjoitusten määrä Liberapay-palvelussa:"
+
+#, python-brace-format
+msgid "This widget is not available because it is not compatible with the {link_open}privacy settings{link_close} you have chosen."
+msgstr "Valitsemasi {link_open}yksityisyydensuoja-asetukset{link_close} estävät tämän leikkeen toimimisen."
+
+msgid "Or, if you'd like a widget that shows how much you're giving:"
+msgstr "Tai jos haluat pätkän, joka näyttää paljonko lahjoitat:"
+
+#, python-brace-format
+msgid "Badges from {link_open}Shields.io{link_close}"
+msgstr "Kunniamerkit sivustolta {link_open}Shields.io{link_close}"
+
+msgid "Use these code snippets to add a badge to your website or README:"
+msgstr "Lisää sivustoosi tai README-tiedostoosi kunniamerkki näiden koodinpätkien avulla:"
+
+msgid "To contact us privately:"
+msgstr "Meihin voi ottaa yhteyttä yksityisesti:"
+
+msgid "Send us an email"
+msgstr "Lähetä sähköpostia"
+
+msgid "We are currently able to answer in English and French."
+msgstr "Voimme vastata tällä hetkellä vain englanniksi ja ranskaksi."
+
+msgid "We currently don't have a phone number."
+msgstr "Meillä ei tällä hetkellä ole puhelinnumeroa."
+
+msgid "To report a problem or make a suggestion in English:"
+msgstr "Ilmoittaaksesi ongelmasta tai ehdottaaksesi jotain englanniksi:"
+
+msgid "Open an issue on GitHub"
+msgstr "Avaa issue Githubissa"
+
+msgid "Other communication channels:"
+msgstr "Muita kommunikaatiokanavia:"
+
+msgid "How is Liberapay funded?"
+msgstr "Kuinka Liberapay saa rahoituksensa?"
+
+#, python-brace-format
+msgid "Liberapay is funded {0}on Liberapay{1}."
+msgstr "Liberapay saa rahoituksensa {0}Liberapay-palvelussa{1}."
+
+msgid "Who can use Liberapay?"
+msgstr "Kuka voi käyttää Liberapay-palvelua?"
+
+msgid "In theory, anyone who has a bank account. In practice, payments may not work depending on where you live. Please contact us if you encounter any problems."
+msgstr "Teoriassa kuka tahansa, jolla on pankkitili. Käytännössä maksut eivät välttämättä toimi siellä missä asut. Ota meihin yhteyttä, jos ongelmia ilmenee."
+
+msgid "Liberapay is designed for long-term stable funding and only supports recurring gifts."
+msgstr "Liberapayn tarkoitus on tarjota pitkällä tähtäimellä vakaa rahoitus, ja vain toistuvat lahjoitukset ovat mahdollisia palvelussa."
+
+msgid "What are the differences between Liberapay and other recurrent crowdfunding platforms like Patreon?"
+msgstr "Miten Liberapay-palvelu eroaa muista toistuvien yhteisörahoitusten järjestelmistä kuten Patreon?"
+
+msgid "Liberapay is only for donations, meaning that transactions must not be linked to a contract nor a promise of recompense."
+msgstr "Liberapay perustuu yksinomaan lahjoituksiin: Rahoituksiin ei pidä liittyä minkäänlaista sopimusta tai lupausta vastikkeesta."
+
+msgid "Liberapay is an open project structured around a non-profit organization, which sets it apart from commercial platforms like Patreon and Tipeee."
+msgstr "Liberapay on voittoa tuottamattoman yhdistyksen pyörittämä avoin projekti. Tässä suhteessa se eroaa kaupallisista palveluista kuten Patreon ja Tipeee."
+
+#, python-brace-format
+msgid "We care about internationalization, our service supports multiple currencies and is translated into many languages ({link_open}you can contribute{link_close})."
+msgstr "Kansainvälisyys on meille tärkeää, ja tuemme useita valuuttoja ja palvelumme on käännetty monille eri kielille ({link_open}voit osallistua tähän{link_close})."
+
+#, python-brace-format
+msgid "If you'd like more details, the Snowdrift.coop folks have compiled {0}a big list{1} of crowdfunding platforms and the differences between them."
+msgstr "Jos haluat lisää tietoja, Snowdrift.coopin porukat ovat koonneet {0}ison listan{1} yhteisörahoituspalveluista ja niiden eroavaisuuksia."
+
+msgid "Does Liberapay respect financial regulations?"
+msgstr "Noudattaako Liberapay varainhoitoasetuksia ja -lakeja?"
+
+msgid "Yes. Liberapay is based in France and complies with the European Union's financial regulations. Our payment processors are all properly licensed, and they help us block fraud, money laundering, and terrorism financing."
+msgstr "Kyllä. Liberapay toimii Ranskasta käsin ja noudattaa Euroopan Unionin varainhoitoasetuksia. Maksunkäsittelijöillämme on asianmukaiset luvat, ja he auttavat torjumaan petoksia, rahanpesua sekä terrorismin rahoitusta."
+
+msgid "How do I know that my donation won't go to an impostor?"
+msgstr "Mistä tiedän, ettei lahjoitukseni mene huijarille, joka esiintyy toisena henkilönä?"
+
+#, python-brace-format
+msgid "You can usually check the authenticity of a Liberapay profile by looking at the social accounts connected to it. Only someone who controls a social account can connect it to a Liberapay profile, because the process includes an authentication step. You can also look for a link to a Liberapay profile in a project's official website. Finally if you have doubts about a specific account you can ask us and we'll look into it."
+msgstr "Voit yleensä varmistaa Liberapay-profiilin luotettavuuden tutkimalla siihen liitettyjä sosiaalisen median tilejä. Vain kyseisen some-tilin haltija voi yhdistää sen Liberapay-profiiliinsa, sillä siihen liittyy kirjautumisvaihe. Voit myös etsiä projektin viralliselta web-sivustolta linkkiä Liberapay-profiiliin. Lopuksi voit ottaa meihin yhteyttä, mikäli sinulla on epäilyksiä jostain tietystä tilistä."
+
+msgid "How do I know that my pledges won't be claimed by an impostor?"
+msgstr "Mistä tiedän, ettei lupaamani lahjoitus mene huijarille, joka esiintyy toisena?"
+
+#, python-brace-format
+msgid "A pledge is linked to an account on another platform (e.g. {platform}) and it can only be claimed by someone who controls this account."
+msgstr "Lupaus on kytketty toisessa palvelussa sijaitsevaan tiliin ({platform}), ja sen voi lunastaa vain se, joka hallinnoi kyseistä tiliä."
+
+msgid "Which currencies are supported?"
+msgstr "Mitä valuuttoja tuette?"
+
+msgid "We currently support most credit and debit cards (VISA and MasterCard), as well as bank wires and direct debits (SEPA only). More options will be added in the future."
+msgstr "Tällä hetkellä tuemme useimpia luottokortteja (VISA ja MasterCard), sekä pankkisiirtoja ja suoraveloituksia (vain SEPA). Lisää vaihtoehtoja tulee tulevaisuudessa."
+
+msgid "What are the payment processing fees?"
+msgstr "Mitkä ovat rahankäsittelykulut?"
+
+msgid "The fees depend on the payment method as well as the currency."
+msgstr "Kulut riippuvat maksumenetelmästä sekä valuutasta."
+
+msgid "When adding money into Liberapay the fees are:"
+msgstr "Kun rahaa lisätään Liberapay-palveluun, kulut ovat:"
+
+#, python-brace-format
+msgid "{0}% + {1}"
+msgstr "{0} % + {1}"
+
+msgid "Bank wire"
+msgstr "Pankkisiirto"
+
+#, python-brace-format
+msgid "{0}%"
+msgstr "{0} %"
+
+msgid "Direct debit"
+msgstr "Suoraveloitus"
+
+msgid "not supported"
+msgstr "ei tuettu"
+
+msgid "The fees listed above are only those from our payment processors, your bank can also charge you for each transaction, especially international ones. We have no control or visibility over your bank's fees."
+msgstr "Nämä kulut määräytyvät suoraan rahankäsittelijöidemme mukaan, mutta myös pankkisi saattaa veloittaa maksuista, erityisesti maidenvälisistä. Meillä ei ole valtaa tai pääsyä pankkisi veloittamiin kuluihin."
+
+msgid "There are no fees for transfers between Liberapay users."
+msgstr "Liberapay-käyttäjien väliset rahansiirrot ovat ilmaisia."
+
+msgid "Is there a minimum or maximum amount I can give or receive?"
+msgstr "Onko vastaanottamisella tai lähettämisellä mitään minimi- tai maksimirajoja?"
+
+#, python-brace-format
+msgid "There are no restrictions on the total amount you can give or receive, but for legal reasons you will need to provide identity documents if you give more than {0}, or receive more than {1}, per year."
+msgstr "Vastaanottamallesi tai lähettämällesi kokonaismäärälle ei ole rajoituksia, mutta lainsäädännöllisistä syistä johtuen joudut antamaan selvityksen henkilöllisyydestäsi, jos annat yli {0} tai vastaanotat yli {1} vuodessa."
+
+#, python-brace-format
+msgid "The minimum you can give any user is {0}. To minimize processing fees, we charge your credit card at least {1} at a time (the money is stored in your Liberapay wallet and transferred to others during Payday)."
+msgstr "Vähimmäismäärä, jonka voit antaa kenellekään on {0}. Maksukulujen minimoimiseksi veloitamme luottokorttiasi vähintään {1} kerrallaan (raha tallennetaan Liberapay-lompakkoosi, ja siirretään muille Maksupäivänä)."
+
+#, python-brace-format
+msgid "The maximum you can give any one user is {0} per week. This helps to stabilize income by reducing how dependent it is on a few large patrons."
+msgstr "Maksimi, mitä voit antaa kenellekään, on {0} viikossa. Tämä auttaa tulojen vakiinnuttamisessa vähentämällä riippuvuutta muutamasta suuresta tukijasta."
+
+msgid "Do I have to pay taxes on the income I receive from Liberapay?"
+msgstr "Miten maksan verot Liberapay-palvelun kautta saamistani tuloista?"
+
+msgid "We don't know, it's up to you to figure out your country's tax rules."
+msgstr "Emme tiedä. Sinun pitää itse ottaa selvää maasi verotuksesta."
+
+msgid "Are donations through Liberapay tax-deductible?"
+msgstr "Voiko Liberapay-palvelun kautta tehdyt lahjoitukset vähentää verotuksessa?"
+
+msgid "Probably not, but it depends on the tax rules of your country."
+msgstr "Todennäköisesti ei, mutta asia riippuu maasi verotussäännöistä."
+
+msgid "You can get updates from us on the following social networks:"
+msgstr "Saat uutisia meistä seuraavien sosiaalisten verkkojen kautta:"
+
+#, python-brace-format
+msgid "You can also follow the {1}development of the Liberapay software{0}, the {2}adventures of the Liberapay legal entity{0}, and the {3}general discussions of the Liberapay team{0}."
+msgstr "Voit myös seurata {1}Liberapay-ohjelmiston kehitystä{0}, {2}Liberapay-oikeushenkilön seikkailuja{0}, ja {3}Liberapay-ryhmän yleistä keskustelua{0}."
+
+msgid "What is Liberapay?"
+msgstr "Mikä on Liberapay?"
+
+msgid "Liberapay is a way to donate money recurrently to people whose work you appreciate."
+msgstr "Liberapay on keino lahjoittaa rahaa toistuvasti henkilöille, joiden työtä arvostat."
+
+#, python-brace-format
+msgid "Payments come with no strings attached. You don't know exactly who is giving to you, and donations are capped at {0} per week per donor to dampen undue influence."
+msgstr "Maksuihin ei sisälly velvoitteita. Et tiedä kuka tarkkaan ottaen sinulle lahjoittaa, ja lahjoitukset rajataan {0} viikossa, jottei kenelläkään olisi ylenpalttisesti vaikutusvaltaa."
+
+msgid "Donations are public. By default, the total amount you give and the total amount you receive are public (you can opt out of sharing this info)."
+msgstr "Lahjoitukset ovat julkisia. Oletuksena määrä, jonka annat ja määrä jonka vastaanotat, on julkista tietoa (mutta voit kytkeä niiden näyttämisen pois)."
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments, the service is funded by the donations to {1}its own account{0}. So, recipients get the full value of the donations, but there are {2}payment processing fees{0} when moving money in or out of Liberapay."
+msgstr "Liberapay ei ota maksuista siivua välistä. Palvelu kustannetaan lahjoituksilla {1}sen omalle tilille{0}. Vastaanottajat saavat siis lahjoitukset täysimääräisinä, tosin rahan siirtämiseen palvelusta sisään tai ulos liittyy kyllä {2}kuluja{0}."
+
+#, python-brace-format
+msgid "Liberapay is an open project, you can help us {1}translate it{0}, {2}improve its code{0}, and {3}manage its legal entity{0}. If you do so you'll be able to join {4}the Liberapay team{0} and receive a share of the money that our users donate to keep the service running."
+msgstr "Liberapay on avoin projekti. Voit auttaa sen {1}kääntämisessä{0}, {2}koodin parantamisessa{0}, tai {3}hoitaa sen laillista tahoa{0}. Jos teet niin, voit liittyä {4}Liberapay-ryhmään{0} ja saada osan rahasta, jota käyttäjämme lahjoittavat pitääkseen palvelun pystyssä."
+
+msgid "Why should you donate?"
+msgstr "Miksi lahjoittaa?"
+
+msgid "Who is Liberapay?"
+msgstr "Kuka on Liberapay?"
+
+#, python-brace-format
+msgid "Liberapay is a non-profit organization {0}founded in 2015 in France{1} by {2} and {3}."
+msgstr "Liberapay on {0}vuonna 2015 perustettu ranskalainen{1} voittoa tavoittelematon yhdistys. Perustajat: {2} ja {3}."
+
+msgid "Legal Information"
+msgstr "Lakiteknistä tietoa"
+
+msgid "This website is managed by Liberapay, a non-profit organization legally founded in 2015 in France (identifier: W144000981)."
+msgstr "Tätä sivustoa hallinnoi Liberapay, voittoa tavoittelematon yhdistys, joka on laillisesti perustettu Ranskassa vuonna 2015 (tunnus: W144000981)."
+
+msgid "Liberapay is registered as a distributor of e-money in the European Union. With the help of our partners we monitor transactions for possible fraud, money laundering, and terrorism financing, as required by financial regulations."
+msgstr "Liberapay on Euroopan Unionissa rekisteröity e-rahan jakelija. Kumppaniemme avulla valvomme rahansiirtoja mahdollisten petosten, rahanpesun tai terrorismin rahoittamisen varalta, kuten rahanhoitosäädökset edellyttävät."
+
+msgid "Postal address:"
+msgstr "Postiosoite:"
+
+#, python-brace-format
+msgid "This website is hosted on {0} by:"
+msgstr "Web-sivustomme sijaitsee {0}:n palvelimilla:"
+
+#, python-brace-format
+msgid "The publication director is Liberapay's legal representative, currently {0}."
+msgstr "Julkaisun hallinnoija on Liberapay-palvelun laillinen edustaja, tällä hetkellä {0}."
+
+msgid "Terms of Service"
+msgstr "Palveluehdot"
+
+msgid "Terms of Use of the MangoPay Electronic Money"
+msgstr "MangoPay elektronisen rahan käyttöehdot"
+
+#, python-brace-format
+msgid "{0} is our payments partner, you have to accept their terms of service to be able to fully use Liberapay."
+msgstr "{0} on maksukumppanimme; sinun pitää hyväksyä heidän palveluehtonsa voidaksesi täysin käyttää Liberapay-palvelua."
+
+msgid "Privacy Policy"
+msgstr "Tietosuojakäytäntö"
+
+msgid "We do our best to protect everyone's privacy: we do not attempt to track people who visit our website, we strive to collect only the personal information we actually need, and we don't sell it to anyone."
+msgstr "Teemme parhaamme varjellaksemme jokaisen yksityisyyttä: Emme yritä jäljittää, ketkä sivustollamme käyvät. Keräämme vain ne henkilötiedot, jotka tarvitsemme, emmekä myy niitä kenellekään."
+
+msgid "You need to log in to access this page."
+msgstr "Sinun pitää kirjautua käyttääksesi tätä sivua."
+
+msgid "Quarantine"
+msgstr "Karanteeni"
+
+msgid "Concretely, you are prevented from withdrawing the quarantined money from your Liberapay account to your bank account."
+msgstr "Käytännössä karanteenissa oleva raha on suojattu niin, ettei sitä voi siirtää Liberapay-tililtä pankkitilille."
+
+msgid "Chargebacks"
+msgstr "Takaisinperinnät"
+
+msgid "If despite our fraud prevention efforts you receive money whose origin is revealed to be fraudulent, it falls on you to pay it back."
+msgstr "Jos petoksenestojärjestelmistämme huolimatta haltuusi päätyy rahaa, jonka alkuperä osoittautuu petokselliseksi, on omalla vastuullasi maksaa se takaisin."
+
+msgid "Safety"
+msgstr "Turvallisuus"
+
+msgid "We guarantee that the funds you put in our custody will not be lost in case of bankruptcy, whether it affects us or a third party to whom we have delegated the custody of the funds."
+msgstr "Takaamme, että rahat, jotka panet haltuumme, eivät häviä konkurssin tapauksessa, riippumatta siitä koskeeko se meitä tai kolmatta osapuolta, jolle olemme delegoineet rahojen sijoituksen."
+
+msgid "Wallets"
+msgstr "Lompakot"
+
+msgid "A user's money is held in their wallet. It's like an online bank account, but more limited."
+msgstr "Käyttäjän raha säilytetään tämän lompakossa. Se on kuin verkkopankkitili, mutta rajoitetumpi."
+
+msgid "Payday"
+msgstr "Maksupäivä"
+
+#, python-brace-format
+msgid "Payday is when donations are actually executed. It's a program ({0}this one{1}) that we run every Wednesday."
+msgstr "Maksupäivä on se milloin lahjoitukset oikeasti suoritetaan. Kyseessä on ohjelma ({0}tämä{1}), jonka ajamme keskiviikkoisin."
+
+#, python-brace-format
+msgid "Liberapay was launched {0} ago and has {1} users."
+msgstr "Liberapay starttasi {0} sitten ja siinä on {1} käyttäjää."
+
+#, python-brace-format
+msgid "{0} is escrowed within Liberapay."
+msgstr "Liberapay-palvelun haltuun uskottu rahamäärä on {0}."
+
+#, python-brace-format
+msgid "The last payday was {0} ago and transferred {1} between {2} users."
+msgstr "Viimeisin Maksupäivä oli {0} sitten, ja siinä siirrettiin {2} käyttäjän välillä yhteensä {1}."
+
+#, python-brace-format
+msgid "{0} participants gave money."
+msgstr "{0} osallistujaa antoi rahaa."
+
+#, python-brace-format
+msgid "{0} received money."
+msgstr "{0} vastaanotti rahaa."
+
+#, python-brace-format
+msgid "{0} did both."
+msgstr "{0} teki kumpaakin."
+
+#, python-brace-format
+msgid "On average, people who donate give {0} each to one other user."
+msgid_plural "On average, people who donate give {0} each to {n} other users."
+msgstr[0] "Keskimäärin lahjoittajat antavat {0} kukin yhdelle käyttäjälle."
+msgstr[1] "Keskimäärin lahjoittajat antavat {0} kukin {n} muulle käyttäjälle."
+
+msgid "Open Accounts"
+msgstr "Avoimet tilit"
+
+msgid "Number of open individual and organization accounts on Liberapay"
+msgstr "Avointen yksilö- ja yhteisötilien määrä Liberapay-palvelussa"
+
+msgid "Active Users"
+msgstr "Aktiivikäyttäjiä"
+
+msgid "Users that gave and/or received money within Liberapay (per week)"
+msgstr "Käyttäjiä, jotka antoivat tai vastaanottivat rahaa (viikossa)"
+
+msgid "Weekly Gifts (€)"
+msgstr "Viikottaiset lahjat (€)"
+
+msgid "Money transferred within Liberapay (per week)"
+msgstr "Siirretyn rahan määrä Liberapay-palvelussa (viikossa)"
+
+msgid "Deposits (€)"
+msgstr "Talletukset (€)"
+
+msgid "Money moved into Liberapay"
+msgstr "Liberapay-palveluun tallennetun rahan määrä"
+
+msgid "Withdrawals (€)"
+msgstr "Nostot (€)"
+
+msgid "Money moved out of Liberapay"
+msgstr "Liberapay-palvelusta nostetun rahan määrä"
+
+msgid "A Liberapay team coordinates donations from multiple donors to multiple donees. Donors choose how much they want to give, donees decide how to share the money, Liberapay computes and executes the transfers from donors to donees."
+msgstr "Liberapay-palvelussa ”Ryhmä” on keino hallinnoida lahjoituksia useilta lahjoittajilta useille kohteille. Lahjoittajat valitsevat, paljonko antavat, ja ryhmän jäsenet päättävät keskenään miten raha jaetaan. Liberapay laskee ja suorittaa siirrot lahjoittajilta vastaanottajille."
+
+msgid "Teams are for peer-to-peer donations, they can't be used by a legal entity to distribute donations to its members."
+msgstr "Ryhmät ovat henkilöltä-henkilölle lahjoituksia varten. Niitä ei voi käyttää oikeushenkilöinä jakamaan lahjoituksia jäsenilleen."
+
+msgid "Creating a team"
+msgstr "Ryhmän luonti"
+
+#, python-brace-format
+msgid "You need to {0}sign into your own account{1} first."
+msgstr "Sinun pitää ensin {0}kirjautua omalle tunnuksellesi{1}."
+
+msgid "Becoming a team member"
+msgstr "Ryhmän jäseneksi tuleminen"
+
+msgid "Once you have contributed to a team's project, ask its members to invite you. Don't forget to tell them what your username is."
+msgstr "Kun olet osallistunut ryhmän projektiin, pyydä sen jäseniä kutsumaan sinut. Älä unohda kertoa heille, mikä käyttäjätunnuksesi on."
+
+msgid "Sharing the money"
+msgstr "Rahan jakaminen"
+
+msgid "Teams don't have a hierarchy, all their members are equal and set their own take."
+msgstr "Ryhmillä ei ole hierarkiaa. Kaikki jäsenet ovat tasa-arvoisia, ja määrittävät oman osuutensa."
+
+#, python-brace-format
+msgid "You can change your takes from {0}your teams dashboard{1}. It contains tables that show the nominal takes of all members for the next and previous payday, as well as an estimate of the actual amounts of money they'll receive in the next payday."
+msgstr "Voit muuttaa osuuksiasi {0}ryhmän hallintapaneelista{1}. Se sisältää taulukot, joista näkyy ryhmän kaikkien jäsenten osuudet seuraavalle ja edelliselle Maksupäivälle, sekä arviot todellisista määristä, jonka nämä saavat seuraavana Maksupäivänä."
+
+msgid "The nominal takes are the raw numbers that the members input themselves, the actual takes are computed by the system: first it sums up the nominal takes, then it computes the percentage that each take represents, and finally it applies those percentages to the available income. Nominal takes also act as maximums: the actual takes are never higher than the nominal ones, even if additional income is available."
+msgstr "Nimelliset osuudet ovat raakoja lukuarvoja, jotka ryhmän jäsenet syöttävät itse. Todelliset osuudet muodostuvat järjestelmän laskemana: Ensin nimelliset osuudet summataan, ja sen jälkeen lasketaan prosenttimäärä, mitä kukin osuus edustaa, ja tämä prosenttimäärä sovelletaan saatavilla olevaan rahasummaan. Nimelliset osuudet toimivat myös maksimeina: Todelliset osuudet eivät koskaan ylitä nimellistä osuutta edes siinä tilanteessa, että rahaa olisi saatavilla enemmänkin."
+
+msgid "You may wonder why we treat nominal takes as maximums instead of simple percentages. It's because having maximums allows a team to have unused income (called “leftover”), and that is good in several ways. Firstly, it provides a “cushion” that stabilizes the income of the team's members. Secondly, it eases the integration of new members into a team, because as they increase their takes they reduce the leftover instead of affecting the income of the other members. Thirdly, it allows our software to adjust the amounts that donors actually transfer to the team's members, in a way that balances the donors' contributions over time, thus making the system more fair. Finally, it encourages donating to a team even if it has already reached its funding goal, which is good for the stability of the team's income."
+msgstr "Nimellisen osuuden käsittely maksimiarvona voi kummastuttaa. Miksi ei käytetä pelkkää prosenttiosuutta? Koska tällöin maksimin avulla ryhmälle voi jättää käyttämätöntä tuloa (“jäännös”), josta on useita hyötyjä. Ensinnä se mahdollistaa jäsenten tulojen vakauttamisen. toisekseen uusien jäsenten liittäminen ryhmään helpottuu, koska näiden kasvattaessa osuuttaan pienenee jäännös sen sijaan, että toisten jäsenten tulot muuttuisivat. Kolmanneksi sen avulla ohjelmistomme voi säätää lahjoittajien siirtämiä määriä ryhmän jäsenille tavalla, joka tasapainottaa lahjoittajien osallistumiset ajan myötä. Järjestelmästä tulee näin reilumpi. Lopuksi se rohkaisee lahjoittamaan ryhmälle, joka on jo saavuttanut tavoitelukemansa, mikä auttaa ryhmän tulojen vakiinnuttamisessa."
+
+msgid "Regulation of take amounts"
+msgstr "Osuuksien säätely"
+
+msgid "When this feature is enabled for a team, its members can't raise their takes higher than a maximum computed on the basis of the nominal takes at the time of the previous payday. This mechanism is meant to encourage inviting new contributors to join the team, by ensuring that they won't take a disproportionate share of the income in their first weeks."
+msgstr "Kun tämä ominaisuus kytketään päälle, ryhmän jäsenet eivät voi korottaa osuuksiaan laskettua maksimia korkeammiksi. Tämä laskelma pohjautuu edellisen Maksupäivän nimellisiin osuuksiin. Toiminnon tarkoitus on rohkaista uusien osallistujien kutsumista ryhmään tekemällä mahdottomaksi sen, että nämä varaisivat itselleen suhteettoman suuria osuuksia ryhmän tuloista ensimmäisten viikkojen aikana."
+
+msgid "The limit works like this: you can always increase your take to 1.00 if it was below that, you can double your take compared to the previous week, you can raise your take to claim the team's leftover income, and you can bring your take up to the level of the median take in the previous payday. Whichever of these possibilities results in the highest amount is your maximum take for the week."
+msgstr "Raja toimii näin: Voit aina lisätä osuutesi 1.00:een, mikäli se oli sen alle. Voit tuplata osuutesi edelliseen viikkoon verrattuna. Voit kohottaa osuutesi lunastaaksesi ryhmän tulojen ylijäämän. Ja voit kohottaa osuutesi edellisen Maksupäivän mediaaniosuuden tasolle. Mikä tahansa näistä onkaan suurin määrä, se on maksimiosuutesi viikolle."
+
+msgid "Takes are not limited if the team has only one member, or if the previous week's takes were all zero (which is the case for any new team that has been created after the most recent payday)."
+msgstr "Osuuksia ei rajoiteta, mikäli ryhmällä on vain yksi jäsen, tai mikäli edellisen viikon osuudet olivat kokonaan nollia (tämä koskee esimerkiksi vasta luotuja ryhmiä, joilla ei ole ollut vielä yhtään Maksupäivää)."
+
+msgid "Removing team membership"
+msgstr "Ryhmän jäsenyyden poisto"
+
+#, python-brace-format
+msgid "You can leave a team from {0}your teams dashboard{1}."
+msgstr "Voit jättää ryhmän {0}ryhmän hallintapaneelista käsin{1}."
+
+msgid "Kicking a member out of a team is not implemented yet. Please contact support with evidence that the member needs to be kicked out and that there is consensus on that among the other members."
+msgstr "Jäsenen erottaminen ryhmästä puuttuu vielä. Ota yhteyttä tukeen ja liitä mukaan todisteet siitä, että jäsenen erottamiselle on syy, ja siitä, että tästä on muiden jäsenten kesken yhteisymmärrys."
+
+#, python-brace-format
+msgid "Last changed {timedelta} ago by {username}."
+msgstr "Viimeksi päivittänyt {username} {timedelta} sitten."
+
+msgid "Communities allow you to find people that work on things you care about. You can also subscribe to their newsletters to stay informed."
+msgstr "Yhteisöjen avulla on mahdollista löytää ihmisiä, jotka tuottavat sinua kiinnostavia asioita. Voit myös tilata näiden uutiskirjeen pysyäksesi ajan tasalla."
+
+msgid "Start a new community"
+msgstr "Uuden yhteisön aloittaminen"
+
+#, python-brace-format
+msgid "There is {n} community on Liberapay."
+msgid_plural "There are {n} communities on Liberapay."
+msgstr[0] "Liberapay-palvelussa on {n} yhteisö."
+msgstr[1] "Liberapay-palvelussa on {n} yhteisöä."
+
+msgid "Search communities"
+msgstr "Etsi yhteisöjä"
+
+msgid "Popular Communities"
+msgstr "Suosittuja yhteisöjä"
+
+msgid "Top Communities In Your Language"
+msgstr "Suosituimmat yhteisöt sinun kielelläsi"
+
+msgid "Sorry, we haven't found any. Why don't you start one?"
+msgstr "No voi että, ei löytynyt yhtään. Mitä jos aloittaisit sellaisen?"
+
+msgid "Which platform would you like to explore?"
+msgstr "Mitä palvelua haluat tutkia?"
+
+#, python-brace-format
+msgid "{n} connected account"
+msgid_plural "{n} connected accounts"
+msgstr[0] "{n} yhdistetty tili"
+msgstr[1] "{n} yhdistettyä tiliä"
+
+#, python-brace-format
+msgid "Explore {0}"
+msgstr "Tutki palvelua {0}"
+
+#, python-brace-format
+msgid "Explore Your {0} Contacts"
+msgstr "Tutki {0}-yhteystietojasi"
+
+#, python-brace-format
+msgid "<unused singular (hash=913600022f5361dd8872dc74f6b023e8)>"
+msgid_plural "Here are {n} random Liberapay users who have connected their {0} account:"
+msgstr[0] "kääk"
+msgstr[1] "Tässä on {n} satunnaisesti valittua Liberapay-käyttäjää, jotka ovat kytkeneet {0}-tilinsä:"
+
+#, python-brace-format
+msgid "<unused singular (hash=fa66aed7cc36b8a0d266394a9f2b8fef)>"
+msgid_plural "This page shows {n} Liberapay users who have connected their {0} account, in reverse chronological order."
+msgstr[0] "kääk"
+msgstr[1] "Tässä on {n} viimeisintä Liberapay-käyttäjää, jotka ovat kytkeneet {0}-tilinsä."
+
+#, python-brace-format
+msgid "Here is the {n} Liberapay user who has connected their {0} account:"
+msgid_plural "Here are the {n} Liberapay users who have connected their {0} account:"
+msgstr[0] "Tässä on {n} Liberapay-käyttäjä, joka on kytkenyt {0}-tilinsä:"
+msgstr[1] "Tässä ovat {n} Liberapay-käyttäjää, jotka ovat kytkeneet {0}-tilinsä:"
+
+msgid "Explore other platforms:"
+msgstr "Tutki muita palveluita:"
+
+msgid "Liberapay provides several ways of finding great people to donate to:"
+msgstr "Liberapay-palvelu tarjoaa useita keinoja löytää upeita ihmisiä, joille lahjoittaa:"
+
+msgid "A team is a group of users working on a specific project."
+msgstr "Ryhmä on joukko käyttäjiä, jotka työskentelevät tietyn projektin parissa."
+
+msgid "Explore Teams"
+msgstr "Tutki ryhmiä"
+
+msgid "Great nonprofits and companies trying to improve the world."
+msgstr "Upeita yhdistyksiä ja yrityksiä, jotka pyrkivät parantamaan maailmaa."
+
+msgid "Explore Organizations"
+msgstr "Tutki järjestöjä"
+
+msgid "People like you who contribute to the commons (art, knowledge, software, etc). "
+msgstr "Sinun kaltaisiasi ihmisiä, jotka tuottavat yhteisölle esim. taidetta, tietoa, ohjelmistoa jne. "
+
+msgid "Explore Individuals"
+msgstr "Tutki yksittäisiä käyttäjiä"
+
+msgid "Liberapay allows pledging to fund people who haven't joined the site yet."
+msgstr "Liberapay-palvelussa on mahdollista luvata lahjoittaa ihmisille, jotka eivät ole liittyneet vielä palveluun."
+
+msgid "Explore Pledges"
+msgstr "Tutki lupauksia"
+
+msgid "A repository contains a project's data, for example the source code of an application."
+msgstr "Repositorio sisältää projektin tiedostot, esimerkiksi ohjelmiston lähdekoodit."
+
+msgid "See the most popular repositories belonging to Liberapay users, and browse lists of repos that you've starred on other platforms."
+msgstr "Tarkastele suosituimpia Liberapay-käyttäjien repositorioita ja selaa listaa repositorioista jotka olet tähdittänyt muilla alustoilla."
+
+msgid "Explore Repositories"
+msgstr "Selaa repositorioita"
+
+msgid "Browse the accounts that Liberapay users have on other platforms. Find your contacts by connecting your own accounts."
+msgstr "Tutki tilejä, joita Liberapay-käyttäjillä on muissa palveluissa. Löydä tuttuja yhdistämällä omat tilisi."
+
+msgid "Explore Social Networks"
+msgstr "Tutki sosiaalisia verkostoja"
+
+msgid "Explore Communities"
+msgstr "Tutki yhteisöjä"
+
+#, python-brace-format
+msgid "The top {0} individuals on Liberapay are:"
+msgstr "Suosituimmat {0} henkilöä Liberapay-palvelussa ovat:"
+
+#, python-brace-format
+msgid "List of individuals on Liberapay, page {number} of {total}:"
+msgstr "Liberapay-käyttäjät, sivu {number}/{total}:"
+
+#, python-brace-format
+msgid "The top {0} organizations on Liberapay are:"
+msgstr "Suosituimmat {0} järjestöä Liberapay-palvelussa ovat:"
+
+#, python-brace-format
+msgid "List of organizations on Liberapay, page {number} of {total}:"
+msgstr "Liberapayn yhteisökäyttäjät, sivu {number}/{total}:"
+
+msgid "Create an organization account"
+msgstr "Luo järjestötili"
+
+msgid "Top pledges"
+msgstr "Suurimmat lupaukset"
+
+msgid "There are no unclaimed donations right now."
+msgstr "Nyt ei ole lunastamattomia lahjoituksia."
+
+msgid "Make a pledge"
+msgstr "Tee lupaus"
+
+msgid "Do you have someone in mind?"
+msgstr "Onko mielessäsi joku?"
+
+msgid "We can help you find pledgees if you connect your accounts:"
+msgstr "Voimme auttaa lahjoituslupauksien vastaanottajien löytämisessä, jos kytket tilejäsi:"
+
+#, python-brace-format
+msgid "The most popular repository currently linked to a Liberapay account is:"
+msgid_plural "The {n} most popular repositories currently linked to a Liberapay account are:"
+msgstr[0] "Suosituin tällä hetkellä Liberapay-palvelussa linkattu repositorio on:"
+msgstr[1] "{n} suosituinta tällä hetkellä Liberapay-palvelussa linkattua repositoriota:"
+
+#, python-brace-format
+msgid "List of repositories currently linked to a Liberapay account, page {number} of {total}:"
+msgstr "Liberapay-tileihin linkitetyt repositoriot, sivu {number}/{total}:"
+
+#, python-brace-format
+msgid "by {author_name}"
+msgstr "käyttäjältä {author_name}"
+
+msgid "Stars"
+msgstr "Tähdet"
+
+msgid "Browse your favorite repositories"
+msgstr "Selaile suosikkirepositorioitasi"
+
+msgid "Link your repositories to your profile"
+msgstr "Linkitä repositoriosi profiiliisi"
+
+#, python-brace-format
+msgid "The top team on Liberapay is:"
+msgid_plural "The top {n} teams on Liberapay are:"
+msgstr[0] "Liberapay-palvelun johtava tiimi on:"
+msgstr[1] "Liberapay-palvelun {n} johtavaa tiimiä ovat:"
+
+#, python-brace-format
+msgid "List of teams on Liberapay, page {number} of {total}:"
+msgstr "Liberapay-palvelun tiimit, sivu {number}/{total}:"
+
+msgid "Create a team"
+msgstr "Luo ryhmä"
+
+#, python-brace-format
+msgid "{0} community settings"
+msgstr "{0}-yhteisön asetukset"
+
+msgid "Sidebar text"
+msgstr "Sivupalkkiteksti"
+
+#, python-brace-format
+msgid "This community was created {0} ago and has {n} member."
+msgid_plural "This community was created {0} ago and has {n} members."
+msgstr[0] "Yhteisö on luotu {0} sitten ja siinä on {n} jäsen."
+msgstr[1] "Yhteisö on luotu {0} sitten ja siinä on {n} jäsentä."
+
+#, python-brace-format
+msgid ""
+"Are you a contributor in the {0} community? Then join it on Liberapay!\n"
+"Soon you'll be able to advertise your community projects here and post status updates about your work."
+msgstr ""
+"Tuotatko sisältöä {0} -yhteisössä? Liity sitten Liberapayn ryhmään!\n"
+"Pian voit mainostaa yhteisösi projekteja täällä sekä julkaista työtäsi koskevia tilannepäivityksiä."
+
+msgid "Join"
+msgstr "Liity"
+
+msgid "New Members"
+msgstr "Uudet jäsenet"
+
+msgid "Community newsletters will help you stay informed about what's going on and which projects need support. They're not operational yet but you can already subscribe."
+msgstr "Yhteisön uutiskirjeiden avulla voi pysyä kärryillä siitä mitä on meneillään, ja missä projekteissa tarvitaan tukea. Tämä ei vielä toimi, mutta tilata silti voi."
+
+#, python-brace-format
+msgid "{n} subscriber"
+msgid_plural "{n} subscribers"
+msgstr[0] "{n} tilaaja"
+msgstr[1] "{n} tilaajaa"
+
+msgid "Use underscores (_) instead of spaces. All unicode alphanumeric characters are allowed, as well as dots (.) and dashes (-)."
+msgstr "Käytä alleviivoja (_) välilyöntien sijaan. Kaikki unicoden alfanumeeriset merkit sallitaan, sekä myös pisteet (.) ja viivat (-)."
+
+msgid "Language of the name"
+msgstr "Nimen kieli"
+
+msgid "We help you fund the creators and projects you appreciate."
+msgstr "Autamme sinua arvostamiesi sisällöntuottajien ja projektien rahoittamisessa."
+
+msgid "Liberapay is a recurrent donations platform."
+msgstr "Liberapay on alusta toistuville lahjoituksille."
+
+msgid "Receive"
+msgstr "Vastaanota"
+
+msgid "Are you a creator of commons? Do you make free art, spread free knowledge, write free software? Or something else that can be funded by recurrent donations?"
+msgstr "Oletko henkilö, joka luo vapaata taidetta, levittää vapaasti tietoa, kirjoittaa vapaata ohjelmistoa yhteisön hyödyksi? Tai jotain muuta sellaista, joka saattaisi saada rahoituksensa toistuvista lahjoituksista?"
+
+msgid "Yes? Then Liberapay is for you! Create your account, fill your profile, and ask your audience to financially support your work."
+msgstr "Jos olet, niin Liberapay on sinua varten! Luo tili, täytä profiili, ja pyydä yleisöäsi tukemaan työtäsi taloudellisesti."
+
+msgid "Create your account"
+msgstr "Luo tili"
+
+#, python-brace-format
+msgid "You receive {0} per week."
+msgstr "Vastaanotat {0} viikoittain."
+
+#, python-brace-format
+msgid "You are currently refusing donations, you can change that {0}on your profile{1}."
+msgstr "Tällä hetkellä kieltäydyt lahjoituksista. Voit muuttaa tätä {0}profiilissasi{1}."
+
+#, python-brace-format
+msgid "Congratulations, you have reached your goal of receiving {0} per week!"
+msgstr "Onneksi olkoon! Olet saavuttanut tavoitteesi saada {0} viikoittain!"
+
+msgid "To receive money, do something awesome and then tell people about it:"
+msgstr "Saadaksesi rahaa tee jotain upeaa ja kerro siitä ihmisille:"
+
+#, python-brace-format
+msgid "{0}Fill out your profile{1}."
+msgstr "{0}Täytä profiilisi{1}."
+
+#, python-brace-format
+msgid "{0}Embed our widgets{1} on your blog/website."
+msgstr "Lisää web-sivullesi {0}leikkeemme{1}."
+
+msgid "Contact the people who benefit from your work and ask them to support you."
+msgstr "Ota yhteyttä niihin, jotka hyötyvät työstäsi, ja pyydä heitä tukemaan sinua."
+
+msgid "We need to know who you are before we can legally start to collect money for you."
+msgstr "Meidän pitää tietää sinusta tietoja ennen kuin voimme laillisesti alkaa kerätä rahaa sinulle."
+
+msgid "How it works for donors"
+msgstr "Toiminta lahjoittajien näkökulmasta"
+
+msgid "1. Set up a donation"
+msgstr "1. Aloita lahjoitus"
+
+msgid "Find someone you want to give money to, then choose an amount and a period (weekly, monthly, or yearly)."
+msgstr "Löydä joku, jolle antaa rahaa, ja valitse määrä ja aikaväli (viikoittain, kuukausittain, tai vuosittain)."
+
+msgid "2. Add money"
+msgstr "2. Tallenna rahaa"
+
+#, python-brace-format
+msgid "On Liberapay donations are funded in advance. You have control over how much money you put in and when. Adding more money at once results in a lower percentage of {0}transaction fees{1}."
+msgstr "Liberapay-lahjoituksemme rahoitetaan etukäteen. Määräät itse, paljonko rahaa käytät ja milloin. Suuremman rahasumman lisääminen kerralla tarkoittaa suhteessa pienempiä {0}maksukuluja{1}."
+
+msgid "3. Keep your donation funded"
+msgstr "3. Huolehdi lahjoituksesi katteesta"
+
+msgid "When your account no longer contains enough money to fund your donations we send you a notification via email so you can add money again. Or you can discontinue your donation."
+msgstr "Kun tililläsi ei enää ole tarpeeksi rahaa lahjoituksiisi, saat ilmoituksen sähköpostitse, jotta voit taas lisätä katetta. Tai voit lakkauttaa lahjoituksesi."
+
+msgid "How it works for creators"
+msgstr "Toiminta sisällöntuottajien näkökulmasta"
+
+msgid "1. Create your account"
+msgstr "1. Luo tili"
+
+msgid "An email address is all you'll need. No PayPal account required."
+msgstr "Tarvitset vain sähköpostiosoitteen. Et tarvitse esimerkiksi PayPal-tiliä."
+
+msgid "2. Fill out your profile"
+msgstr "2. Täytä profiilisi"
+
+msgid "Explain what you do, why you've chosen to ask for donations, what the money will be used for, etc."
+msgstr "Selitä mitä teet, miksi olet päättänyt pyytää lahjoituksia, mihin rahaa käytetään, jne."
+
+msgid "3. Reach out to your audience"
+msgstr "3. Ota yhteyttä yleisöösi"
+
+msgid "How it works internally"
+msgstr "Toiminta järjestelmän kannalta"
+
+#, python-brace-format
+msgid "Liberapay is run transparently by a {1}non-profit organization{0}, its {2}source code{0} is public."
+msgstr "Liberapay-palvelua pyörittää läpinäkyvästi {1}voittoa tavoittelematon yhdistys{0}, ja sen {2}lähdekoodi{0} on julkinen."
+
+#, python-brace-format
+msgid "We rely on your support to keep Liberapay running and {link_start}improving{link_end}."
+msgstr "Luotamme sinun tukeesi, jotta Liberapay pysyy käynnissä ja {link_start}kehittyy{link_end}."
+
+msgid "Fund Liberapay"
+msgstr "Liberapayn rahoittaminen"
+
+msgid "Features"
+msgstr "Joitakin ominaisuuksia"
+
+#, python-brace-format
+msgid "A team allows members of a project to receive money and share it, without having to set up a legal entity. {0}Learn more…{1}"
+msgstr "Ryhmä mahdollistaa projektin jäsenten vastaanottaa rahaa ja jakaa sitä keskenään, ilman että tarvitsee muodostaa juridinen oikeushenkilö. {0}Lisää tietoja…{1}"
+
+msgid "Multiple languages"
+msgstr "Useita kieliä"
+
+#, python-brace-format
+msgid "Our service is currently available in {n} language."
+msgid_plural "Our service is currently available in {n} languages."
+msgstr[0] "mörkö."
+msgstr[1] "Palvelumme on tällä hetkellä saatavilla {n} kielellä."
+
+#, python-brace-format
+msgid "It's also partially translated into {n} other language ({link_open}you can contribute{link_close})."
+msgid_plural "It's also partially translated into {n} other languages ({link_open}you can contribute{link_close})."
+msgstr[0] "Se on lisäksi käännetty osittain {n} muulle kielelle ({link_open} voit osallistua kääntämiseen{link_close})."
+msgstr[1] "Lisäksi se on käännetty osittain {n} muulle kielelle ({link_open} voit osallistua kääntämiseen{link_close})."
+
+#, python-brace-format
+msgid "<unused singular (hash=e8738ad6e84751becc01756b41d4dc45)>"
+msgid_plural "Your profile descriptions and other texts can be published in up to {n} languages."
+msgstr[0] "mörkö"
+msgstr[1] "Profiilikuvaukset ja muut tekstit voi julkaista enintään {n} eri kielellä."
+
+msgid "Multiple currencies"
+msgstr "Useita valuuttoja"
+
+msgid "We currently support two currencies: the euro (€) and the US dollar ($). We do not handle crypto-currencies like bitcoin."
+msgstr "Tuemme tällä hetkellä kahta valuuttaa: euroa (€) sekä USA:n dollaria ($). Emme käsittele kryptovaluuttoja kuten BitCoin."
+
+msgid "Integrations"
+msgstr "Integraatiot"
+
+#, python-brace-format
+msgid "<unused singular (hash=299a6b08add23ce80f4607e9a9e15261)>"
+msgid_plural "You can link to your profile the accounts you own on {platform1}, {platform2}, {platform3}, and {n} other platforms."
+msgstr[0] "mörkö"
+msgstr[1] "Voit yhdistää profiilisi omistamiisi tileihin useissa eri palveluissa: {platform1}, {platform2}, {platform3}, ja {n} muuta."
+
+#, python-brace-format
+msgid "You can also easily list on your profile the repositories you contribute to on {platforms_list}."
+msgstr "Voit listata profiilissa helposti myös repositoriot, joiden kanssa työskentelet seuraavissa palveluissa: {platforms_list}."
+
+msgid "Liberapay allows you to pledge to donate to people who haven't joined the site yet. The donation will automatically start if they sign up to receive it. We'll send you a notification when that happens."
+msgstr "Liberapay mahdollistaa lahjoittamisen sellaisillekin, jotka eivät ole vielä liittyneet palveluun. Lahjoitus käynnistyy automaattisesti, jos tämä liittyy palveluun vastaanottaakseen sen. Tällöin lähetämme sinulle siitä tiedotuksen."
+
+msgid "Sponsors"
+msgstr "Sponsorit"
+
+#, python-brace-format
+msgid "Donations from businesses and nonprofits are welcome on Liberapay. If you have any questions, don't hesitate to {0}contact us{1}."
+msgstr "Liberapay toivottaa tervetulleeksi lahjoitukset yrityksiltä ja yhdistyksiltä. Jos sinulla on kysyttävää, {0}ota yhteyttä{1}."
+
+#, python-brace-format
+msgid "There is currently {n} sponsor on the platform, this section is our way of thanking them."
+msgid_plural "There are currently {n} sponsors on the platform, this section is our way of thanking them."
+msgstr[0] "Tällä hetkellä meillä on {n} sponsori. Tämä osio on keinomme kiittää heitä."
+msgstr[1] "Tällä hetkellä meillä on {n} sponsoria. Tämä osio on keinomme kiittää heitä."
+
+msgid "The list below is rotated pseudorandomly."
+msgstr "Allaolevaa listaa sekoitellaan sattumanvaraisesti."
+
+msgid "Thanks"
+msgstr "Kiitokset"
+
+msgid "Liberapay benefits from sponsored accounts on the following open source services:"
+msgstr "Liberapay nauttii sponsoroiduista tunnuksista seuraavissa avoimen lähdekoodin palveluissa:"
+
+msgid "Recent Activity"
+msgstr "Viimeaikainen toiminta"
+
+#, python-brace-format
+msgid "<unused singular (hash=4f244253609169be367af59d103aa723)>"
+msgid_plural "{n} user accounts have been created in the past month. The most recent was {0} ago."
+msgstr[0] "mörkö"
+msgstr[1] "Viimeisen kuukauden aikana on luotu {n} käyttäjätiliä. Viimeisin niistä {0} sitten."
+
+#, python-brace-format
+msgid "<unused singular (hash=e5b7d2c32b1e52c487dbaf69fc0de6a6)>"
+msgid_plural "{n} new donations have been started in the past month, increasing total weekly funding by {money_amount}."
+msgstr[0] "mörkö"
+msgstr[1] "Viimeisen kuukauden aikana on aloitettu {n} uutta lahjoitusta. Viikoittainen kokonaisrahoitusmäärä on kasvanut {money_amount} edestä."
+
+#, python-brace-format
+msgid "<unused singular (hash=ac451209b33be4d9667ad1626138debd)>"
+msgid_plural "{n} new {link_open}pledges{link_close} have been made in the past month, adding {money_amount} of weekly donations waiting to be claimed."
+msgstr[0] "mörkö"
+msgstr[1] "Viimeisen kuukauden aikana on luotu {n} uutta {link_open}lahjoituslupausta{link_close}. Lunastamistaan odottaa nyt {money_amount} edestä uusia viikottaisia lahjoituksia."
+
+#, python-brace-format
+msgid "<unused singular (hash=d75fb4039659890366270f5c2f3af63a)>"
+msgid_plural "{money_amount} were transferred last week between {n} users."
+msgstr[0] "mörkö"
+msgstr[1] "Viime viikolla siirrettiin {money_amount} yhteensä {n} käyttäjän kesken."
+
+msgid "More stats"
+msgstr "Lisää tilastoja"
+
+msgid "Learn more"
+msgstr "Lisää tietoja"
+
+msgid "Follow us"
+msgstr "Seuraa meitä"
+
+msgid "Log In"
+msgstr "Kirjaudu sisään"
+
+#, python-brace-format
+msgid "Fetching your account data from {platform} has failed (error code {x}). If the problem persists please contact support@liberapay.com."
+msgstr "Tilitietojesi noutaminen {platform}-palvelusta epäonnistui (ivrhekoodi {x}). Jos ongelma toistuu, ota yhteyttä: support@liberapay.com (englanniksi)."
+
+msgid "Migrating from Gratipay"
+msgstr "Tiedonsiirto Gratipay-palvelusta"
+
+msgid "Oops, you need to go back to Gratipay and log in before starting the migration."
+msgstr "Näyttää siltä, että sinun pitää palata Gratipay-palveluun ja kirjautua siellä ensin, ennen kuin siirto aloitetaan."
+
+msgid "Go back"
+msgstr "Palaa"
+
+#, python-brace-format
+msgid "Welcome, {username}!"
+msgstr "Tervetuloa, {username}!"
+
+#, python-brace-format
+msgid "Please confirm that you want us to create a Liberapay account for you and import data from {platform}."
+msgstr "Varmista, että haluat, että sinulle luodaan Liberapay-tili käyttäen tietoja {platform}-palvelusta."
+
+#, python-brace-format
+msgid "Here is an overview of what we will import from {platform}:"
+msgstr "Tässä on mitä noudamme {platform}-palvelusta:"
+
+msgid "basic account data (username, avatar, some privacy settings, etc)"
+msgstr "tilin perustiedot (käyttäjätunnus, avatar, joitain yksityisyystietoja yms.)"
+
+msgid "profile descriptions"
+msgstr "profiilin kuvaukset"
+
+msgid "teams (we will create them for you)"
+msgstr "ryhmät (teemme ne sinulle)"
+
+msgid "ongoing donations (if the donee hasn't joined Liberapay yet a pledge will be created instead)"
+msgstr "jatkuvaa lahjoitusta (jos kohde ei ole vielä liittynyt Liberapay-palveluun, tehdään lahjoituslupaus)"
+
+#, python-brace-format
+msgid "elsewhere accounts (e.g. if your Twitter account is connected to your {platform} account it will also be linked on Liberapay)"
+msgstr "muuta tiliä (esim. jos Twitter-tilisi on kytketty {platform}-tiliisi, se kytketään myös Liberapay-palvelussa)"
+
+#, python-brace-format
+msgid "email addresses (we won't ask you to prove ownership when it's already been verified by {platform})"
+msgstr "sähköpostiosoitetta (emme pyydä vahvistamaan sen omistusta, kun se on jo varmistettu {platform}-palvelussa)"
+
+msgid "and what we cannot import:"
+msgstr "näitä emme voi tuoda:"
+
+msgid "any saved credit card number"
+msgstr "mitään tallennettuja luottokortin numeroita"
+
+msgid "any money currently in the account"
+msgstr "mitään tilillä olevaa rahaa"
+
+msgid "the account's history (ledger, etc)"
+msgstr "tilin tapahtumahistoriaa"
+
+msgid "any paypal address (our payment processor doesn't support paypal yet)"
+msgstr "mitään PayPal-osoitetta (maksunkäsittelijämme ei vielä tue PayPalia)"
+
+#, python-brace-format
+msgid "Please input an email address (your {platform} account doesn't have a primary one):"
+msgstr "Syötä sähköpostiosoitteesi (tunnuksesi {platform}-palvelussa ei sisällä pääasiallista sähköpostiosoitetta):"
+
+msgid "Proceed"
+msgstr "Toimeksi"
+
+msgid "Does this existing account belong to you?"
+msgstr "Kuuluuko tämä olemassaoleva tili sinulle?"
+
+msgid "If this address belongs to you please log in before continuing:"
+msgstr "Jos osoite kuuluu sinulle, kirjaudu sisään ennen jatkamista:"
+
+msgid "Otherwise please input an email address which does belong to you:"
+msgstr "Muussa tapauksessa syötä sähköpostiosoite, joka kuuluu sinulle:"
+
+#, python-brace-format
+msgid "The data import from {platform} has been successfully completed."
+msgstr "Tietojen syöttäminen {platform}-palvelusta onnistui."
+
+#, python-brace-format
+msgid "Your username \"{0}\" was the same as your team's name, so it was attributed to the team instead of your personal account."
+msgstr "Tunnuksesi ”{0}” oli sama kuin ryhmäsi nimi, joten tunnustus osoitettiin ryhmälle henkilökohtaisen tilisi sijaan."
+
+#, python-brace-format
+msgid "{n} profile statement was imported."
+msgid_plural "{n} profile statements were imported."
+msgstr[0] "{n} profiilinkuvaus tuotu."
+msgstr[1] "{n} profiilinkuvausta tuotu."
+
+#, python-brace-format
+msgid "The import failed, sorry. The error has been recorded, we'll fix it as soon as possible. Identifier: {0}."
+msgstr "Tiedonsiirto valitettavasti epäonnistui. Virhe on tallennettu, ja korjaamme sen kun ehdimme. Tunniste: {0}."
+
+#, python-brace-format
+msgid "{n} elsewhere account was imported:"
+msgid_plural "{n} elsewhere accounts were imported:"
+msgstr[0] "{n} tili muualta tuotu:"
+msgstr[1] "{n} tiliä muualta tuotu:"
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" has been linked to your Liberapay profile."
+msgstr "Tunnus ”{account_name}” {elsewhere_platform}-palvelusta on kytketty Liberapay-profiiliisi."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" was already linked to your Liberapay profile."
+msgstr "Tunnus ”{account_name}” {elsewhere_platform}-palvelusta oli jo kytketty Liberapay-profiiliisi."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" could not be linked to your Liberapay profile because another {elsewhere_platform} account was already linked."
+msgstr "Tunnusta ”{account_name}” {elsewhere_platform}-palvelusta ei voitu kytkeä Liberapay-profiiliisi, koska siihen oli jo kytketty toinen {elsewhere_platform}-tili."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" could not be linked to your Liberapay profile because it was already linked to another account."
+msgstr "Tunnusta ”{account_name}” {elsewhere_platform}-palvelusta ei voitu kytkeä Liberapay-profiiliisi, koska se oli jo kytketty toiseen tiliin."
+
+msgid "Manage this team"
+msgstr "Hallinnoi tätä ryhmää"
+
+#, python-brace-format
+msgid "This team was not recreated because an account named \"{0}\" already exists."
+msgstr "Ryhmää ei luotu uusiksi, koska tili nimeltä ”{0}” on jo olemassa."
+
+msgid "No teams were imported."
+msgstr "Ryhmiä ei tuotu."
+
+msgid "Donations"
+msgstr "Lahjoitukset"
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} has been recreated on Liberapay and allocated to {name2} based on email address matching."
+msgstr "Viikottainen {money_amount} lahjoituksesi {platform}-käyttäjälle {name} on luotu uusiksi Liberapay-palvelussa, ja varattu {name2}-tilille sähköpostiosoitteen perusteella."
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} has been recreated on Liberapay as a pledge to the {elsewhere_platform} user {name2}."
+msgstr "Viikottainen {money_amount} lahjoituksesi {platform}-käyttäjälle {name} on luotu uusiksi Liberapay-palvelussa lupauslahjoituksena {elsewhere_platform}-käyttäjälle {name2}."
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} was not recreated because {name2} has opted out of receiving donations on Liberapay."
+msgstr "Viikottaista {money_amount} lahjoitustasi {platform}-käyttäjälle {name} ei luotu uusiksi Liberapay-palvelussa, koska {name2} ei ota vastaan lahjoituksia Liberapay-palvelussa."
+
+msgid "Manage your donations"
+msgstr "Hallinnoi lahjoituksiasi"
+
+msgid "Email addresses"
+msgstr "Sähköpostiosoitteet"
+
+#, python-brace-format
+msgid "The email address {0} has been linked to your Liberapay account."
+msgstr "Sähköpostiosoite {0} on kytketty Liberapay-tiliisi."
+
+#, python-brace-format
+msgid "The email address {0} has been linked to your Liberapay account, however it still needs to be verified."
+msgstr "Sähköpostiosoite {0} on kytketty Liberapay-tiliisi, mutta se pitää vielä varmentaa."
+
+#, python-brace-format
+msgid "The email address {0} was already linked to your account."
+msgstr "Sähköpostiosoite {0} oli jo kytketty tiliisl."
+
+#, python-brace-format
+msgid "The email address {0} could not be linked to your account because it was already connected to another account."
+msgstr "Sähköpostiosoitetta {0} ei voitu yhdistää tiliisi, koska se oli jo kytketty toiseen tiliin."
+
+#, python-brace-format
+msgid ""
+"We were unable to determine if you are a member of the {0} team on {1}.\n"
+"\n"
+"Please {2}check that you gave us the necessary permissions{3}."
+msgstr ""
+"Emme kyenneet varmistamaan, oletko ryhmän {0} jäsen {1}-palvelussa.\n"
+"\n"
+"{2}Tarkasta, että olet antanut meille tarvittavat käyttöoikeudet{3}."
+
+#, python-brace-format
+msgid "Are you really an administrator of the {0} team?"
+msgstr "Oletko varmasti ryhmän {0} hallinnoija?"
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone who isn't an administrator of the {1} team. Please sign out and {2}try again{3}."
+msgstr "Yrityksesi lunastaa tämä tili epäonnistui, koska olet kirjautunut sisään palveluun {0} sellaisella tunnuksella, joka ei ole {1} -ryhmän hallinnoija. Kirjaudu ulos ja {2}yritä uudelleen{3}."
+
+#, python-brace-format
+msgid "Are you really {0}?"
+msgstr "Oletko todellakin {0}?"
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone else. Please sign out and {1}try again{2}."
+msgstr "Yrityksesi lunastaa tämä tili epäonnistui, koska olet kirjautunut sisään palveluun {0} jonain muuna. Kirjaudu ulos ja {1}yritä uudelleen{2}."
+
+#, python-brace-format
+msgid "{0} is a private team"
+msgstr "{0} on yksityinen ryhmä"
+
+#, python-brace-format
+msgid "{0} is a big team"
+msgstr "{0} on suuri ryhmä"
+
+#, python-brace-format
+msgid "{0} is a team with {n} public member"
+msgid_plural "{0} is a team with {n} public members"
+msgstr[0] "{0} on ryhmä, jossa on {n} julkinen jäsen"
+msgstr[1] "{0} on ryhmä, jossa on {n} julkista jäsentä"
+
+msgid "Explore unclaimed donations"
+msgstr "Tutki lunastamattomia lahjoituksia"
+
+#, python-brace-format
+msgid "This page is dedicated to the {platform} user {user_name}:"
+msgstr "Tämä sivu on omistettu {platform}-käyttäjälle {user_name}:"
+
+#, python-brace-format
+msgid "Profile on {0}"
+msgstr "Profiili {0}-palvelussa"
+
+#, python-brace-format
+msgid "A Liberapay user has pledged to donate {0} per week to {1}."
+msgid_plural "{n} Liberapay users have pledged to donate a total of {0} per week to {1}."
+msgstr[0] "Liberapay-käyttäjä on luvannut lahjoittaa {0} viikossa käyttäjälle {1}."
+msgstr[1] "{n} Liberapay-käyttäjää ovat luvanneet lahjoittaa yhteensä {0} viikossa käyttäjälle {1}."
+
+#, python-brace-format
+msgid "{0} has opted out of Liberapay"
+msgstr "{0} on vetäytynyt pois Liberapay-palvelusta"
+
+#, python-brace-format
+msgid "If you are an administrator of this {0} team account, you can unlock it to allow people to pledge tips to your team on Liberapay."
+msgstr "Jos olet tämän {0} -ryhmän tilin hallinnoija, voit poistaa lukituksen mahdollistaaksesi lahjoituslupaukset ryhmällesi Liberapay-palvelussa."
+
+#, python-brace-format
+msgid "If you are {username} on {platform}, you can unlock your account to allow people to pledge to donate to you on Liberapay."
+msgstr "Jos olet {platform}-palvelun {username}, voit lunastaa tilisi. Tämä mahdollistaa sen, että ihmiset voivat luvata lahjoittaa sinulle Liberapay-palvelussa."
+
+msgid "Unlock"
+msgstr "Poista lukitus"
+
+msgid "You can donate directly to the team's members:"
+msgstr "Voit lahjoittaa ryhmän jäsenille suoraan:"
+
+#, python-brace-format
+msgid "{0} declines donations"
+msgstr "{0} kieltäytyy lahjoituksista"
+
+#, python-brace-format
+msgid "{0} accepts donations"
+msgstr "{0} ottaa vastaan lahjoituksia"
+
+#, python-brace-format
+msgid "{0} opted out of Liberapay"
+msgstr "{0} jättäytyi pois Liberapay-palvelusta"
+
+#, python-brace-format
+msgid "{0} hasn't joined Liberapay yet"
+msgstr "{0} ei ole vielä liittynyt Liberapay-palveluun"
+
+#, python-brace-format
+msgid "Are you {0}?"
+msgstr "Oletko {0}?"
+
+#, python-brace-format
+msgid "Are you an administrator of this {0} team account? Connect it to your Liberapay account."
+msgstr "Oletko {0}-ryhmätilin hallinnoija? Yhdistä se Liberapay-tiliisi."
+
+msgid "Connect team account"
+msgstr "Yhdistä ryhmätili"
+
+msgid "We never collect money for you unless you join."
+msgstr "Emme koskaan kerää sinulle rahaa, ellet liity."
+
+#, python-brace-format
+msgid "Connect this {0} account to your Liberapay profile."
+msgstr "Yhdistä tämä {0}-tili Liberapay-profiiliisi."
+
+msgid "Don't like what you see?"
+msgstr "Etkö pidä näkemästäsi?"
+
+#, python-brace-format
+msgid "If you are an owner of this {0} account, you can explicitly opt out of Liberapay by locking it. We don't allow new pledges to locked accounts."
+msgstr "Jos olet tämän {0}-tilin omistaja, voit tieten tahtoen kieltäytyä Liberapay-palvelusta lukitsemalla sen. Emme salli uusia lahjoituslupauksia lukituille tileille."
+
+msgid "Lock"
+msgstr "Lukitse"
+
+msgid "Liberapay is a way to thank and support your favorite artists, musicians, writers, programmers, etc. by setting up a small weekly cash gift to them."
+msgstr "Liberapay-palvelu mahdollistaa suosikkiartistiesi, -muusikoidesi, -kirjailijoidesi, -ohjelmoijiesi jne. kiittämisen ja tukemisen pienellä viikoittaisella rahalahjalla."
+
+#, python-brace-format
+msgid "{0} returned this error message: {1}"
+msgstr "{0} palautti seuraavan virheilmoituksen: {1}"
+
+msgid "Social Explorer"
+msgstr "Sosiaalisten verkkojen tutkimustyökalu"
+
+#, python-brace-format
+msgid "Note: privacy settings may prevent Liberapay from seeing some of your {0} friends."
+msgstr "Huom: yksityisyysasetukset voivat estää Liberapay-palvelua näkemästä osaa {0} ystävästäsi."
+
+#, python-brace-format
+msgid "Please refresh your {0} connection to find your friends from there."
+msgstr "Päivitä yhteytesi {0} -palveluun löytääksesi ystäväsi sieltä."
+
+msgid "Refresh"
+msgstr "Päivitä"
+
+#, python-brace-format
+msgid "Connect your {0} account to find your friends from there."
+msgstr "Yhdistä {0} -tiliisi löytääksesi ystäväsi sieltä."
+
+msgid "No friends found."
+msgstr "Ystäviä ei löytynyt."
+
+#, python-brace-format
+msgid "You have {n} friend on {0}."
+msgid_plural "You have {n} friends on {0}."
+msgstr[0] "Sinulla on {n} ystävä palvelussa {0}."
+msgstr[1] "Sinulla on {n} ystävää palvelussa {0}."
+
+msgid "On Liberapay?"
+msgstr "Liberapay-palvelussa?"
+
+msgid "Receives"
+msgstr "Vastaanottaa"
+
+msgid "Support"
+msgstr "Tue"
+
+msgid "hidden"
+msgstr "piilotettu"
+
+#, python-brace-format
+msgid "{0} doesn't accept donations"
+msgstr "{0} ei ota vastaan lahjoituksia"
+
+msgid "The address you provided is not valid: it doesn't contain any “@” symbol."
+msgstr "Syöttämäsi osoite oli virheellinen: se ei sisältänyt ”@”-merkkiä."
+
+#, python-brace-format
+msgid "'{0}' is not a valid domain name."
+msgstr "’{0}’ ei ole kelvollinen domain-nimi."
+
+msgid "Which account?"
+msgstr "Mikä tili?"
+
+#, python-brace-format
+msgid "Please enter the name of the {0} account you would like to connect:"
+msgstr "Syötä {0}-palvelun tilin nimi, jonka haluat kytkeä:"
+
+#, python-brace-format
+msgid "{0} username"
+msgstr "{0} käyttäjätunnus"
+
+#, python-brace-format
+msgid "Please enter the address of the {0} account you would like to connect:"
+msgstr "Syötä {0}-palvelun tilin osoite, jonka haluat kytkeä:"
+
+msgid "Please Confirm"
+msgstr "Varmista"
+
+#, python-brace-format
+msgid "{0} is connected to {1} on Liberapay. Transfer it?"
+msgstr "{0} on kytketty kohteeseen {1} Liberapay-palvelussa. Siirretäänkö se?"
+
+msgid "How the accounts are now"
+msgstr "Kuinka tilit ovat nyt"
+
+msgid "How the accounts will be after the transfer"
+msgstr "Kuinka tilit ovat siirron jälkeen"
+
+msgid "Abandoned:"
+msgstr "Hylätyt:"
+
+msgid "Transfer the account"
+msgstr "Siirrä tili"
+
+msgid "Sorry, we didn't find anything matching your query."
+msgstr "Valitettavasti hakusi ei tuottanut mitään tuloksia."
+
+msgid "Whose work do you appreciate?"
+msgstr "Kenen työtä arvostat?"
+
+msgid "Found a matching username"
+msgid_plural "Found matching usernames"
+msgstr[0] "Löytyi käyttäjänimi"
+msgstr[1] "Löytyi käyttäjänimiä"
+
+msgid "Found a matching community name"
+msgid_plural "Found matching community names"
+msgstr[0] "Löytyi yhteisönimi"
+msgstr[1] "Löytyi yhteisönimiä"
+
+#, python-brace-format
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} jäsen"
+msgstr[1] "{n} jäsentä"
+
+msgid "Found a matching repository"
+msgid_plural "Found matching repositories"
+msgstr[0] "Löytyi repositorio"
+msgstr[1] "Löytyi repositorioita"
+
+#, python-brace-format
+msgid "{username} has a repository named {repo_name} in their {platform} account"
+msgstr "Käyttäjällä {username} on {platform}-tilillään repositorio nimeltä {repo_name}"
+
+msgid "Found a matching user statement"
+msgid_plural "Found matching user statements"
+msgstr[0] "Löytyi käyttäjäkuvaus"
+msgstr[1] "Löytyi käyttäjäkuvauksia"
+
+msgid "Didn't find who you were looking for?"
+msgstr "Etkö löytänyt etsimääsi?"
+
+msgid "You can also pledge to people who haven't joined Liberapay yet:"
+msgstr "Voit myös tehdä lupauksen henkilöille, jotka eivät ole vielä liittyneet Liberapay-palveluun:"
+
+msgid "Sign In"
+msgstr "Kirjaudu"
+
+msgid "If you already have an account, log in:"
+msgstr "Jos sinulla on jo tili, kirjaudu:"
+
+msgid "Otherwise, sign up:"
+msgstr "Muutoin rekisteröidy:"
+
+msgid "Sign Out"
+msgstr "Kirjaudu ulos"
+
+msgid "Sign Up"
+msgstr "Rekisteröidy"
+
+#, python-brace-format
+msgid "You are already logged in as {0}."
+msgstr "Olet jo kirjautunut tunnuksella {0}."

@@ -1,0 +1,146 @@
+# encoding: utf8
+
+from liberapay.exceptions import AuthRequired, UsernameAlreadyTaken
+from liberapay.models.participant import Participant
+
+[---]
+
+if request.method == 'POST':
+    if user.ANON:
+        raise AuthRequired
+    name = request.body['name']
+    t = Participant.from_username(name)
+    if t:
+        if t.kind == 'group' and t.status == 'closed' and user.id == t.closed_by:
+            with website.db.get_cursor() as c:
+                t.update_status('active', c)
+                t.add_member(user, c)
+        else:
+            raise UsernameAlreadyTaken(name)
+    else:
+        email_lang = locale.language
+        team_currency = request.body.get('main_currency') or currency
+        if team_currency not in constants.CURRENCIES:
+            raise response.error(400, "currency code %r is invalid or non-supported" % team_currency)
+        team_email = request.body.get('email')
+        throttle_takes = request.body.get('throttle_takes') == 'on'
+        t = user.make_team(name, team_currency, team_email, email_lang, throttle_takes)
+    response.redirect('/'+t.username+'/edit')
+
+title = _("Teams")
+[---] text/html
+% extends "templates/about.html"
+% block content
+<div class="row paragraph"><div class="col-md-8">
+
+<p>{{ _(
+    "A Liberapay team coordinates donations from multiple donors to multiple "
+    "donees. Donors choose how much they want to give, donees decide how to "
+    "share the money, Liberapay computes and executes the transfers from "
+    "donors to donees."
+) }}</p>
+
+<p>{{ _(
+    "Teams are for peer-to-peer donations, they can't be used by a legal "
+    "entity to distribute donations to its members."
+) }}</p>
+
+<h3>{{ _("Creating a team") }}</h3>
+
+% if user.ANON
+    <p>{{ _("You need to {0}sign into your own account{1} first.",
+            '<a href="/sign-in?back_to=%s">'|safe % urlquote(request.line.uri),
+            '</a>'|safe
+    ) }}</p>
+% else
+    % include "templates/create-team.html"
+% endif
+
+<h3>{{ _("Becoming a team member") }}</h3>
+
+<p>{{ _(
+    "Once you have contributed to a team's project, ask its members to invite "
+    "you. Don't forget to tell them what your username is."
+) }}</p>
+
+<h3>{{ _("Sharing the money") }}</h3>
+
+<p>{{ _(
+    "Teams don't have a hierarchy, all their members are equal and set their "
+    "own take."
+) }}</p>
+
+<p>{{ _(
+    "You can change your takes from {0}your teams dashboard{1}. It contains "
+    "tables that show the nominal takes of all members for the next and "
+    "previous payday, as well as an estimate of the actual amounts of money "
+    "they'll receive in the next payday.",
+    '<a href="/about/me/receiving/#teams">'|safe,
+    '</a>'|safe
+) }}</p>
+
+<p>{{ _(
+    "The nominal takes are the raw numbers that the members input themselves, "
+    "the actual takes are computed by the system: first it sums up the nominal "
+    "takes, then it computes the percentage that each take represents, and "
+    "finally it applies those percentages to the available income. Nominal "
+    "takes also act as maximums: the actual takes are never higher than the "
+    "nominal ones, even if additional income is available."
+) }}</p>
+
+<p>{{ _(
+    "You may wonder why we treat nominal takes as maximums instead of simple "
+    "percentages. It's because having maximums allows a team to have unused "
+    "income (called “leftover”), and that is good in several ways. Firstly, it "
+    "provides a “cushion” that stabilizes the income of the team's members. "
+    "Secondly, it eases the integration of new members into a team, because as "
+    "they increase their takes they reduce the leftover instead of affecting "
+    "the income of the other members. Thirdly, it allows our software to adjust "
+    "the amounts that donors actually transfer to the team's members, in a way "
+    "that balances the donors' contributions over time, thus making the system "
+    "more fair. Finally, it encourages donating to a team even if it has "
+    "already reached its funding goal, which is good for the stability of the "
+    "team's income."
+) }}</p>
+
+<h4 id="throttling">{{ _("Regulation of take amounts") }}</h4>
+
+<p>{{ _(
+    "When this feature is enabled for a team, its members can't raise their "
+    "takes higher than a maximum computed on the basis of the nominal takes at "
+    "the time of the previous payday. This mechanism is meant to encourage "
+    "inviting new contributors to join the team, by ensuring that they won't "
+    "take a disproportionate share of the income in their first weeks."
+) }}</p>
+
+<p>{{ _(
+    "The limit works like this: you can always increase your take to 1.00 if it "
+    "was below that, you can double your take compared to the previous week, "
+    "you can raise your take to claim the team's leftover income, and you can "
+    "bring your take up to the level of the median take in the previous payday. "
+    "Whichever of these possibilities results in the highest amount is your "
+    "maximum take for the week."
+) }}</p>
+
+<p>{{ _(
+    "Takes are not limited if the team has only one member, or if the previous "
+    "week's takes were all zero (which is the case for any new team that has "
+    "been created after the most recent payday)."
+) }}</p>
+
+<h3>{{ _("Removing team membership") }}</h3>
+
+<p>{{ _(
+    "You can leave a team from {0}your teams dashboard{1}.",
+    '<a href="/about/me/receiving/#teams">'|safe,
+    '</a>'|safe
+) }}</p>
+
+<p>{{ _(
+    "Kicking a member out of a team is not implemented yet. Please contact "
+    "support with evidence that the member needs to be kicked out and that "
+    "there is consensus on that among the other members."
+) }}</p>
+
+</div></div>
+% endblock

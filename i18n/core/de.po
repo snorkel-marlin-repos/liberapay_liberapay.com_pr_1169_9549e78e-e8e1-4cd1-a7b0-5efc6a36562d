@@ -1,0 +1,4112 @@
+
+msgid ""
+msgstr ""
+"Language-Team: German "
+"<https://hosted.weblate.org/projects/liberapay/core/de/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.6.0\n"
+
+#, python-brace-format
+msgid "The {language} translation of this page is not yet complete."
+msgstr "Die {language} Übersetzung dieser Seite ist noch nicht vollständig."
+
+msgid "Greetings,"
+msgstr "Hallo,"
+
+msgid "Something not right? Reply to this email for help."
+msgstr "Stimmt etwas nicht? Sie können uns erreichen, indem Sie auf diese E-Mail antworten."
+
+msgid "Change your email settings"
+msgstr "Ändern Sie ihre E-Mail-Einstellungen"
+
+msgid "Someone wants to donate to you on Liberapay"
+msgstr "Jemand will Ihnen auf Liberapay etwas spenden"
+
+msgid "Someone wants to donate to you on Liberapay, but you need to fill out the identity form before we can legally start to collect money for you."
+msgstr "Jemand möchte Ihnen auf Liberapay Geld spenden. Sie müssen das Identitätsformular ausfüllen, bevor wir für Sie Geld einsammeln dürfen."
+
+msgid "Fill identity form"
+msgstr "Identitätsformular ausfüllen"
+
+msgid "If you do not wish to receive donations on Liberapay, you can reject them by editing your profile accordingly."
+msgstr "Wenn Sie lieber keine Spenden auf Liberapay erhalten möchten, können Sie diese ablehnen, indem Sie Ihr Profil entsprechend bearbeiten."
+
+msgid "Edit your profile"
+msgstr "Profil bearbeiten"
+
+#, python-brace-format
+msgid "You have received approximately {0} this week"
+msgstr "Sie haben etwa {0} in dieser Woche bekommen"
+
+#, python-brace-format
+msgid "You have received {0} this week"
+msgstr "Sie haben {0} in dieser Woche bekommen"
+
+#, python-brace-format
+msgid "{0} was given to you personally."
+msgstr "{0} wurden Ihnen persönlich gespendet."
+
+msgid "You are not a member of any team, so you haven't received any money for participation in teams."
+msgstr "Sie sind nicht Mitglied eines Teams, deshalb haben Sie kein Geld für die Teilnahme an einem Team erhalten."
+
+#, python-brace-format
+msgid "No money was given to you for your role in the {0} team."
+msgid_plural "No money was given to you for your roles in the {n} teams you are a member of."
+msgstr[0] "Ihnen wurde kein Geld für ihre Funktion im {0} Team gegeben."
+msgstr[1] "Ihnen wurde kein Geld für ihre Funktionen in den {n} Teams gespendet, in denen sie Mitglied sind."
+
+#, python-brace-format
+msgid "{0} was given to you for your role in the {1} team."
+msgstr "Sie haben {0} für Ihre Rolle im Team {1} erhalten."
+
+#, python-brace-format
+msgid "{0} was given to you for your roles in the following teams:"
+msgstr "Sie haben {0} für Ihre Rolle in folgenden Teams erhalten:"
+
+#, python-brace-format
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#, python-brace-format
+msgid "You now have {0} in your wallet."
+msgstr "Sie haben nun {0} auf Ihrem Konto."
+
+msgid "See your account's transaction logs"
+msgstr "Übersicht Ihrer Transaktionen"
+
+#, python-brace-format
+msgid "- {0}: {1}"
+msgstr "- {0} : {1}"
+
+#, python-brace-format
+msgid "Your invoice to {0} has been accepted - Liberapay"
+msgstr "Ihre Rechnung an {0} wurde akzeptiert - Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been accepted."
+msgstr "Ihre Zahlungsanfrage über {amount} von {addressee_name} wurde akzeptiert."
+
+#, python-brace-format
+msgid "Unfortunately the wallet of {0} does not contain enough money to pay you right now, but as soon as it does you will be paid automatically."
+msgstr "Leider enthält die Brieftasche von {0} nicht genug Geld, um Sie jetzt zu bezahlen, aber sobald dies der Fall ist, werden Sie automatisch bezahlt."
+
+msgid "View the invoice"
+msgstr "Rechnung ansehen"
+
+#, python-brace-format
+msgid "Your invoice to {0} has been accepted and paid - Liberapay"
+msgstr "Ihre Rechnung an {0} wurde akzeptiert und bezahlt - Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been accepted, and the money has been transferred to your wallet."
+msgstr "Ihre Anfrage nach einer Zahlung über {amount} von {addressee_name} wurde akzeptiert. Der Betrag wurde auf Ihr Liberapay-Konto überwiesen."
+
+msgid "Withdraw the money"
+msgstr "Geld abheben"
+
+msgid "However you cannot withdraw the money yet as it is still in quarantine."
+msgstr "Sie können das Geld allerdings noch nicht abheben, weil es noch unter Quarantäne gestellt ist."
+
+#, python-brace-format
+msgid "Your invoice to {0} has been rejected - Liberapay"
+msgstr "Ihre Rechnung an {0} wurde abgelehnt - Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been rejected."
+msgstr "Ihre Anfrage auf Bezahlung über {amount} von {addressee_name} wurde abgelehnt."
+
+#, python-brace-format
+msgid "Reason: “{0}”"
+msgstr "Begründung: \"{0}\""
+
+msgid "Log in to Liberapay"
+msgstr "Einloggen in Liberapay"
+
+#, python-brace-format
+msgid "Someone (hopefully you) requested access to the {0} account on Liberapay."
+msgstr "Jemand (hoffentlich Sie selbst) hat Zugriff auf ihr Konto {0} bei Liberapay beantragt."
+
+msgid "Follow this link to proceed:"
+msgstr "Folgen Sie folgendem Link, um fortzufahren:"
+
+#, python-brace-format
+msgid "Please note that the link is only valid for {0}."
+msgstr "Bitte beachten Sie, dass der Link nur gültig ist für {0}."
+
+msgid "It's time to top up your Liberapay wallet"
+msgstr "Es ist Zeit, Ihr Liberapay Konto aufzuladen"
+
+#, python-brace-format
+msgid "You have {0} left in your Liberapay wallet, but you need at least {1} to cover your donations next week."
+msgstr "Sie haben {0} auf ihrem Liberapay-Konto. Sie brauchen aber mindestens {1}, um Ihre Spenden für die nächste Woche zu decken."
+
+msgid "Add money"
+msgstr "Geld hinzufügen"
+
+#, python-brace-format
+msgid "Invoice from {0} on Liberapay"
+msgstr "Rechnung von {0} auf Liberapay"
+
+#, python-brace-format
+msgid "{sender_name} has submitted an invoice for a payment of {amount}."
+msgstr "{sender_name} hat Ihnen eine Rechnung über {amount} geschickt."
+
+#, python-brace-format
+msgid "Description: {0}"
+msgstr "Beschreibung: {0}"
+
+msgid "Unsubscribe"
+msgstr "Abbestellen"
+
+msgid "The password of your Liberapay account is weak"
+msgstr "Das Passwort Ihres Liberapay Zuganges ist schwach"
+
+msgid "We have detected that your password is a commonly used one. It appears many times in various leaked databases, which makes it very insecure."
+msgstr "Wir haben bemerkt das Ihr Passwort weit verbreitet ist. Es taucht in vielen veröffentlichten Datenbanken auf, was es deshalb sehr unsicher macht."
+
+msgid "We have detected that your password has been compromised: it appears in one or more public data leaks."
+msgstr "Wir haben bemerkt das Ihr Passwort kompromittiert wurde: Es wird in verschiedenen öffentlichen Listen aufgeführt."
+
+#, python-brace-format
+msgid "You should {link_start}change your password{link_end} now."
+msgstr "Sie sollten unverzüglich Ihr {link_start}Passwort ändern{link_end}."
+
+msgid "Bank wire to your Liberapay wallet"
+msgstr "Banküberweisung an Ihre Liberapay-Brieftasche"
+
+#, python-brace-format
+msgid "We are ready to receive the funds. Please send exactly {0} to the following account using the reference code below so we'll know the money came from you:"
+msgstr "Wir sind bereit Geld zu erhalten. Bitte überweisen Sie exakt {0} unter Verwendung des Referenz-Codes (um es Ihnen zuordnen zu können) auf das folgende Konto:"
+
+msgid "IBAN (International Bank Account Number)"
+msgstr "IBAN (Internationale Bankkontonummer)"
+
+msgid "BIC (Bank Identifier Code)"
+msgstr "Bankleitzahl (BIC : Bank Identifier Code)"
+
+msgid "Wire Reference Code"
+msgstr "Verwendungszweck"
+
+msgid "Destination Country"
+msgstr "Bestimmungsland"
+
+msgid "Bank Account Owner Name"
+msgstr "Bankkonto Besitzername"
+
+msgid "Bank Account Owner Address"
+msgstr "Adresse des Kontobesitzers"
+
+msgid "The bank wire to your Liberapay wallet has expired"
+msgstr "Die Banküberweisung an Ihre Liberapay-Brieftasche ist abgelaufen"
+
+#, python-brace-format
+msgid "On {date} you declared that you were going to transfer {money_amount} from your bank account to your Liberapay wallet, but the money never arrived."
+msgstr "Am {date} haben Sie angegeben, dass Sie {money_amount} von Ihrem Bankkonto an Ihre Liberapay-Brieftasche überweisen würden, aber das Geld ist niemals angekommen."
+
+msgid "If you forgot to do it you can initiate a new payment:"
+msgstr "Falls Sie es vergessen haben, können Sie eine erneute Zahlung veranlassen:"
+
+msgid "Try again"
+msgstr "Wiederholen"
+
+msgid "The bank wire to your Liberapay wallet has failed"
+msgstr "Die Überweisung auf Ihr Liberapay Konto ist fehlgeschlagen"
+
+#, python-brace-format
+msgid "The attempt to transfer {0} from your bank account has failed with the following error message:"
+msgstr "Der Versuch, {0} von Ihrem Bankkonto zu transferieren, ist mit der folgenden Fehlermeldung fehlgeschlagen:"
+
+msgid "You can try again, possibly with another payment method, by clicking on the link below:"
+msgstr "Sie können es erneut versuchen, möglicherweise mit einer anderen Zahlungsart, indem Sie auf den unten stehenden Link klicken:"
+
+msgid "The bank wire to your Liberapay wallet has succeeded"
+msgstr "Die Überweisung auf Ihr Liberapay-Konto war erfolgreich"
+
+#, python-brace-format
+msgid "We're happy to report that the transfer from your bank account has succeeded. Of the {0} that were sent, {1} went into your Liberapay wallet, and {2} were paid in fees."
+msgstr "Wir sind froh, Ihnen mitteilen zu können, dass die Banküberweisung erfolgreich war. Von den {0} gingen {1} auf Ihr Liberapay-Konto und {2} Gebühren wurden bezahlt."
+
+msgid "View receipt"
+msgstr "Beleg anzeigen"
+
+msgid "The direct debit payment to your Liberapay wallet has failed"
+msgstr "Der Bankeinzug per Lastschrift auf Ihr Liberapay-Konto ist gescheitert"
+
+msgid "The direct debit payment to your Liberapay wallet has succeeded"
+msgstr "Das Lastschrifteinzugsverfahren für Ihre Liberapay-Konto war erfolgreich"
+
+#, python-brace-format
+msgid "{0} from {1} has joined Liberapay!"
+msgstr "{0} von {1} ist jetzt bei Liberapay!"
+
+#, python-brace-format
+msgid "Your pledge to give {0} every week to {1} will be turned into action now that they have joined Liberapay. Huzzah!"
+msgstr "Ihr Versprechen, jede Woche {0} an {1} zu spenden, wird jetzt umgesetzt, da {1} jetzt Liberapay beigetreten ist. Hurra!"
+
+#, python-brace-format
+msgid "Follow this link to view {0}'s profile:"
+msgstr "Folgen Sie folgendem Link, um das Profil von {0} zu sehen:"
+
+msgid "A team you're a member of has been modified"
+msgstr "Eines Ihrer Teams wurde bearbeitet"
+
+#, python-brace-format
+msgid "The reference currency used by the team “{0}” has been changed from {1} to {2} by {3}."
+msgstr "Die Hauptwährung des Teams \"{0}\" wurde geändert von {1} auf {2} durch {3}."
+
+msgid "You have been invited to join a team on Liberapay"
+msgstr "Sie wurden eingeladen, einem Team auf Liberapay beizutreten"
+
+#, python-brace-format
+msgid "{0} has invited you to join the {1} team."
+msgstr "{0} hat Sie ins Team {1} eingeladen."
+
+msgid "See the team's profile"
+msgstr "Das Team-Profil ansehen"
+
+msgid "Accept"
+msgstr "Akzeptieren"
+
+msgid "Refuse"
+msgstr "Verweigern"
+
+msgid "A team you're a member of has been renamed"
+msgstr "Ein Team, in dem Sie Mitglied sind, wurde umbenannt"
+
+#, python-brace-format
+msgid "The team “{0}” has been renamed to “{1}” by {2}."
+msgstr "Das Team \"{0}\" wurde umbenannt in \"{1}\" von {2}."
+
+msgid "Email address verification - Liberapay"
+msgstr "Bestätigung der E-Mail-Adresse - Liberapay"
+
+#, python-brace-format
+msgid "We've received a request to associate the email address {0} to the Liberapay account whose current address is {1}. Sound familiar?"
+msgstr "Wir haben eine Anfrage erhalten, die E-Mail-Adresse {0} mit dem Liberapay-Konto, dessen aktuelle E-Mail-Adresse {1} ist, zu verknüpfen. Haben Sie diese Anfrage gestellt?"
+
+#, python-brace-format
+msgid "A Liberapay account was created on {0} with the email address {1}. Was it you?"
+msgstr "Ein Liberapay-Konto wurde am {0} erstellt. Dazu wurde die E-Mail-Adresse {1} verwendet. Waren Sie das?"
+
+msgid "Yes, proceed"
+msgstr "Ja, weiter"
+
+#, python-brace-format
+msgid "Please note that the verification code contained in this message is only valid for {time_interval}."
+msgstr "Beachten Sie, dass der Prüfcode in dieser Nachricht nur {time_interval} gültig ist."
+
+msgid "Follow this link to validate your email address:"
+msgstr "Folgen Sie folgendem Link um Ihre E-Mail-Adresse zu bestätigen:"
+
+#, python-brace-format
+msgid "Connecting {0} to {1} on Liberapay"
+msgstr "Verbinde {0} zu {1} auf Liberapay"
+
+#, python-brace-format
+msgid "We are connecting {0} to the {1} account on Liberapay. This is a notification sent to {2} because that is the primary email address we have on file."
+msgstr "Wie verknüpfen {0} mit dem Liberapay-Konto {1}.  Sie erhalten diese Benachrichtigung an {2}, weil dies Ihre primäre E-Mail-Adresse bei uns ist."
+
+msgid "Withdrawal initiated"
+msgstr "Abhebung eingeleitet"
+
+#, python-brace-format
+msgid "We have initiated a transfer of {0} from your Liberapay wallet to your bank account. Please note that it can take several business days for the transaction to complete."
+msgstr "Wir haben eine Überweisung über {0} von ihrem Liberapay-Konto auf Ihr Bankkonto eingeleitet. Bitte beachten Sie, dass der Abschluss der Transaktion mehrere Werktage dauern kann."
+
+msgid "Withdrawal failure"
+msgstr "Abhebungsfehlschlag"
+
+#, python-brace-format
+msgid "We tried to transfer {0} from your Liberapay wallet to your bank account, but the transfer failed with this message:"
+msgstr "Wir haben versucht, {0} von Ihrem Liberapay Konto auf Ihr Bankkonto zu überweisen, aber der Transfer ist fehlgeschlagen mit der folgenden Nachricht:"
+
+#, python-brace-format
+msgid "You can try again: {0}"
+msgstr "Sie können es erneut versuchen: {0}"
+
+msgid "Looks like you've found a bug! Sorry for the inconvenience, we'll get it fixed ASAP!"
+msgstr "Sie haben einen Fehler im Programm gefunden! Bitte entschuldigen Sie die Unannehmlichkeiten, wir werden ihn so schnell wie möglich beheben!"
+
+#, python-brace-format
+msgid "The details of this error have been recorded. If you decide to contact us please include the following error identification code in your message: {0}."
+msgstr "Die Einzelheiten dieses Fehlers wurden aufgezeichnet. Wenn Sie sich entschließen, uns zu kontaktieren, geben Sie bitte den folgenden Fehlercode in Ihrer Nachricht an: {0}."
+
+msgid "When I receive money"
+msgstr "Wenn ich Geld erhalte"
+
+msgid "When there isn't enough money in my wallet to cover my donations"
+msgstr "Wenn nicht genügend Geld in meinem Geldbeutel ist, um meine Spenden zu decken"
+
+msgid "When a transfer to my bank account is initiated"
+msgstr "Wenn ein Geldtransfer auf mein Bankkonto eingeleitet wird"
+
+msgid "When a transfer to my bank account fails"
+msgstr "Wenn die Überweisung auf mein Bankkonto fehlschlägt"
+
+msgid "When someone I pledge to joins Liberapay"
+msgstr "Wenn jemand, dem ich eine Spende verspreche, sich bei Liberapay anmeldet"
+
+msgid "When someone invites me to join a team"
+msgstr "Wenn mich jemand dazu einlädt, einem Team beizutreten"
+
+msgid "When a bank wire transfer to my Liberapay wallet fails"
+msgstr "Wenn eine Banküberweisung auf mein Liberapay-Konto fehlschlägt"
+
+msgid "When a bank wire transfer to my Liberapay wallet succeeds"
+msgstr "Wenn eine Banküberweisung an meinen Liberapay-Geldbeutel erfolgreich durchgeführt ist"
+
+msgid "When a bank wire transfer to my Liberapay wallet expires"
+msgstr "Wenn eine Banküberweisung auf mein Liberapay-Konto abläuft"
+
+msgid "When a direct debit from my bank account fails"
+msgstr "Wenn die Lastschrift von meinem Bankkonto scheitert"
+
+msgid "When a direct debit from my bank account succeeds"
+msgstr "Wenn die Lastschrift von meinem Bankkonto erfolgt"
+
+msgid "Expense Report"
+msgstr "Kostenabrechnung"
+
+msgid "Draft"
+msgstr "Entwurf"
+
+msgid "Sent (awaiting approval)"
+msgstr "Abgeschickt (erwartet Freigabe)"
+
+msgid "Retracted"
+msgstr "Widerrufen"
+
+msgid "Accepted (awaiting payment)"
+msgstr "Akzeptiert (erwarte Zahlung)"
+
+msgid "Paid"
+msgstr "Bezahlt"
+
+msgid "Rejected"
+msgstr "Abgelehnt"
+
+msgid "Individual"
+msgstr "Persönlich"
+
+msgid "Organization"
+msgstr "Organisation"
+
+msgid "Team"
+msgstr "Team"
+
+msgid "Direct Debit"
+msgstr "Lastschrift"
+
+msgid "Bank Wire"
+msgstr "Banküberweisung"
+
+msgid "Credit Card"
+msgstr "Kreditkarte"
+
+msgid "Hide total giving from others."
+msgstr "Gesamtbetrag an gegebenem Geld verstecken."
+
+msgid "Hide total receiving from others."
+msgstr "Gesamtbetrag an erhaltenem Geld verstecken."
+
+msgid "Hide this profile from search results on Liberapay."
+msgstr "Verstecke mein Profil in Suchergebnissen auf Liberapay."
+
+msgid "Tell web search engines not to index this profile."
+msgstr "Fordere Suchmaschinen auf, mein Profil nicht zu indizieren."
+
+msgid "Prevent this profile from being listed on Liberapay."
+msgstr "Verhindere, dass mein Profil auf Liberapay aufgelistet wird."
+
+msgid "Symbolic"
+msgstr "Symbolisch"
+
+msgid "Small"
+msgstr "Klein"
+
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "Large"
+msgstr "Groß"
+
+msgid "Maximum"
+msgstr "Maximal"
+
+#, python-brace-format
+msgid "You've consumed your quota of requests, you can try again in {0}."
+msgstr "Sie haben Ihr Kontingent an Anfragen verbraucht. Sie können es in {0} erneut versuchen."
+
+msgid "You're making requests too fast, please try again later."
+msgstr "Ihre Anfragen erfolgen zu schnell, bitte versuchen Sie es später noch einmal."
+
+#, python-brace-format
+msgid "{0} returned an error, please try again later."
+msgstr "{0} gab einen Fehler aus, bitte versuch es später wieder."
+
+msgid "example@mastodon.social"
+msgstr "beispiel@mastodon.social"
+
+#, python-brace-format
+msgid "Is {0} really a {1} server? It is currently not acting like one."
+msgstr "{0} antwortet nicht wie ein {1}-Server."
+
+msgid "You need to sign in first"
+msgstr "Sie müssen sich zuerst anmelden"
+
+msgid "You need to log in"
+msgstr "Sie müssen sich einloggen"
+
+msgid "We're unable to process your request right now, sorry."
+msgstr "Gerade können wir Ihre Anfrage nicht bearbeiten."
+
+msgid "You need to provide a username!"
+msgstr "Sie müssen einen Benutzernamen angeben!"
+
+#, python-brace-format
+msgid "The username '{0}' is too long."
+msgstr "Der Benutzername '{0}' ist zu lang."
+
+#, python-brace-format
+msgid "The username '{0}' contains invalid characters."
+msgstr "Der Benutzername '{0}' enthält ungültige Zeichen."
+
+#, python-brace-format
+msgid "The username '{0}' is restricted."
+msgstr "Der Benutzername '{0}' ist nicht verfügbar."
+
+#, python-brace-format
+msgid "The username '{0}' is already taken."
+msgstr "Der Benutzername '{0}' ist bereits vergeben."
+
+#, python-brace-format
+msgid "The username '{0}' begins with a restricted character."
+msgstr "Der Benutzername '{0}' beginnt mit einem unzulässigen Zeichen."
+
+#, python-brace-format
+msgid "The username '{0}' ends with the forbidden suffix '{1}'."
+msgstr "Der Benutzername '{0}' endet mit einer ungültigen Endung '{1}'."
+
+msgid "You've already changed your username many times recently, please retry later (e.g. in a week) or contact support@liberapay.com."
+msgstr "Sie haben Ihren Benutzernamen zu oft geändert in kurzer Zeit. Bitte versuchen Sie es später (in einer Woche) erneut oder kontaktieren support@liberapay.com."
+
+#, python-brace-format
+msgid "The value '{0}' is too long."
+msgstr "Die Eingabe '{0}' ist zu lang."
+
+#, python-brace-format
+msgid "The value '{0}' contains the following forbidden characters: {1}."
+msgstr "Die Eingabe '{0}' enthält diese verbotenen Zeichen : {1}."
+
+#, python-brace-format
+msgid "{0} is already connected to a different Liberapay account."
+msgstr "{0} ist bereits zu einem anderen Liberapay-Konto verbunden."
+
+msgid "You cannot remove your primary email address."
+msgstr "Ihre primäre E-Mail-Adresse kann nicht entfernt werden."
+
+#, python-brace-format
+msgid "The email address '{0}' is not verified."
+msgstr "Die E-Mail-Adresse '{0}' ist noch nicht bestätigt."
+
+msgid "You've reached the maximum number of email addresses we allow."
+msgstr "Sie haben die maximale Anzahl an E-Mail-Adressen erreicht."
+
+#, python-brace-format
+msgid "'{0}' is not a valid email address."
+msgstr "'{0}' ist keine gültige E-Mail-Adresse."
+
+#, python-brace-format
+msgid "The email address {0} is already connected to your account."
+msgstr "Die E-Mail-Adresse {0} ist bereits mit Ihrem Konto verknüpft."
+
+#, python-brace-format
+msgid "A verification email has already been sent to {email_address} recently."
+msgstr "Vor Kurzem wurde ein Bestätigungs-E-Mail bereits an {email_address} geschickt."
+
+msgid "You are not allowed to add another email address right now, please try again in a few days."
+msgstr "Sie dürfen zurzeit keine weitere E-Mail-Adresse hinzufügen. Bitte versuchen Sie es in ein paar Tagen wieder."
+
+msgid "There have been too many attempts to log in from your IP address or country recently. Please try again in an hour and email support@liberapay.com if the problem persists."
+msgstr "Es wurden zu viele Anmeldeversuche von deiner IP-Adresse oder aus deinem Land festgestellt. Bitte versuche es in einer Stunde erneut und melde dich bei support@liberapay.com falls Problem bestehen bleibt."
+
+msgid "You have consumed your quota of email logins, please try again tomorrow, or contact support@liberapay.com."
+msgstr "Sie haben Ihr Kontingent an E-Mail-Logins für heute aufgebraucht. Bitte versuchen Sie es morgen wieder, oder kontaktieren Sie support@liberapay.com."
+
+msgid "There have been too many attempts to log in to this account recently, please try again in a few hours or log in via email."
+msgstr "Es gabe zu viele Anmeldeversuche bei diesem Konto. Bitte versuchen Sie es in ein ein paar Stunden wieder oder melden Sie sich per E-Mail an."
+
+msgid "Too many accounts have been created recently. This either means that a lot of people are trying to join Liberapay today, or that an attacker is trying to overload our system. As a result we have to ask you to come back later (e.g. in a few hours), or send an email to support@liberapay.com. We apologize for the inconvenience."
+msgstr "Es werden zurzeit zu viele neue Konten angelegt. Entweder wollen sich viele Menschen bei Liberapay registrieren oder ein Angreifer versucht uns zu überlasten. Deshalb bitten wir Sie es später (in ein paar Stunden) wieder zu versuchen oder schreiben Sie uns eine E-Mail an support@liberapay.com. Bitte entschuldigen Sie die Unannehmlichkeiten."
+
+msgid "You've already created several teams recently, please come back in a week."
+msgstr "Sie haben in letzter Zeit bereits einige Teams angelegt. Bitte versuchen Sie es in einer Woche erneut."
+
+#, python-brace-format
+msgid "The password must be at least {0} and at most {1} characters long."
+msgstr "Das Passwort muss zwischen {0} und {1} Zeichen lang sein."
+
+msgid "You can't donate to yourself."
+msgstr "Sie können nicht an sich selbst spenden."
+
+#, python-brace-format
+msgid "There is no user named {0}."
+msgstr "Es gibt keinen Benutzer mit dem Namen {0}."
+
+#, python-brace-format
+msgid "'{0}' is not a valid weekly donation amount (min={1}, max={2})"
+msgstr "'{0}' ist kein gültiger, wöchentlicher Spendenbetrag (mindestens {1}, höchstens {2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid monthly donation amount (min={1}, max={2})"
+msgstr "'{0}' ist kein gültiger, monatlicher Spendenbetrag (mindestens {1}, höchstens {2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid yearly donation amount (min={1}, max={2})"
+msgstr "'{0}' ist kein gültiger jährlicher Spendenbetrag (min={1}, max={2})"
+
+#, python-brace-format
+msgid "The user {0} doesn't accept donations."
+msgstr "Der Benutzer {0} akzeptiert keine Spenden."
+
+#, python-brace-format
+msgid "Donations to {username} must be in {main_currency}, not {rejected_currency}."
+msgstr "Spenden an {username} müssen in {main_currency} sein, nicht in {rejected_currency}."
+
+msgid "It seems you're trying to delete something that doesn't exist."
+msgstr "Es scheint so, als ob Sie etwas zu löschen versuchen, das nicht existiert."
+
+msgid "There isn't enough money in your wallet."
+msgstr "In Ihrem Geldbeutel befindet sich nicht genügend Geld."
+
+#, python-brace-format
+msgid "You can't withdraw more than {0} at this time."
+msgstr "Sie können nicht mehr als {0} auf einmal auszahlen."
+
+msgid "The transaction's fee would exceed its amount."
+msgstr "Die Transaktionsgebühr würde den Betrag übersteigen."
+
+msgid "Sorry, we're running payday right now, and we're not set up to do payouts while payday is running. Please check back in a few hours."
+msgstr "Entschuldigung, bei uns läuft gerade der wöchentliche Zahltag. Wir können daher keine Auszahlungen ausführen. Bitte versuchen Sie es in einigen Stunden noch einmal."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid number."
+msgstr "\"{0}\" ist keine gültige Zahl."
+
+#, python-brace-format
+msgid "\"{0}\" is not a properly formatted number. Perhaps you meant {list_of_suggestions}?"
+msgstr ""
+
+#, python-brace-format
+msgid "\"{0}\" is not a properly formatted number."
+msgstr ""
+
+#, python-brace-format
+msgid "The \"{0}\" community already exists."
+msgstr "Die Community \"{0}\" gibt es bereits."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid community name."
+msgstr "\"{0}\" ist kein gültiger Community-Name."
+
+#, python-brace-format
+msgid "Transferring the money failed, sorry. Please contact support@liberapay.com if the problem persists. Error message: {0}"
+msgstr "Leider ist die Überweisung des Geldes gescheitert. Bitte kontaktieren Sie support@liberapay.com, wenn das Problem weiterhin besteht. Fehlermeldung: {0}"
+
+msgid "You are not allowed to do this because your account is currently suspended."
+msgstr "Sie können dies nicht tun, weil Ihr Konto zurzeit suspendiert ist."
+
+msgid "You've already changed your main currency recently, please retry later (e.g. in a week) or contact support@liberapay.com."
+msgstr "Sie haben erst kürzlich die Hauptwährung geändert. Bitte versuchen Sie es später (z.B. in einer Woche) wieder oder kontaktieren Sie support@liberapay.com."
+
+msgid "There have been too many attempts to perform this action recently, please retry later (e.g. in a week) or contact support@liberapay.com if you require assistance."
+msgstr "Es wurden zu viele Versuche unternommen um diese Aktion durchzuführen. Bitte versuchen Sie es später erneut (ersatzweise in einer Woche) oder kontaktieren Sie support@liberapay.com, sofern Sie Unterstützung benötigen."
+
+msgid "You're sending requests at an unusually fast pace. Please retry in a few seconds, and contact support@liberapay.com if the problem persists."
+msgstr "Sie versenden ungewöhnlich schnell Anfragen. Bitte versuchen Sie es in einigen Sekunden erneut und kontaktieren Sie support@liberapay.com, falls das Problem bestehen bleibt."
+
+#, python-brace-format
+msgid "'{0}' doesn't seem to be a valid user id on {platform}."
+msgstr "'{0}' scheint kein gültiger Benutzername auf {platform} zu sein."
+
+#, python-brace-format
+msgid "There doesn't seem to be a user named {0} on {1}."
+msgstr "Anscheinend gibt es keinen Nutzer namens {0} auf {1}."
+
+msgid "Bad username or password."
+msgstr "Falscher Benutzername oder falsches Passwort."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid email address."
+msgstr "\"{0}\" ist keine gültige E-Mail-Adresse."
+
+#, python-brace-format
+msgid "{0} is linked to a team account. It's not possible to log in as a team."
+msgstr "{0} ist mit einem Team-Konto verknüpft. Sie können sich nicht als Team einloggen."
+
+#, python-brace-format
+msgid "We didn't find any account whose primary email address is {0}."
+msgstr "Wir finden kein Konto mit der primären E-Mail-Adresse {0}."
+
+msgid "This login link is expired or invalid."
+msgstr "Dieser Login-Link ist abgelaufen oder ungültig."
+
+msgid "You are not authorized to access this page."
+msgstr "Sie sind nicht berechtigt, diese Seite aufzurufen."
+
+msgid "Forbidden"
+msgstr "Verboten"
+
+msgid "Not Found"
+msgstr "Nicht gefunden"
+
+msgid "Too Many Requests"
+msgstr "Zu viele Anfragen"
+
+msgid "Internal Server Error"
+msgstr "Interner Serverfehler"
+
+msgid "Upstream Error"
+msgstr "Upstream-Fehler"
+
+msgid "Service Unavailable"
+msgstr "Dienst ist nicht verfügbar"
+
+msgid "Gateway Timeout"
+msgstr "Zeitüberschreitung am Gateway"
+
+msgid "Processing your request failed because our server was unable to communicate with a service located on another machine. This is a temporary issue, please try again later."
+msgstr "Wir konnten Ihre Anfrage nicht bearbeiten, da unser Server nicht mit einem anderen Dienst kommunizieren konnte. Dies ist ein temporäres Problem, bitte versuchen Sie es später erneut."
+
+msgid "This account is closed"
+msgstr "Dieses Konto wurde aufgelöst"
+
+msgid "Are you the account owner?"
+msgstr "Sind Sie der/die Besitzer/in des Kontos?"
+
+msgid "Log in to reopen your account."
+msgstr "Melden Sie sich an um Ihr Konto wieder zu eröffnen."
+
+msgid "Log in"
+msgstr "Einloggen"
+
+msgid "You need an account for this. Please fill one of the forms below."
+msgstr "Sie benötigen für diesen Schritt ein Konto. Bitte füllen Sie das Formular unten aus."
+
+msgid "Create an account"
+msgstr "Erstellen Sie ein Konto"
+
+msgid "Use an existing account"
+msgstr "Nutzen Sie ein bestehendes Konto"
+
+msgid "We're currently experiencing technical failures. As a result most things don't work. Sorry for the inconvenience, we'll get everything back to normal ASAP."
+msgstr "Wir haben zurzeit technische Probleme, deshalb funktionieren die meisten Dinge nicht. Bitte entschuldigen Sie die Unannehmlichkeiten."
+
+msgid "Liberapay is currently in read-only mode as we are migrating the database. This shouldn't take more than a few minutes."
+msgstr "Liberpay kann zurzeit keine Änderungen schreiben, da wir gerade die Datenbank migrieren. Dies sollte nur ein paar Minuten dauern."
+
+msgid "Toggle navigation"
+msgstr "Navigation umschalten"
+
+msgid "Homepage"
+msgstr "Startseite"
+
+msgid "Explore"
+msgstr "Entdecke"
+
+msgid "Search"
+msgstr "Suche"
+
+msgid "About"
+msgstr "Über uns"
+
+msgid "Contact Us"
+msgstr "Kontakt"
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "Legal"
+msgstr "Impressum"
+
+msgid "Find great people to donate to"
+msgstr "Finden Sie tolle Leute, die Sie unterstützen können"
+
+msgid "Whose work do you appreciate? See if they're on Liberapay"
+msgstr "Wessen Arbeit schätzen Sie? Schauen Sie, ob diese bei Liberapay sind"
+
+msgid "Communities"
+msgstr "Gemeinschaften"
+
+#, python-brace-format
+msgid "with {n} other"
+msgid_plural "with {n} others"
+msgstr[0] "mit {n} anderen"
+msgstr[1] "mit {n} anderen"
+
+msgid "Leave"
+msgstr "Verlassen"
+
+msgid "Explore communities"
+msgstr "Gemeinschaften entdecken"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Confirm"
+msgstr "Bestätigen"
+
+msgid "Accounts Elsewhere"
+msgstr "weitere Konten"
+
+msgid "Connecting the accounts you own on other platforms makes your Liberapay profile easier to find, and helps to demonstrate that you are who you claim to be."
+msgstr "Das Verbinden mit Ihren Accounts auf anderen Plattformen macht Ihr Liberapay Profil leichter auffindbar und hilft zu erkennen, dass Sie derjenige sind, der Sie vorgeben zu sein."
+
+#, python-brace-format
+msgid "{0} owns the following accounts on other platforms:"
+msgstr "{0} besitzt die folgenden Zugänge auf anderen Plattformen:"
+
+msgid "Name of the team"
+msgstr "Name des Teams"
+
+msgid "Email of the team (optional)"
+msgstr "Team-E-Mail (optional)"
+
+#, python-brace-format
+msgid "Enable {0}limits on team takes{1}"
+msgstr "Aktiviere {0}Limits bei Team-Entnahmen{1}"
+
+msgid "Create"
+msgstr "Erstellen"
+
+msgid "Disconnect"
+msgstr "Verbindung trennen"
+
+msgid "This is not supported yet"
+msgstr "Dies wird noch nicht unterstützt"
+
+msgid "Connect"
+msgstr "Verbinden"
+
+msgid "Drop files here"
+msgstr "Dateien hierher ziehen"
+
+msgid "Processing dropped files…"
+msgstr "Verarbeite hinzugefügte Dateien…"
+
+msgid "Add a file"
+msgstr "Datei hinzufügen"
+
+msgid "Edit filename"
+msgstr "Dateiname ändern"
+
+msgid "Retry"
+msgstr "Wiederholen"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "Ok"
+msgstr "OK"
+
+#, python-brace-format
+msgid "You have uploaded {n} document of this type:"
+msgid_plural "You have uploaded {n} documents of this type:"
+msgstr[0] "Sie haben {n} Dokument diesen Types hochgeladen:"
+msgstr[1] "Sie haben {n} Dokumente diesen Typs hochgeladen:"
+
+#, python-brace-format
+msgid "Document #{id} is awaiting validation."
+msgstr "Dokument #{id} erwartet eine Bestätigung."
+
+#, python-brace-format
+msgid "Document #{id} has been validated."
+msgstr "Dokument #{id} wurde bestätigt."
+
+#, python-brace-format
+msgid "Document #{id} has been rejected: {refused_reason_type} - {refused_reason_message}."
+msgstr "Dokument #{id} wurde abgelehnt: {refused_reason_type} - {refused_reason_message}."
+
+msgid "If you need assistance you can send an email to support@liberapay.com."
+msgstr "Falls Sie Hilfe benötigen, schreiben Sie eine E-Mail an support@liberapay.com."
+
+msgid "Occupation"
+msgstr "Beruf"
+
+msgid "Your main professional activity."
+msgstr "Ihre berufliche Tätigkeit"
+
+msgid "Income Range"
+msgstr "Einkommensstufe"
+
+#, python-brace-format
+msgid "Less than {0}"
+msgstr "Weniger als {0}"
+
+#, python-brace-format
+msgid "More than {0}"
+msgstr "Mehr als {0}"
+
+#, python-brace-format
+msgid "Between {0} and {1}"
+msgstr "Zwischen {0} und {1}"
+
+msgid "How much money you earn per year, approximately."
+msgstr "Wie viel Geld Sie voraussichtlich pro Jahr einnehmen."
+
+msgid "Postal Address"
+msgstr "Adresse"
+
+msgid "Identity Proof"
+msgstr "Identitätsnachweis"
+
+msgid "Passport, or ID Card (front and back), or UK driving licence."
+msgstr "Reisepass, Personalausweis oder Führerschein."
+
+msgid "Organization Information"
+msgstr "Informationen über die Organisation"
+
+msgid "Headquarters Address"
+msgstr "Adresse des Geschäftsitzes"
+
+msgid "Articles of Association"
+msgstr "Gesellschaftsvertrag/Satzung"
+
+msgid "Certified articles of association (Statute) - formal memorandum stated by the entrepreneurs, in which the following information is mentioned: business name, activity, registered address, shareholding."
+msgstr "Satzung/Gesellschaftsvertrag/Handelsregistereintrag - Dokument der Gesellschafter, das folgende Informationen enthält: Name des Unternehmens, Unternehmenszweck, Sitz, Anteilseigner."
+
+msgid "Registration Proof"
+msgstr "Nachweis der Eintragung"
+
+msgid "Extract from the Company Register issued within the last three months."
+msgstr "Auszug aus dem Handelsregister, der nicht älter als drei Monate ist."
+
+msgid "Proof of registration from the official authority."
+msgstr "Nachweis der Eintragung von amtlicher Stelle."
+
+msgid "Shareholder Declaration"
+msgstr "Angabe der Anteilseigner"
+
+#, python-brace-format
+msgid "Please download and fill the {link_start}shareholder declaration form{link_end}."
+msgstr "Bitte füllen Sie das Formular bezüglich {link_start}der Angaben zu den Anteilseignern/Gesellschaftern{link_end} aus."
+
+msgid "Legal Representative Information"
+msgstr "Informationen zum gesetzlichen Vertreter"
+
+msgid "The following fields are about the organization's legal representative (you, probably)."
+msgstr "Die folgenden Felder sind über den gesetzlichen Vertreter der Organisation (wahrscheinlich Sie selbst)."
+
+msgid "Email"
+msgstr "E-Mail-Adresse"
+
+#, python-brace-format
+msgid "The following file formats are supported: {0}."
+msgstr "Die folgenden Dateiformate werden unterstützt: {0}."
+
+#, python-brace-format
+msgid "The maximum size of each file is {0}MB."
+msgstr "Die maximale Größe jeder Datei ist {0}MB."
+
+msgid "We need to know who you are in order to comply with financial regulations. Only authorized personnel will be able to see this information, we will not show it to other users or anyone else unless required by law."
+msgstr "Wir müssen wissen, wer Sie sind, um den Finanzvorschriften zu genügen. Nur autorisiertes Personal kann diese Informationen einsehen, wir werden sie nicht an andere Benutzer oder andere Personen weitergeben, es sei denn, dies ist gesetzlich vorgeschrieben."
+
+msgid "Given Name"
+msgstr "Vorname"
+
+msgid "Family Name"
+msgstr "Nachname"
+
+msgid "Country (residence)"
+msgstr "Land (Wohnort)"
+
+msgid "Country (nationality)"
+msgstr "Land (Nationalität)"
+
+msgid "Date of Birth"
+msgstr "Geburtsdatum"
+
+msgid "YYYY-MM-DD"
+msgstr "JJJJ-MM-TT"
+
+msgid "Are you acting as the representative of an organization?"
+msgstr "Sind Sie der Repräsentant oder Vertreter einer Organisation?"
+
+msgid "Yes, I represent a business or nonprofit."
+msgstr "Ja, ich vertete ein Unternehmen oder eine Non-Profit-Organisation."
+
+msgid "Organization Type"
+msgstr "Art der Organisation"
+
+msgid "Business"
+msgstr "Geschäftlich"
+
+msgid "Organization Name"
+msgstr "Name der Organisation"
+
+#, python-brace-format
+msgid "I agree to {0}MangoPay's Terms of Service{1}"
+msgstr "Ich stimme den Nutzungsbedingungen von {0}MangoPay{1} zu"
+
+msgid "The following repositories are currently displayed on your profile:"
+msgstr "Die folgenden Repositorys werden zurzeit auf Ihrem Profil angezeigt:"
+
+msgid "We can import a list of your team's repositories from:"
+msgstr "Wir können eine Liste von Repositorys Ihres Team importieren von:"
+
+msgid "We can import a list of your repositories from:"
+msgstr "Wir können eine Liste Ihrer Repositorys importieren von:"
+
+msgid "username"
+msgstr "Benutzername"
+
+msgid "Go"
+msgstr "Los"
+
+msgid "We've sent you a single-use login link. Check your inbox, open the provided link in a new tab, then come back to this page and click on the button below to carry on with what you wanted to do."
+msgstr "Wir haben Ihnen ein Einmal-Login geschickt. Prüfen Sie Ihr E-Mail-Postfach, öffnen Sie den erhaltenen Link in einem neuen Tab und klicken Sie auf den Knopf unten um fortzufahren."
+
+msgid "Carry on"
+msgstr "Weiter"
+
+#, python-brace-format
+msgid "You're still not logged in as {0}."
+msgstr "Sie sind noch nicht eingeloggt als {0}."
+
+msgid "Email address"
+msgstr "E-Mail-Adresse"
+
+msgid "Password (optional)"
+msgstr "Passwort (optional)"
+
+msgid "Leave the previous field empty if your account doesn't have a password, or if you've lost it. We'll send you a login link via email."
+msgstr "Lassen Sie das vorherige Feld leer, wenn Ihr Konto kein Passwort hat oder Sie es vergessen haben. Wir senden Ihnen eine E-Mail zum Einloggen."
+
+msgid "Members"
+msgstr "Mitglieder"
+
+msgid "View income shares"
+msgstr "Zeige Ertragssanteile an"
+
+msgid "Introduction"
+msgstr "Einführung"
+
+msgid "Money"
+msgstr "Geld"
+
+msgid "Teams"
+msgstr "Teams"
+
+msgid "Stats"
+msgstr "Statistiken"
+
+msgid "Feeds"
+msgstr "Feeds"
+
+msgid "Contact"
+msgstr "Kontakt"
+
+msgid "Security"
+msgstr "Sicherheit"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Organizations"
+msgstr "Organisationen"
+
+msgid "Individuals"
+msgstr "Personen"
+
+msgid "Unclaimed Donations"
+msgstr "Nicht beanspruchte Zusagen"
+
+msgid "Repositories"
+msgstr "Repositorys"
+
+msgid "Social Networks"
+msgstr "Soziale Netzwerke"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Avatar"
+msgstr "Avatar"
+
+msgid "Currencies"
+msgstr "Währungen"
+
+msgid "Goal"
+msgstr "Ziel"
+
+msgid "Statement"
+msgstr "Statement"
+
+msgid "Privacy"
+msgstr "Datenschutz"
+
+msgid "Switch to another language"
+msgstr "Zu einer anderen Sprache wechseln"
+
+#, python-brace-format
+msgid "({x_percent} translated)"
+msgstr "({x_percent} übersetzt)"
+
+msgid "Help us translate Liberapay"
+msgstr "Helfen Sie uns bei der Übersetzung von Liberapay"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Giving"
+msgstr "Ausgaben"
+
+msgid "Receiving"
+msgstr "Einnahmen"
+
+msgid "Wallet"
+msgstr "Brieftasche"
+
+msgid "Withdraw money"
+msgstr "Geld abheben"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Identity"
+msgstr "Identität"
+
+msgid "Emails"
+msgstr "E-Mails"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "Notifications"
+msgstr "Benachrichtigungen"
+
+msgid "Create a new community"
+msgstr "Erstelle eine neue Community"
+
+msgid "Create a new team"
+msgstr "Erstelle ein neues Team"
+
+msgid "Please try again in a few minutes."
+msgstr "Bitte versuchen Sie es in ein paar Minuten erneut."
+
+msgid "Previous"
+msgstr "Zurück"
+
+msgid "Next"
+msgstr "Nächste"
+
+msgid "First"
+msgstr "Erste"
+
+msgid "Last"
+msgstr "Letzte"
+
+msgid "View More"
+msgstr "Mehr ansehen"
+
+msgid "Print"
+msgstr "Drucken"
+
+msgid "Setting a password allows you to log in directly, instead of waiting for a single-use link sent via email. Keep in mind that Liberapay is a financial service, use a strong password!"
+msgstr "Setzen Sie ein Passwort um sich direkt einloggen zu können, anstatt auf einen Login-Link per E-Mail zu warten. Liberapay ist eine Finanzdienstleistung. Nutzen Sie ein sicheres Passwort!"
+
+msgid "Current password"
+msgstr "Aktuelles Passwort"
+
+msgid "New password"
+msgstr "Neues Passwort"
+
+msgid "This new password is not safe"
+msgstr "Das neue Passwort ist nicht sicher"
+
+msgid "We have detected that your current password is easy to guess, and thus insecure."
+msgstr "Wir haben festgestellt das Ihr Passwort einfach zu erraten und dadurch unsicher ist."
+
+msgid "Do you still want to use this password?"
+msgstr "Wollen Sie wirklich weiterhin dieses Passwort nutzen?"
+
+msgid "No, cancel"
+msgstr "Nein, abbrechen"
+
+msgid "People who contribute to the commons need you to support their work. Building free software, spreading free knowledge, these things take time and cost money, not only to do the initial work, but also to maintain it over time."
+msgstr "Menschen, die zum Allgemeinwohl beitragen, brauchen Unterstützung bei ihrer Arbeit. Freie Software zu entwickeln oder Wissen zu vermitteln kostet Zeit und Geld. Dies betrifft nicht nur die anfängliche Arbeit, sondern auch die Pflege und Bereitstellung über längere Zeit."
+
+msgid "Liberapay's recurrent donations system is designed to provide a stable crowdfunded basic income to creators, enabling them to keep doing great work that benefits everyone. Ready to contribute? Then let's get started:"
+msgstr "Das periodische Spendensystem von Liberapay wurde entwickelt um Urhebern regelmäßige Einnahmen zu gewährleisten. Das erlaubt ihnen weiter an großartigen Dingen zu arbeiten, von denen alle profitieren. Sind Sie bereit mitzumachen? Dann lassen Sie uns anfangen:"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Address (second line)"
+msgstr "Adresszusatz"
+
+msgid "City"
+msgstr "Stadt"
+
+msgid "Region"
+msgstr "Bundesland"
+
+msgid "Postal Code"
+msgstr "Postleitzahl"
+
+msgid "Alphanumeric (with no spaces)"
+msgstr "Alphanumerisch (ohne Leerzeichen)"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Patrons"
+msgstr "Förderer"
+
+msgid "Income"
+msgstr "Einnahmen"
+
+msgid "per week"
+msgstr "pro Woche"
+
+msgid "Pledges"
+msgstr "Zusagen"
+
+msgid "Sum"
+msgstr "Summe"
+
+msgid "View"
+msgstr "Anzeigen"
+
+msgid "The changes have been saved."
+msgstr "Die Änderungen wurden gespeichert."
+
+#, python-brace-format
+msgid "Goal: {0}"
+msgstr "Ziel: {0}"
+
+#, python-brace-format
+msgid "Income: {0}/week"
+msgstr "Einnahmen: {0}/Woche"
+
+msgid "Mission accomplished!"
+msgstr "Ziel erreicht!"
+
+#, python-brace-format
+msgid "Joined {0} ago."
+msgstr "Registriert vor {0}."
+
+#, python-brace-format
+msgid "Closed {0} ago."
+msgstr "Geschlossen seit {0}."
+
+#, python-brace-format
+msgid "{0} doesn't publish how much they give."
+msgstr "{0} veröffentlicht nicht wie viel sie spenden."
+
+#, python-brace-format
+msgid "{0} gives {1} per week."
+msgstr "{0} spendet {1} pro Woche."
+
+msgid "This user doesn't accept donations."
+msgstr "Dieser Benutzer akzeptiert keine Spenden."
+
+#, python-brace-format
+msgid "{0} has {n} patron."
+msgid_plural "{0} has {n} patrons."
+msgstr[0] "{0} hat {n} Förderer."
+msgstr[1] "{0} hat {n} Förderer."
+
+#, python-brace-format
+msgid "{0}'s goal is to receive {1} per week."
+msgstr "{0} hat als Ziel {1} pro Woche zu erhalten."
+
+#, python-brace-format
+msgid "{0} receives {1} per week from {n} patron."
+msgid_plural "{0} receives {1} per week from {n} patrons."
+msgstr[0] "{0} erhält {1} pro Woche von {n} Förderer."
+msgstr[1] "{0} erhält {1} pro Woche von {n} Förderern."
+
+#, python-brace-format
+msgid "Donating ({amount})"
+msgstr "Spende ({amount})"
+
+msgid "Donate"
+msgstr "Spenden"
+
+#, python-brace-format
+msgid "{platform} rejected our request to access your data. Reconnecting your {platform} account should fix the problem."
+msgstr "{platform} hat unsere Anfrage auf Ihre Daten abgelehnt. Eine erneute Verbindung mit Ihrem {platform}-Konto sollte das Problem beheben."
+
+msgid "Reconnect"
+msgstr "Erneut verbinden"
+
+msgid "(fork)"
+msgstr "(Fork)"
+
+msgid "Updated this week"
+msgstr "Diese Woche aktualisiert"
+
+#, python-brace-format
+msgid "Updated {0} ago"
+msgstr "Vor {0} aktualisiert"
+
+msgid "Unlist"
+msgstr "Von der Liste entfernen"
+
+msgid "Show on your profile"
+msgstr "Ihr Profil anzeigen"
+
+msgid "Pledge"
+msgstr "Versprechen"
+
+msgid "You are in sandbox mode, do not input any real payment or personal data!"
+msgstr "Sie befinden sich im Sandbox-Modus. Geben Sie keine echten Zahlungs- oder Personendaten ein!"
+
+msgid "Search Liberapay"
+msgstr "Durchsuche Liberapay"
+
+msgid "Log In or Create Account"
+msgstr "Einloggen oder Konto eröffnen"
+
+msgid "Sign out"
+msgstr "Abmelden"
+
+msgid "Please input your email address:"
+msgstr "Bitte geben Sie Ihre E-Mail-Adresse ein:"
+
+msgid "and select your preferred currency:"
+msgstr "und wählen Sie ihre bevorzugte Währung:"
+
+#, python-brace-format
+msgid "By creating a Liberapay account you accept our {0}Terms of Service{1}."
+msgstr "Durch Erstellen eines Liberapay-Kontos stimmen Sie unseren {0}Nutzungsbedingungen{1} zu."
+
+msgid "Enter a username"
+msgstr "Geben Sie einen Benutzernamen"
+
+msgid "Invite"
+msgstr "Einladen"
+
+msgid "Explore teams"
+msgstr "Entdecken Sie Teams"
+
+msgid "About teams"
+msgstr "Über Teams"
+
+#, python-brace-format
+msgid "Your nominal take from the {0} team is limited to {1} this week. {2}Why?{3}"
+msgstr "Ihre nominelle Entnahme vom {0}-Team ist in dieser Woche auf {1} begrenzt. {2}Warum?{3}"
+
+msgid "Last Payday"
+msgstr "Letzter Zahltag"
+
+msgid "Next Payday"
+msgstr "Nächster Zahltag"
+
+msgid "Member"
+msgstr "Mitglied"
+
+msgid "Nominal Take"
+msgstr "Nominelle Entnahme"
+
+msgid "Actual Take"
+msgstr "Tatsächliche Entnahme"
+
+msgid "Update my nominal take"
+msgstr "Aktualisiere nominelle Entnahme"
+
+msgid "Unclaimed income stays in the wallets of donors, it does not accrue in the team account. As teams are not legal entities, we cannot hold money in their names."
+msgstr "Nicht eingeforderte Einnahmen verbleiben in den Geldbörsen der Spender und verbleiben nicht auf dem Team-Konto. Da Teams keine juristischen Personen sind, können wir kein Geld in ihrem Namen sammeln."
+
+msgid "Leftover"
+msgstr "Übrig"
+
+#, python-brace-format
+msgid "You are currently donating {money_amount} per week to {name}, but they no longer accept donations in {currency}. You can input a new amount in {new_currency} below, or stop the donation."
+msgstr "Sie spenden aktuell {money_amount} pro Woche an {name}, die aber keine Spende in {currency} mehr annehmen. Sie können unten einen neuen Betrag in {new_currency} eingeben, oder die Spende stoppen."
+
+msgid "Modify"
+msgstr "Ändern"
+
+msgid "Stop"
+msgstr "Stopp"
+
+#, python-brace-format
+msgid "You are currently donating {money_amount} per week to {name}, but they no longer accept donations in {currency}. You can select or input a new amount in {new_currency} below, or stop the donation by clicking on the Stop button."
+msgstr "Sie spenden zurzeit {money_amount} pro Woche an {name}, die aber keine Spende in {currency} mehr annehmen. Sie können unten einen neuen Betrag in {new_currency} eingeben, oder aufhören zu spenden."
+
+#, python-brace-format
+msgid "You are currently donating {0} per week to {1}. You can select or input a different amount below, or stop the donation by clicking on the Stop button."
+msgstr "Sie spenden zurzeit {0} pro Woche an {1}. Sie können unten einen anderen Betrag wählen oder aufhören zu spenden."
+
+msgid "Please select or input an amount:"
+msgstr "Bitte geben Sie einen Betrag ein:"
+
+msgid "Amount"
+msgstr "Betrag"
+
+msgid "per month"
+msgstr "pro Monat"
+
+msgid "per year"
+msgstr "pro Jahr"
+
+#, python-brace-format
+msgid "{0} per week ~ {1} per month ~ {2} per year"
+msgstr "{0} pro Woche ~ {1} pro Monat ~ {2} pro Jahr"
+
+msgid "Custom"
+msgstr "Angepasst"
+
+msgid "Modify the donation"
+msgstr "Ändern der Spende"
+
+msgid "Next step →"
+msgstr "Nächster Schritt →"
+
+msgid "Stop the donation"
+msgstr "Spende beenden"
+
+msgid "Subscribe"
+msgstr "Abonnieren"
+
+#, python-brace-format
+msgid "Subscribe to updates from {0}?"
+msgstr "Möchten Sie Neuigkeiten von {0} abonnieren?"
+
+msgid "← Go back"
+msgstr "← Zurück"
+
+msgid "Please confirm"
+msgstr "Bitte bestätigen"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Dashboard"
+msgstr "Übersicht"
+
+#, python-brace-format
+msgid "Donate to {0} via Liberapay"
+msgstr "Spende an {0} via Liberapay"
+
+#, python-brace-format
+msgid "Support {username}'s work with a recurrent donation."
+msgstr "Unterstütze die Arbeit von {username} mit einer wiederkehrenden Spende."
+
+#, python-brace-format
+msgid "Donate to {0}"
+msgstr "Spenden Sie für {0}"
+
+msgid "This account is temporarily suspended, donations to it will not be processed."
+msgstr "Dieses Konto wird vorübergehend ausgesetzt, Spenden an sie werden nicht bearbeitet."
+
+#, python-brace-format
+msgid "{0} currently receives {1} per week, they need your help to reach their funding goal ({2} per week)."
+msgstr "{0} erhält aktuell {1} pro Woche. Ihre Hilfe wird benötigt um das ausgegebene Spendenziel ({2} pro Woche) zu erreichen."
+
+msgid "Be the first to contribute!"
+msgstr "Schreiben Sie den ersten Beitrag!"
+
+#, python-brace-format
+msgid "{0} currently receives {1} per week."
+msgstr "{0} erhält zurzeit {1} pro Woche."
+
+msgid "Recipient Identity"
+msgstr "Empfänger"
+
+#, python-brace-format
+msgid "We have confirmed through an automated verification process that {0} has control of the following accounts on other platforms:"
+msgstr "Wir haben durch einen automatisierten Überprüfungsprozess ermittelt, dass {0} Inhaber der folgenden Konten auf anderen Plattformen ist:"
+
+msgid "Frequently Asked Questions"
+msgstr "Häufig gestellte Fragen"
+
+msgid "What payment methods are available?"
+msgstr "Welche Zahlungsarten sind verfügbar?"
+
+msgid "We currently support most credit and debit cards (VISA and MasterCard), as well as bank wires (in euros) and direct debits (SEPA only). More options will be added in the future."
+msgstr "Wir unterstützen momentan Kreditkarten (VISA, Mastercard), Überweisungen (in Euro) und Lastschriften (nur SEPA). Weitere Möglichkeiten werden in Zukunft folgen."
+
+msgid "How do recurrent donations work?"
+msgstr "Wie funktionieren periodische Spenden?"
+
+msgid "Can I make a one-time donation?"
+msgstr "Kann ich einmalig eine Spende geben?"
+
+msgid "No, but you can stop your donation at any time, and it will de facto cease if you don't top up your account when needed."
+msgstr "Nein, aber sie können ihre Spende jederzeit beenden. Außerdem wird sie automatisch beendet, wenn Ihr Konto nicht mehr ausreichend gedeckt ist."
+
+msgid "Is this platform legit and secure?"
+msgstr "Ist diese Plattform legal und sicher?"
+
+#, python-brace-format
+msgid "Yes. Liberapay is run by a non-profit organisation {0}legally registered{1} in France, we comply with the European Union's financial regulations, and the security of our service is of paramount importance to us."
+msgstr "Ja. Liberapay wird von einer gemeinnützig Organisation geführt, die {0}ihren Sitz{1} in Frankreich hat. Wir befolgen die Finanzmarktregeln der Europäischen Union. Die Sicherheit unseres Diestens ist von höchster Bedeutung für uns."
+
+#, python-brace-format
+msgid "We were unable to get an avatar for you from {0}."
+msgstr "Wir konnten keinen Avatar für Sie aus {0} bekommen."
+
+#, python-brace-format
+msgid "Your new avatar URL is: {0}"
+msgstr "Ihre neue Avatar-URL ist: {0}"
+
+msgid "Modify your Libravatar"
+msgstr "Ihren Libravatar ändern"
+
+msgid "What is Libravatar?"
+msgstr "Was ist Libravatar?"
+
+msgid "Avatar source"
+msgstr "Avatar-Quelle"
+
+msgid "Avatar email (for Libravatar only)"
+msgstr "Avatar E-Mail-Adresse (nur fur Libravatar)"
+
+msgid "The submitted settings are incoherent."
+msgstr "Die übertragenen Einstellungen sind zusammenhanglos."
+
+#, python-brace-format
+msgid "You currently receive the equivalent of {money_amount} per week from donations in foreign currencies. These donations will not be converted to your main currency."
+msgstr "Sie erhalten zur Zeit {money_amount} pro Woche in Fremdwährungen. Diese Spenden können nicht auf Ihre gewählte Währung umgestellt werden."
+
+msgid "Which currencies should your donors be allowed to send you, and which one do you prefer?"
+msgstr "Welche Währungen dürfen die Unterstützer Ihnen zusenden und welche Währung bevorzugen Sie?"
+
+msgid "accept"
+msgstr "akzeptieren"
+
+msgid "prefer"
+msgstr "bevorzugt"
+
+msgid "Accepting foreign currencies can complicate things for you, but rejecting them can discourage some donors."
+msgstr "Fremdwährungen zu akzeptieren verkompliziert die Sache für Sie. Sie abzulehen, kann aber Unterstützer davon abhalten zu spenden."
+
+msgid ""
+"Warning: Doing this will remove all the tips you are currently receiving.\n"
+"\n"
+"That cannot be undone!"
+msgstr ""
+"Achtung: Diese Aktion wird alle Spenden, die Sie zur Zeit erhalten, löschen.\n"
+"\n"
+"Das kann NICHT rückgängig gemacht werden!"
+
+msgid "I'm grateful for gifts, but don't have a specific funding goal."
+msgstr "Ich bin dankbar für Spenden, habe aber kein spezifisches Spendenziel."
+
+msgid "I'm here as a patron."
+msgstr "Ich bin hier als Förderer."
+
+msgid "I'm here as a patron, and politely decline to receive gifts."
+msgstr "Ich bin hier als Förderer und lehne Spenden höflichst ab."
+
+#, python-brace-format
+msgid "My goal is to receive {0}"
+msgstr "Mein Ziel ist es {0} zu erhalten"
+
+msgid "We're grateful for gifts, but don't have a specific funding goal."
+msgstr "Wir sind dankbar für Spenden, aber haben kein spezielles Finanzziel."
+
+msgid "We're here as a patron."
+msgstr "Wir sind hier als Förderer."
+
+msgid "We're here as a patron, and politely decline to receive gifts."
+msgstr "Wir sind hier als Förderer und lehnen Spenden höflichst ab."
+
+#, python-brace-format
+msgid "Our goal is to receive {0}"
+msgstr "Unser Ziel ist es, {0} zu erhalten"
+
+msgid "Your privacy settings have been changed."
+msgstr "Ihre Privatsphäre-Einstellungen wurden geändert."
+
+msgid "Admin override is on.*"
+msgstr "Administrator-Steuerung ist an.*"
+
+msgid "Save changes"
+msgstr "Speichern"
+
+msgid "*The referencing of Liberapay profiles is subject to admin approval."
+msgstr "*Das Referenzieren von Profilen auf Liberapay benötigt die Freigabe durch einen Administrator."
+
+#, python-brace-format
+msgid "The submitted summary is too long ({0} > {1})."
+msgstr "Die eingereichte Zusammenfassung ist zu lang ({0} > {1})."
+
+msgid "You haven't saved your changes, are you sure you want to discard them?"
+msgstr "Ihre Änderungen wurden noch nicht gespeichert. Sind Sie sicher, dass Sie diese verwerfen wollen?"
+
+msgid "This is a preview."
+msgstr "Dies ist eine Vorschau."
+
+msgid "Excerpt that will be used in social media:"
+msgstr "Textausschnitt für soziale Medien:"
+
+msgid "Describe your work, why you're asking for donations, etc. We need both a short summary and a full statement."
+msgstr "Beschreiben Sie ihre Arbeit, warum Sie um Spenden bitten, etc. Wir brauchen eine Zusammenfassung und einen ausführlichen Bericht."
+
+msgid "Liberapay allows you to internationalize your texts. Use the selector below to switch between languages."
+msgstr "Liberapay ermöglicht es Ihnen, Ihre Texte zu internationalisieren. Verwenden Sie die Auswahl um zwischen Sprachen zu wechseln."
+
+#, python-brace-format
+msgid "Current language: {0}"
+msgstr "Aktuelle Sprache: {0}"
+
+msgid "Short description"
+msgstr "Kurze Beschreibung"
+
+msgid "Full statement"
+msgstr "Vollständiger Bericht"
+
+msgid "Markdown supported."
+msgstr "Markdown support."
+
+msgid "What is Markdown?"
+msgstr "Was ist Markdown?"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Switch to another language:"
+msgstr "Zu einer andere Sprache wechseln:"
+
+msgid "Switch"
+msgstr "Wechseln"
+
+msgid "Username"
+msgstr "Benutzername"
+
+msgid "A unique name, required for users who wish to receive donations."
+msgstr "Ein eindeutiger Name für Nutzer, die Spenden erhalten wollen."
+
+#, python-brace-format
+msgid "Maximum length is {0}."
+msgstr "Maximale Länge beträgt {0}."
+
+msgid "Allowed characters: latin alphanumerics, dots (.), dashes (-), and underscores (_)."
+msgstr "Erlaubte Zeichen: Lateinische alphanumerische Zeichen, Punkte (.), Striche (-) und Unterstriche (_)."
+
+msgid "Have you linked to your Liberapay profile from other websites? Be sure to update those links!"
+msgstr "Haben Sie auf anderen Webseiten Ihr Liberapay Profil verlinkt? Stellen Sie sicher, dass Sie diese Links erneuern!"
+
+msgid "Name (optional)"
+msgstr "Name (optional)"
+
+msgid "A name to show alongside your username on your public profile page. It doesn't have to be your legal name."
+msgstr "Ein Name der neben dem Benutzernamen auf der Profilseite angezeigt werden soll. Dies muss nicht der offizielle Name sein."
+
+msgid "The full name of your project or organization. It will be shown alongside the username on the public profile page."
+msgstr "Der volle Name Ihres Projekts oder Ihrer Organisation. Er wird neben dem Nutzernamen auf der öffentlichen Profilseite angezeigt."
+
+msgid "Allowed characters: alphanumerics, spaces, and punctuation."
+msgstr "Erlaubte Zeichen: Alphanumerische Zeichen, Leerzeichen und Satzzeichen."
+
+msgid "Email settings"
+msgstr "E-Mail-Einstellungen"
+
+msgid "Email Address (Private)"
+msgid_plural "Email Addresses (Private)"
+msgstr[0] "E-Mail-Ad­res­se (Privat)"
+msgstr[1] "E-Mail-Ad­res­sen (Privat)"
+
+msgid "Primary"
+msgstr "Primär"
+
+msgid "Remove"
+msgstr "Löschen"
+
+msgid "Unverified"
+msgstr "Nicht bestätigt"
+
+msgid "Resend email"
+msgstr "E-Mail erneut senden"
+
+msgid "Verified"
+msgstr "Überprüft"
+
+msgid "Set as primary"
+msgstr "Als Standard festlegen"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Send me notifications via email:"
+msgstr "Senden sie mir Benachrichtigungen per E-Mail:"
+
+msgid "Language"
+msgstr "Sprache"
+
+#, python-brace-format
+msgid "The {language} translation of Liberapay is not yet complete, you may receive emails in English instead."
+msgstr "Liberapay ist noch nicht vollständig in {language} übersetzt. Sie erhalten möglicherweise E-Mails in englischer Sprache."
+
+msgid "You have already added and verified this address."
+msgstr "Sie haben diese Adresse bereits hinzugefügt und bestätigt."
+
+#, python-brace-format
+msgid "A verification email has been sent to {0}."
+msgstr "Eine Überprüfungs-E-Mail wurde an {0} geschickt."
+
+msgid "Your notification settings have been changed."
+msgstr "Ihre Benachrichtigungseinstellungen wurden geändert."
+
+msgid "Success!"
+msgstr "Erfolgreich!"
+
+msgid "Your email address is now verified."
+msgstr "Ihre E-Mail-Adresse wurde bestätigt."
+
+msgid "Address Taken"
+msgstr "Addresse bereits vergeben"
+
+msgid "This email address is already connected to a different Liberapay account."
+msgstr "Diese E-Mail-Adresse ist bereits mit einem anderen Liberapay-Konto verknüpft."
+
+msgid "Already Verified"
+msgstr "Bereits überprüft"
+
+msgid "This email address has already been verified."
+msgstr "Diese E-Mail-Adresse wurde bereits bestätigt."
+
+msgid "Expired"
+msgstr "Abgelaufen"
+
+msgid "The verification code has expired."
+msgstr "Der Prüfcode ist bereits abgelaufen."
+
+msgid "Failure"
+msgstr "Fehler"
+
+msgid "The verification code is invalid."
+msgstr "Der Prüfcode ist ungültig."
+
+msgid "Missing Info"
+msgstr "Fehlende Informationen"
+
+msgid "Please check that the link you clicked on or copy-pasted hasn't been truncated or altered in any way."
+msgstr "Bitte überprüfen Sie, ob der angeklickte Link beim Kopieren in irgendeiner Weise gekürzt oder verändert wurde."
+
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Manage your email addresses"
+msgstr "E-Mail-Adressen verwalten"
+
+msgid "Liberapay needs your support"
+msgstr "Liberapay braucht Ihre Unterstützung"
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments and is only funded by the donations to {0}its own account{1}, please consider chipping in:"
+msgstr "Liberapay behält keine Kommission auf Ihre Zahlungen ein und wird nur durch die Spenden an {0} sein eigenes Konto finanziert {1}, bitte helfen auch Sie:"
+
+msgid "Support Liberapay"
+msgstr "Liberapay unterstützen"
+
+msgid "Building Liberapay is a lot of work, and there still is much to do, but our developers, translators, and other contributors are severely underpaid, and it's slowing down our progress."
+msgstr "Liberapay zu entwickeln ist eine Menge Arbeit und es gibt noch viel zu tun. Unsere Entwickler, Übersetzer und anderen Mitwirkenden sind leider stark unterbezahlt und das verlangsamt unseren Fortschritt."
+
+#, python-brace-format
+msgid "You give {0} per week."
+msgstr "Sie spenden {0} pro Woche."
+
+#, python-brace-format
+msgid "You have {0} in your Liberapay wallet."
+msgstr "Sie haben {0} im Liberapay Geldbeutel."
+
+#, python-brace-format
+msgid "Your donations are only funded for another week."
+msgid_plural "Your donations are funded for another {n} weeks."
+msgstr[0] "Ihre Spenden sind nur für eine weitere Woche finanziert."
+msgstr[1] "Ihre Spenden sind für weitere {n} Wochen finanziert."
+
+#, python-brace-format
+msgid "Your donations in {currency} are only funded for another week."
+msgid_plural "Your donations in {currency} are funded for another {n} weeks."
+msgstr[0] "Ihre Spenden in {currency} sind nur noch für eine Wochen finanziert."
+msgstr[1] "Ihre Spenden in {currency} sind für {n} Wochen finanziert."
+
+msgid "You need to transfer money to your wallet to fund your donations."
+msgstr "Sie müssen noch Geld in ihren Geldbeutel überweisen, um ihre Spenden zu finanzieren."
+
+#, python-brace-format
+msgid "You need to transfer money to your wallet to fund your donations in {currency}."
+msgstr "Sie müssen Geld auf Ihr Konto einzahlen um in {currency} spenden zu können."
+
+#, python-brace-format
+msgid "Your donations are funded by your income: you receive {income} and give back {donations_amount} (per week)."
+msgstr "Ihre Spenden sind von Ihren Einnahmen gedeckt: Sie erhalten {income} und spenden {donations_amount} (pro Woche)."
+
+#, python-brace-format
+msgid "Your donations in {currency} are funded by your income: you receive {income} and give back {donations_amount} (per week)."
+msgstr "Ihre Spenden in {currency} sind durch Ihre Einnahmen finanziert: Sie erhalten {income} und spenden selbst {donations_amount} (pro Woche)."
+
+msgid "Recipient"
+msgstr "Empfänger"
+
+msgid "Created"
+msgstr "Erstellt"
+
+msgid "Modified"
+msgstr "Geändert"
+
+msgid "Active?"
+msgstr "Aktiv?"
+
+msgid "No: the donee hasn't filled the identity form"
+msgstr "Nein: Der Empfänger hat das Identitätsformular nicht ausgefüllt"
+
+msgid "No: the donee's account is temporarily suspended"
+msgstr "Nein: Das Konto des Empfängers ist vorübergehend gesperrt"
+
+msgid "No: the donee's account is closed"
+msgstr "Nein: Das Konto des Empfängers wurde geschlossen"
+
+msgid "No: the recipient no longer accepts donations"
+msgstr "Nein: Der Empfänger akzeptiert keine Spenden mehr"
+
+msgid "No: insufficient funds"
+msgstr "Nein: Nicht ausreichende Mittel"
+
+msgid "Recently Cancelled"
+msgstr "In letzter Zeit abgebrochen"
+
+msgid "within the last 30 days"
+msgstr "innerhalb der letzten 30 Tage"
+
+msgid "Cancelled"
+msgstr "Abgebrochen"
+
+msgid "Are you sure you want to change the type of your account? For legal reasons we will have to create a new account for you in our payment partner's system, and transfer the money from your old account."
+msgstr "Wollen Sie den Kontotypen wirklich ändern? Aus rechtlichen Gründen müssen wir Ihnen ein neues Konto bei unserem Zahlungspartner anlegen und das Geld von ihrem alten Konto umbuchen."
+
+msgid "We can't change the type of your account during payday, please try again in a few minutes."
+msgstr "Wir können an einem Zahltag nicht Ihren Kontotypen ändern. Bitte versuchen Sie es später erneut."
+
+msgid "Are you sure you want to change your identity information? If you do, you may have to go through the identity verification process again."
+msgstr "Wollen Sie wirklich Ihre personenbezogenen Daten ändern? Wenn Sie das machen, dann müssen Sie Ihre Identität erneut verifizieren."
+
+msgid "You haven't filled all the required fields."
+msgstr "Sie haben nicht alle Pflichtfelder ausgefüllt."
+
+msgid "Invalid date of birth."
+msgstr "Ungültiges Geburtsdatum."
+
+msgid "Your identity information has been updated."
+msgstr "Ihre Personalien wurden aktualisiert."
+
+msgid "Your identity information has been registered."
+msgstr "Ihre Personalien wurden registriert."
+
+msgid "You have to agree to MangoPay's Terms of Service."
+msgstr "Sie müssen MangoPays allgemeinen Geschäftsbedingungen zustimmen."
+
+msgid "JavaScript is required"
+msgstr "JavaScript ist erforderlich"
+
+msgid "Level 2"
+msgstr "Stufe 2"
+
+msgid "You have completed the identity verification process, the amount of money you can give and receive per year is no longer limited."
+msgstr "Sie haben den Prozess des Identitätsnachweises abgeschlossen. Die Geldmenge, die Sie senden und empfangen können, ist nicht länger limitiert."
+
+#, python-brace-format
+msgid "If you give more than {0} in a year, or receive more than {1} in a year, or if your account shows signs of suspicious activity, then you will have to provide additional information:"
+msgstr "Wenn Sie mehr als {0} pro Jahr spenden oder mehr als {1} pro Jahr erhalten oder Ihr Konto verdächtige Aktivitäten aufweist, dann müssen Sie weitere Angaben machen:"
+
+msgid "Income Shares"
+msgstr "Ausschüttungsanteile"
+
+#, python-brace-format
+msgid "{0} receives {1} per week"
+msgstr "Das Team {0} erhält {1} pro Woche"
+
+msgid "You can't receive money until you've filled the identity form in your account settings."
+msgstr "Sie können erst Geld erhalten, wenn Sie das Identitätsformular in Ihren Kontoeinstellungen ausgefüllt haben."
+
+#, python-brace-format
+msgid "You are not a member of the {0} team."
+msgstr "Sie sind kein Mitglied des {0}-Teams."
+
+#, python-brace-format
+msgid "Your take is now {0} (you can't go higher this week)."
+msgstr "Ihre Entnahme beträgt jetzt {0} (Sie können diese Woche nicht höher gehen)."
+
+#, python-brace-format
+msgid "Your take is now {0}."
+msgstr "Ihre Entnahme beträgt jetzt {0}."
+
+#, python-brace-format
+msgid "{username}'s profile"
+msgstr "{username}s Profil"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "History"
+msgstr "Verlauf"
+
+#, python-brace-format
+msgid "{0} joined {1} ago."
+msgstr "{0} ist vor {1} beigetreten."
+
+msgid "No data to show."
+msgstr "Keine Daten zu zeigen."
+
+msgid "View income history"
+msgstr "Einkommensverlauf anzeigen"
+
+msgid "Euros Received Per Week"
+msgstr "Einnahmen pro Woche (in Euro)"
+
+msgid "weeks"
+msgstr "Wochen"
+
+msgid "Number of Patrons Per Week"
+msgstr "Anzahl Unterstützer/-innen pro Woche"
+
+msgid "Invoice documents are private."
+msgstr "Rechnungsdokumente sind privat."
+
+msgid "The message is too long."
+msgstr "Die Nachricht ist zu lang."
+
+#, python-brace-format
+msgid "Invoice #{0}"
+msgstr "Rechnung #{0}"
+
+msgid "Please input a short message explaining why you are rejecting this invoice:"
+msgstr "Bitte geben Sie eine kurze Begründung ein warum Sie diese Rechnung ablehnen:"
+
+msgid "Short explanation"
+msgstr "Kurze Erklärung"
+
+msgid "Reject"
+msgstr "Ablehnen"
+
+msgid "The invoice is ready, please check that everything is correct, then click the button below to send it."
+msgstr "Die Rechnung ist fertig. Bitte überprüfen Sie ob alle Angaben korrekt sind und klicken dann auf den Knopf unten um sie abzuschicken."
+
+msgid "This invoice has been paid."
+msgstr "Die Rechnung wurde bezahlt."
+
+msgid "This invoice has been rejected."
+msgstr "Diese Rechung wurde abgelehnt."
+
+#, python-brace-format
+msgid "From: {0}"
+msgstr "Absender: {0}"
+
+#, python-brace-format
+msgid "To: {0}"
+msgstr "An: {0}"
+
+#, python-brace-format
+msgid "Date: {0}"
+msgstr "Datum: {0}"
+
+#, python-brace-format
+msgid "Amount: {0}"
+msgstr "Betrag: {0}"
+
+msgid "Details:"
+msgstr "Details:"
+
+msgid "Documents:"
+msgstr "Dokumente:"
+
+msgid "Download"
+msgstr "Download"
+
+msgid "Send"
+msgstr "Senden"
+
+msgid "Accept and Pay"
+msgstr "Bestätigen und Bezahlen"
+
+#, python-brace-format
+msgid "Message: {0}"
+msgstr "Nachricht: {0}"
+
+#, python-brace-format
+msgid "Status: {0}"
+msgstr "Status: {0}"
+
+#, python-brace-format
+msgid "Invoices - {username}"
+msgstr "Rechnungen - {username}"
+
+msgid "Nothing to show."
+msgstr "Hier gibt es nichts zu sehen."
+
+#, python-brace-format
+msgid "You are not allowed to invoice {0}."
+msgstr "Sie dürfen {0} keine Rechnung stellen."
+
+msgid "The description is too short."
+msgstr "Die Beschreibung ist zu kurz."
+
+msgid "The description is too long."
+msgstr "Die Beschreibung ist zu lang."
+
+msgid "The details are too long."
+msgstr "Die Details sind zu lang."
+
+#, python-brace-format
+msgid "Invoice {someone}"
+msgstr "Rechnung {someone}"
+
+msgid "Nature"
+msgstr "Typ"
+
+msgid "(Liberapay only supports one kind of invoice for now.)"
+msgstr "(Liberapay unterstützt zurzeit nur eine Art von Rechnungen.)"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "A short description of the invoice"
+msgstr "Eine kurze Beschreibung der Rechnung"
+
+msgid "Details (optional)"
+msgstr "Details (optional)"
+
+msgid "Details of the invoice (e.g. the breakdown of the amount into its components)"
+msgstr "Details der Rechnung (z.B. Auflistung der einzelnen Rechnungspositionen)"
+
+msgid "Documents (private)"
+msgstr "Dokumente (privat)"
+
+msgid "A reimbursement request is more likely to be accepted if you provide proof that the expense actually happened."
+msgstr "Ihre Anfrage auf Rückerstattung wird wahrscheinlicher bewilligt, wenn sie Belege für die Ausgaben haben."
+
+#, python-brace-format
+msgid "Only the administrators of {0} will be able to download these files."
+msgstr "Nur der Administrator von {0} kann diese Dateien herunterladen."
+
+#, python-brace-format
+msgid "Allowed file extensions: {0}. Maximum file size: {1}MB."
+msgstr "Erlaubt Dateiendungen: {0}. Maximale Dateigröße {1}MB."
+
+msgid "We will not store these documents forever, archiving them for the long term is your responsibility."
+msgstr "Wir werden diese Dokumente nicht dauerhaft speichern. Diese zu archivieren unterliegt Ihrer Verantwortung."
+
+msgid "You are not invited to join this team."
+msgstr "Sie sind nicht eingeladen, diesem Team beizutreten."
+
+msgid "You have already accepted this invitation."
+msgstr "Sie haben diese Einladung bereits angenommen."
+
+msgid "You have already refused this invitation."
+msgstr "Sie haben bereits diese Einladung abgelehnt."
+
+msgid "You are not a member of this team."
+msgstr "Sie sind kein Mitglied dieses Teams."
+
+msgid "User not found."
+msgstr "Der Benutzer wurde nicht gefunden."
+
+msgid "A team can't join a team"
+msgstr "Ein Team kann keinem Team beitreten"
+
+msgid "You can't invite an inactive user to join a team."
+msgstr "Sie können nicht einen inaktiven Benutzer einladen, einem Team beizutreten."
+
+#, python-brace-format
+msgid "{0} has already been invited to join this team {1} ago."
+msgstr "{0} wurde bereits vor {1} eingeladen diesem Team beizutreten."
+
+#, python-brace-format
+msgid "{0} has already refused to join this team {1} ago."
+msgstr "{0} hat es vor {1} bereits abgelehnt diesem Team beizutreten."
+
+#, python-brace-format
+msgid "{0} has been invited to the team."
+msgstr "{0} wurde in das Team eingeladen."
+
+#, python-brace-format
+msgid "{0} is already a member of this team."
+msgstr "{0} ist bereits Mitglied dieses Teams."
+
+msgid "Are you sure you want to leave this team?"
+msgstr "Sind Sie sicher, dass Sie dieses Team verlassen möchten?"
+
+msgid "You are now a member of the team."
+msgstr "Sie sind jetzt ein Mitglied des Teams."
+
+msgid "Mark all notifications as read"
+msgstr "Alle Benachrichtigungen als gelesen markieren"
+
+msgid "No notifications to show."
+msgstr "Keine Benachrichtigungen."
+
+#, python-brace-format
+msgid "liberapay_receipt_{number}"
+msgstr "liberapay_quittung_{number}"
+
+msgid "Receipt"
+msgstr "Rechnung"
+
+#, python-brace-format
+msgid "We confirm the receipt of a transfer initiated by {payer} on {date}."
+msgstr "Wir bestätigen den Empfang einer Überweisung von {payer} am {date}."
+
+#, python-brace-format
+msgid "Of the {0} that were sent, {1} went into the account of {owner_name} ({link}), and {2} were paid in transaction fees."
+msgstr "Von den gesendeten {0} gingen {1} auf das Konto von {owner_name} ({link}), und {2} wurden als Übertragungsgebühren bezahlt."
+
+msgid "Beneficiaries"
+msgstr "Begünstigte"
+
+#, python-brace-format
+msgid "The money will fund the donations of {name} on Liberapay. The table below shows the donations as they were when the payment was initiated ({datetime}, UTC)."
+msgstr "Das Geld wird die Spenden von {name} auf Liberapay finanzieren. Diese Tabelle stellt den Zustand der Spenden zum Zeitpunkt der Zahlung ({datetime}) dar."
+
+msgid "Amount per week"
+msgstr "Betrag pro Woche"
+
+msgid "Payment Details"
+msgstr "Zahlungsdetails"
+
+#, python-brace-format
+msgid "Payment method: {0}"
+msgstr "Zahlungsmethode : {0}"
+
+#, python-brace-format
+msgid "Debited card: {number} ({brand}, {country})"
+msgstr "Belastete Karte: {number} ({brand},{country})"
+
+#, python-brace-format
+msgid "Debited account: {0}"
+msgstr "Belastetes Konto: {0}"
+
+#, python-brace-format
+msgid "Execution date: {0}"
+msgstr "Ausführungstermin: {0}"
+
+#, python-brace-format
+msgid "Transaction ID: {0}"
+msgstr "Transaktions-ID: {0}"
+
+msgid "This document is not an invoice."
+msgstr "Dieses Dokument ist keine Rechnung."
+
+#, python-brace-format
+msgid "{0} receives {1} per week."
+msgstr "{0} erhält {1} pro Woche."
+
+msgid "You are not a member of any team."
+msgstr "Sie sind nicht Mitglied eines Teams."
+
+msgid "Details of Donations"
+msgstr "Spendendetails"
+
+msgid "The table below lists the donations you receive, grouped by amount."
+msgstr "Die Tabelle unten listet Ihre Spenden nach Betrag gruppiert auf."
+
+msgid "Tip Amount"
+msgstr "Spendenbetrag"
+
+msgid "Count"
+msgstr "Anzahl"
+
+msgid "Percentages"
+msgstr "Prozente"
+
+#, python-brace-format
+msgid "{x_percent} of donations"
+msgstr "{x_percent} der Spenden"
+
+#, python-brace-format
+msgid "{x_percent} of total income"
+msgstr "{x_percent} der gesamten Einnahmen"
+
+msgid "Your profile has been updated."
+msgstr "Ihr Profil wurde aktualisiert."
+
+#, python-brace-format
+msgid "{username}'s Repositories"
+msgstr "{username}s Repositorys"
+
+msgid "We can also import lists of repositories for your teams:"
+msgstr "Wir können auch Listen der Repositorys Ihrer Teams importieren:"
+
+#, python-brace-format
+msgid "You don't have any {platform} account connected to your profile."
+msgstr "Sie haben kein {platform}-Konto mit Ihrem Profil verknüpft."
+
+#, python-brace-format
+msgid "Connect {0} account"
+msgstr "Verknüpfe ein {0}-Konto"
+
+#, python-brace-format
+msgid "We found {n} repository in your {platform} account, {time} ago."
+msgid_plural "A list of {n} repositories has been imported from your {platform} account, {time} ago."
+msgstr[0] "Wir haben {n} Repository in Ihrem {platform}-Konto gefunden, vor {time}."
+msgstr[1] "Wir haben {n} Repositorys in Ihrem {platform}-Konto gefunden, vor {time}."
+
+msgid "No repositories found."
+msgstr "Keine Repositorys gefunden."
+
+msgid "Next Page →"
+msgstr "Nächste Seite →"
+
+#, python-brace-format
+msgid "Starred Repositories on {platform}"
+msgstr "Lieblings-Repositorys auf {platform}"
+
+msgid "Starred Repositories"
+msgstr "Lieblings-Repositorys"
+
+msgid "We can import a list of repositories you have starred from:"
+msgstr "Wir können eine Liste Ihrer Lieblings-Repositorys importieren von:"
+
+#, python-brace-format
+msgid "Your {platform} account needs to be reconnected."
+msgstr "Ihr {platform}-Konto muss erneut verknüpft werden."
+
+#, python-brace-format
+msgid "You have starred {n} repository on {platform}."
+msgid_plural "You have starred {n} repositories on {platform}."
+msgstr[0] "Sie haben {n} Lieblings-Repository auf {platform}."
+msgstr[1] "Sie haben {n} Lieblings-Repositorys auf {platform}."
+
+msgid "The BIC you provided appears to be invalid."
+msgstr "Die eingegebene BIC ist ungültig."
+
+msgid "You still have money in this Liberapay account, please choose a disbursement method below or contact support."
+msgstr "Sie haben noch Geld auf Ihrem Liberapay Konto. Bitte wählen Sie eine der angegebenen Ausbezahlungsmethoden oder kontaktieren Sie den Support."
+
+msgid "Close Account"
+msgstr "Konto schließen"
+
+msgid "Try Again Later"
+msgstr "Versuchen Sie es später noch einmal"
+
+msgid "Sorry, we're running payday right now, and we're not set up to close accounts while payday is running. Please check back in a few hours."
+msgstr "Gerade läuft der Zahltag. Während der Zahltag läuft, können wir keine Konten schließen. Bitte versuchen Sie es später erneut."
+
+#, python-brace-format
+msgid "You have {0} in your wallet. What should we do with it?"
+msgstr "Sie haben {0} auf dem Konto. Was sollen wir damit machen?"
+
+msgid "Withdraw it"
+msgstr "Ziehen sie es"
+
+#, python-brace-format
+msgid "Give it to the {0}people I donate to{1}"
+msgstr "Den {0} Menschen geben, denen ich {1} spende"
+
+msgid "If neither option works for you, please contact support@liberapay.com."
+msgstr "Wenn keiner dieser Option für Sie in Frage kommt, wenden Sie sich bitte support@liberapay.com."
+
+msgid "You have a pending transfer to your bank account. If it fails, the money will reappear in your wallet and your account will be automatically reopened."
+msgstr "Sie haben eine ausstehende Überweisung auf Ihr Bankkonto. Wenn diese fehlschlägt, wird das Geld in Ihrem Liberapay-Konto wieder erscheinen und Ihr Zugang automatisch wieder geöffnet."
+
+msgid "Data retention"
+msgstr "Speicherdauer der Daten"
+
+msgid "We don't erase your email address and password immediately, so for a while you'll be able to reopen your account by simply logging in, until your account is definitively archived."
+msgstr "Wir löschen Ihre E-Mail-Adresse und Passwort nicht sofort, so dass Sie für eine Weile Ihr Konto wieder eröffnen können, indem Sie sich einfach erneut einloggen. Schließlich wird Ihr Konto dann endgültig archiviert."
+
+msgid "We will start to erase the personal data attached to your account 7 days after it is closed. This delay is meant to protect your account from an accidental or malicious closure."
+msgstr "Wir werden die persöhnlichen Daten deines Accounts nach frühstens 7 Tagen löschen. Diese Verzögerung ist dazu gedacht deinen Account vor versehentlicher oder bösartiger Löschung zu schützen."
+
+msgid "Identity information and transaction records are kept for as long as is necessary to comply with all legal obligations."
+msgstr "Informationen über die Identität von Zahlungsteilnehmern und Transaktionsaufzeichnungen werden bis zum Ablauf gesetzlicher Aufbewahrungsfristen gespeichert."
+
+msgid "We may give your username to someone else if they ask for it, but not for at least a year after you close your account (unless we determine that you've been infringing a trademark)."
+msgstr "Ihren Benutzernamen können wir an einen anderen Nutzer vergeben, wenn dieser darum bittet. Allerdings frühestens ein Jahr, nachdem Sie Ihr Konto geschlossen haben (außer wir kommen zu dem Schluss, dass eine Markenrechtsverletzung vorliegt)."
+
+msgid "Ready?"
+msgstr "Sind Sie bereit?"
+
+msgid "Yes, close my Liberapay account"
+msgstr "Ja, mein Liberapay-Konto schließen"
+
+msgid "Incorrect password"
+msgstr "Falsches Passwort"
+
+msgid "Your password has been changed."
+msgstr "Ihr Passwort wurde geändert."
+
+msgid "Account"
+msgstr "Konto"
+
+msgid "Account type"
+msgstr "Kontotyp"
+
+msgid "modify"
+msgstr "Ändern"
+
+msgid "not modifiable"
+msgstr "Nicht änderbar"
+
+#, python-brace-format
+msgid "You are now donating {0} per week to {1}. Thank you!"
+msgstr "Sie spenden jetzt {0} pro Woche an {1}. Danke!"
+
+#, python-brace-format
+msgid "You are now donating {0} per month to {1}. Thank you!"
+msgstr "Sie spenden jetzt {0} pro Monat an {1}. Danke schön!"
+
+#, python-brace-format
+msgid "You are now donating {0} per year to {1}. Thank you!"
+msgstr "Sie spenden jetzt {0} pro Jahr an {1}. Vielen Dank!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per week to {1}. Thank you!"
+msgstr "Sie versprechen {0} pro Woche an {1} zu spenden. Danke schön!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per month to {1}. Thank you!"
+msgstr "Sie versprechen {0} pro Monat an {1} zu spenden. Danke schön!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per year to {1}. Thank you!"
+msgstr "Sie versprechen {0} pro Jahr an {1} zu spenden. Danke schön!"
+
+msgid "The donation amount is missing."
+msgstr "Der Spendenbetrag fehlt."
+
+#, python-brace-format
+msgid "Your donation to {0} has been stopped."
+msgstr "Ihre Spende an {0} wurde gestoppt."
+
+msgid "Export History"
+msgstr "Verlauf exportieren"
+
+msgid "awaiting confirmation"
+msgstr "Warte auf Bestätigung"
+
+msgid "preparing"
+msgstr "vorbereiten"
+
+msgid "pending"
+msgstr "ausstehend"
+
+msgid "failed"
+msgstr "fehlgeschlagen"
+
+msgid "succeeded"
+msgstr "erfolgreich"
+
+#, python-brace-format
+msgid "You have approximately {converted_amount} in your account (exactly: {exact_amounts})."
+msgstr "Sie haben ungefähr {converted_amount} auf Ihrem Konto (exakt: {exact_amounts})."
+
+#, python-brace-format
+msgid "You have {money_amount} in your account."
+msgstr "Sie haben {money_amount} auf Ihrem Konto."
+
+#, python-brace-format
+msgid "Their balance is {0}."
+msgstr "Ihr Saldo ist {0}."
+
+msgid "Account Statement"
+msgstr "Kontoauszug"
+
+#, python-brace-format
+msgid "Total money sent: {0}"
+msgstr "Gesamte Ausgaben: {0}"
+
+#, python-brace-format
+msgid "{money_amount} in recurrent donations to {n} person"
+msgid_plural "{money_amount} in recurrent donations to {n} people"
+msgstr[0] "{money_amount} als wiederholte Spenden an {n} Person"
+msgstr[1] "{money_amount} als wiederholte Spenden an {n} Personen"
+
+msgid "Export as CSV"
+msgstr "Als CSV exportieren"
+
+#, python-brace-format
+msgid "{money_amount} in expense reimbursements to {n} person"
+msgid_plural "{money_amount} in expense reimbursements to {n} people"
+msgstr[0] "{money_amount} als erstatte Ausgaben an {n} Person"
+msgstr[1] "{money_amount} als erstatte Ausgaben an {n} Personen"
+
+#, python-brace-format
+msgid "Total money received: {0}"
+msgstr "Gesamtbetrag erhalten: {0}"
+
+#, python-brace-format
+msgid "{money_amount} in recurrent donations from {n} donor"
+msgid_plural "{money_amount} in recurrent donations from {n} donors"
+msgstr[0] "{money_amount} als wiederholte Spende von {n} Spender"
+msgstr[1] "{money_amount} als wiederholte Spende von {n} Spendern"
+
+#, python-brace-format
+msgid "{money_amount} in expense reimbursements from {n} organization"
+msgid_plural "{money_amount} in expense reimbursements from {n} organizations"
+msgstr[0] "{money_amount} als erstatte Ausgaben von {n} Organisation"
+msgstr[1] "{money_amount} als erstatte Ausgaben von {n} Organisationen"
+
+msgid "End of day balance"
+msgstr "Restsumme des Tages"
+
+msgid "Fees"
+msgstr "Gebühren"
+
+msgid "The amount you should see on your bank account statement."
+msgstr "Der Betrag, den Sie auf Ihrem Kontoauszug sehen sollten."
+
+msgid "Amount in bank"
+msgstr "Guthaben"
+
+#, python-brace-format
+msgid "Weekly Payday #{0}"
+msgstr "Weekly-Zahltag # {0}"
+
+msgid "refund"
+msgstr "Rückerstattung"
+
+msgid "withdrawal"
+msgstr "Abheben"
+
+msgid "deposit"
+msgstr "Einzahlen"
+
+#, python-brace-format
+msgid "refund of failed withdrawal (error message: {0})"
+msgstr "Erstattung gescheiterter Rückzug (Fehlermeldung : {0})"
+
+msgid "canceled"
+msgstr "abgebrochen"
+
+#, python-brace-format
+msgid "error message: {0}"
+msgstr "Fehlermeldung: {0}"
+
+#, python-brace-format
+msgid "anonymous donation for your role in the {0} team"
+msgstr "anonyme Spende für Ihre Rolle im Team {0}"
+
+msgid "donation refund"
+msgstr "Spende erstattung"
+
+#, python-brace-format
+msgid "reimbursement of {link_open}expense #{invoice_id}{link_close} from {payer}"
+msgstr "Erstattung von {link_open} Ausgaben #{invoice_id}{link_close} von {payer}"
+
+msgid "anonymous donation"
+msgstr "anonyme Spende"
+
+msgid "one-off donation from someone closing their account"
+msgstr "einmalige Spende von jemandem, der seinen Account geschlossen hat"
+
+msgid "chargeback"
+msgstr "Ausgleichsbuchung"
+
+msgid "debt repayment"
+msgstr "Schuldenrückzahlung"
+
+msgid "currency exchange"
+msgstr "Währungswechsel"
+
+#, python-brace-format
+msgid "final gift to {0}"
+msgstr "letzte Geschenk an {0}"
+
+#, python-brace-format
+msgid "donation to {0} for their role in the {1} team"
+msgstr "Spende an {0} für seine Rolle im Team {1}"
+
+msgid "refund of anonymous donation"
+msgstr "Erstattung der anonymen Spende"
+
+#, python-brace-format
+msgid "payment of {link_open}expense #{invoice_id}{link_close} to {payee}"
+msgstr "Zahlung von {link_open} Ausgabe #{invoice_id}{link_close} an {payee}"
+
+#, python-brace-format
+msgid "donation to {0}"
+msgstr "Spende für {0}"
+
+msgid "There were no transactions during this period."
+msgstr "Es gab keine Transaktionen in diesem Zeitraum."
+
+msgid "Adding Money"
+msgstr "Geld hinzufügen"
+
+msgid "We don't allow adding money when your donations are already funded by your income. If this is a problem for you please send an email to support@liberapay.com explaining why."
+msgstr "Wir erlauben es nicht weiteres Geld einzuzahlen, wenn Ihre Spenden bereits durch Ihre Einnahmen gedeckt sind. Sollte dies ein Problem für Sie sein, dann schreiben Sie uns eine E-Mail an support@liberapay.com und erklären warum."
+
+#, python-brace-format
+msgid "You have a pending {payment_method} payment for {money_amount}. {link_open}Details{link_close}"
+msgstr "Sie haben eine wartende {payment_method} Zahlung über {money_amount}. {link_open}Details{link_close}"
+
+msgid "Please choose a payment method to add money:"
+msgstr "Bitte wählen Sie die Zahlungsart um Geld aufzuladen:"
+
+msgid "Credit/Debit Card"
+msgstr "Kredit- oder Bankkarte"
+
+msgid "Easy and instantaneous"
+msgstr "einfach und unverzüglich"
+
+#, python-brace-format
+msgid "Fees: {0}% + {1}"
+msgstr "Gebühren: {0} % + {1}"
+
+msgid "To an account in Europe"
+msgstr "Auf ein Konto in Europa"
+
+msgid "Currently unavailable"
+msgstr ""
+
+msgid "Cheapest for small amounts¹"
+msgstr "Am günstigsten für kleine Beträge¹"
+
+msgid "Cheaper¹ but cumbersome"
+msgstr "Günstiger¹ aber aufwändig"
+
+#, python-brace-format
+msgid "Fee: {0}%"
+msgstr "Gebühr: {0} %"
+
+msgid "Eurozone only"
+msgstr "nur innerhalb der Eurozone"
+
+msgid "Best for regular payments"
+msgstr "Ideal für regelmäßige Zahlungen"
+
+msgid "You haven't set up any donations yet, once you do you'll be prompted to add money to your account."
+msgstr "Sie haben noch keine Spenden eingerichtet. Sobald Sie das tun, werden Sie gebeten, Ihrem Konto Geld hinzuzufügen."
+
+msgid "About Fees"
+msgstr "Über Gebühren"
+
+#, python-brace-format
+msgid "The fees are those of our payment processors, Liberapay is only funded by the donations to {0}its own account{1}."
+msgstr "Die Gebühren entsprechen der unserer Zahlungsdienstleister. Liberapay wird nur durch Spenden finanziert, die auf dem {0}eigenen Konto{1} eingehen."
+
+msgid "¹ Unless your bank also charges you for the transfer. We have no control or visibility over that."
+msgstr "¹ Außer, wenn Ihre Bank weitere Gebühren für die Überweisung verlangt. Bitte fragen Sie bei Ihrer Bank nach."
+
+msgid "An unknown error occurred."
+msgstr "Ein unbekannter Fehler ist aufgetreten."
+
+msgid "The email has been sent."
+msgstr "Die E-Mail wurde versand."
+
+msgid "This payment method is currently unavailable. We apologize for the inconvenience."
+msgstr ""
+
+msgid "Why are you trying to put more money into your wallet? Please contact support@liberapay.com if you have a legitimate reason."
+msgstr "Warum versuchen Sie mehr Geld in den Geldbeutel zu zahlen? Bitte kontaktieren Sie support@liberapay.com, wenn Sie einen legitimen dazu Grund haben."
+
+#, python-brace-format
+msgid "'{0}' is not an acceptable amount (min={1}, max={2})"
+msgstr "'{0}' ist kein gültiger Betrag (min={1}, max={2})"
+
+msgid "This bank wire has been canceled."
+msgstr "Diese Banküberweisung wurde storniert."
+
+#, python-brace-format
+msgid "The attempt to prepare a bank wire transfer of {0} has failed. Error message: {1}"
+msgstr "Der Versuch, eine Banküberweisung von {0} vorzubereiten ist gescheitert. Fehlermeldung: {1}"
+
+msgid "Email me this information"
+msgstr "Schicken Sie mir diese Informationen per E-Mail"
+
+msgid "Wire reference codes are not reusable. It's not yet possible to set up a recurrent transfer from your bank account to Liberapay."
+msgstr "Bereits verwendete Referenzcodes sind kein weiteres Mal nutzbar. Es ist zur Zeit nicht möglich, einen Dauerauftrag an Liberapay zu erstellen."
+
+msgid "We will send you an email once we know whether your payment has succeeded or failed."
+msgstr "Wir werden Ihnen eine E-Mail schicken, sobald wir wissen, ob Ihre Zahlung erfolgreich war oder fehlgeschlagen ist."
+
+msgid "You have disabled some or all email notifications about bank wires."
+msgstr "Sie haben einige oder alle E-Mail-Benachrichtigungen über Banküberweisungen deaktiviert."
+
+msgid "Changed your mind? Cancel the payment to avoid receiving a failure notification next month:"
+msgstr "Haben Sie es sich anders überlegt? Brechen Sie die Zahlung ab um zu vermeiden nächsten Monat eine Fehlermeldung zu erhalten:"
+
+msgid "Request in progress, please wait…"
+msgstr "Anfrage läuft, bitte warten…"
+
+#, python-brace-format
+msgid "Adding money to Liberapay via bank wire incurs a fee of {0}% from our payment processor."
+msgstr "Wenn Sie Ihr Guthaben bei Liberapay per Banküberweisung aufladen, dann fällt eine zusätzliche Gebühr von {0}% bei unserem Zahlungsdienstleister an."
+
+msgid "Money sent by bank wire does not arrive instantly, but most transfers are completed within 4 business days."
+msgstr "Eine Überweisung wird nicht direkt gutgeschrieben. Üblicherweise sollte die Gutschrift aber innerhalb von vier Arbeitstagen erfolgt sein."
+
+msgid "Please select a precomputed amount or input a custom one."
+msgstr "Bitte wählen Sie einen vorberechneten Betrag aus oder geben einen eigenen ein."
+
+#, python-brace-format
+msgid "{0} ({2}% fee included)"
+msgstr "{0} ({2}% (1) Gebühr enthalten)"
+
+#, python-brace-format
+msgid "Your donations will be funded for {n} week"
+msgid_plural "Your donations will be funded for {n} weeks"
+msgstr[0] "Ihre Spenden sind für {n} Woche finanziert"
+msgstr[1] "Ihre Spenden sind für {n} Wochen finanziert"
+
+#, python-brace-format
+msgid "<unused singular (hash=578803aaecf90d69fa606ab0f5a693e9)>"
+msgid_plural "Your donations will be funded for {n} weeks ({0})"
+msgstr[0] "<unused singular (hash=578803aaecf90d69fa606ab0f5a693e9)>"
+msgstr[1] "Ihre Spenden sind für {n} Wochen ({0}) finanziert"
+
+#, python-brace-format
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} Monat"
+msgstr[1] "{n} Monate"
+
+#, python-brace-format
+msgid "Custom amount (min={0}, max={1})"
+msgstr "Eigener Betrag (min={0}, max={1})"
+
+msgid "The provided postal address is incomplete."
+msgstr "Die angegebene Anschrift ist unvollständig."
+
+msgid "The saved card data was not sufficient to complete the payment, please input your full card details to retry."
+msgstr "Es fehlen Kartendaten um die Zahlung auszuführen. Bitte geben Sie alle Kartendaten ein und versuchen es erneut."
+
+#, python-brace-format
+msgid "{0} have been taken from your credit card, {1} went to your Liberapay wallet, {2} were paid in transaction fees."
+msgstr "{0} wurden von Ihrer Kreditkarten gebucht. {1} gingen auf Ihr LiberaPay-Konto, {2} wurden in Transaktionsgebühren bezahlt."
+
+#, python-brace-format
+msgid "The attempt to take {0} from your credit card has failed. Error message: {1}"
+msgstr "Der Versuch {0} von Ihrer Kreditkarte zu buchen ist gescheitert. Fehlermeldung : {1}"
+
+msgid "View Receipt"
+msgstr "Beleg ansehen"
+
+#, python-brace-format
+msgid "Adding money to Liberapay via credit/debit card incurs a fee of {0}% + {1}."
+msgstr "Einzahlungen per Kreditkarte zu Liberapay verursacht eine Gebühr in Höhe von {0}% + {1}."
+
+msgid "Card payments are instantenous, and we will attempt to pull the full amount you choose as soon as you click the \"Proceed\" button below."
+msgstr "Kreditkartenzahlungen werden unverzüglich bearbeitet. Wir versuchen die Karte mit der gewählten Summe zu belasten, sobald Sie den \"Weiter\" Button unten drücken."
+
+msgid "Billing Address (optional)"
+msgstr "Rechnungsadresse (optional)"
+
+msgid "Card payments can sometimes be rejected when a billing address isn't provided, or if it doesn't match the card holder's address of record. To our knowledge only cards issued in the United States, the United Kingdom and Australia are currently checked in this manner."
+msgstr "Kartenzahlungen können abgelehnt werden, wenn die Rechnungsanschrift fehlt oder nicht mir der Anschrift des Karteninhabers übereinstimmt. So viel wir wissen, werden nur Karten aus USA, Vereinigtes Königreich (UK) und Australien auf diese Weise geprüft."
+
+msgid "Saved address:"
+msgstr "Gespeicherte Adresse:"
+
+msgid "Input the billing address"
+msgstr "Eingabe der Rechnungsanschrift"
+
+msgid "Card"
+msgstr "Karte"
+
+msgid "Warning: some of the card data you have input seems to be invalid. Proceed anyway?"
+msgstr "Warnung: Einige der eingegebenen Kartendaten scheinen ungültig zu sein. Wollen Sie trotzdem fortfahren?"
+
+msgid "The request failed. Please make sure your browser is up-to-date, and disable any extension that blocks requests (e.g. NoScript), then try again."
+msgstr "Die Anforderung ist fehlgeschlagen. Bitte stellen Sie sicher, dass Ihr Browser up-to-date ist, und eine Erweiterung zu deaktivieren, dass blockiert Anforderungen (z NoScript), dann versuchen Sie es erneut."
+
+msgid "Card number"
+msgstr "Kartennummer"
+
+msgid "The main number on the card, between 8 and 19 digits"
+msgstr "Die Hauptnummer auf der Karte, zwischen 8 und 19 Ziffern"
+
+msgid "This card number seems to be invalid, are you sure you didn't make a mistake?"
+msgstr "Diese Kartennummer scheint ungültig zu sein. Sind Sie sicher, dass Sie keinen Fehler gemacht haben?"
+
+msgid "This card number is invalid."
+msgstr "Die Kartennummer ist ungültig."
+
+msgid "MM/YY"
+msgstr "MM/JJ"
+
+msgid "Expiration date (4 digits)"
+msgstr "Ablaufdatum (4 Ziffern)"
+
+msgid "This expiration date is invalid."
+msgstr "Das Ablaufdatum ist ungültig."
+
+msgid "CVV"
+msgstr "CVV"
+
+msgid "Verification code, usually 3 digits located on the back of the card"
+msgstr "Verifizierungscode, normalerweise 3 Ziffern auf der Rückseite der Karte"
+
+msgid "This verification code seems to be invalid, are you sure you didn't make a mistake?"
+msgstr "Dieser Verifizierungscode scheint ungültig zu sein, sind Sie sicher, dass Sie keinen Fehler gemacht haben?"
+
+msgid "Remember the card number for next time"
+msgstr "Die Nummer der Karte für das nächste Mal merken"
+
+msgid "Your card data is sent directly to our payment partner's system through an encrypted connection."
+msgstr "Ihre Kartendaten werden über eine verschlüsselte Verbindung direkt an das System unseres Zahlungspartners übermittelt."
+
+#, python-brace-format
+msgid "Direct debits in {currency} are not possible from {country}."
+msgstr "Eine Lastschrift in {currency} ist in {country} nicht möglich."
+
+#, python-brace-format
+msgid "{0} have been debited from your bank account, {1} went to your Liberapay wallet, {2} were paid in transaction fees."
+msgstr "{0} wurden von Ihrem Bankkonto eingezogen. {1} gingen davon auf ihr Liberapay-Konto, {2} wurde als Gebühren bezahlt."
+
+#, python-brace-format
+msgid "A direct debit of {0} has been initiated. If the transfer is successful {1} will arrive in your Liberapay wallet and {2} will be paid in fees."
+msgstr "Eine Lastschrift über {0} wurde angefordert. Im Erfolgsfall werden Ihrem Liberapay-Konto davon {1} gutgeschrieben, die restlichen {2} werden als Übertragungsgebühren fällig."
+
+msgid "Direct debits take approximately 4 business days to complete."
+msgstr "Die Durchführung einer Lastschriftbuchung dauert etwa vier Arbeitstage."
+
+#, python-brace-format
+msgid "Adding money to Liberapay via direct debit incurs a fee of {0}."
+msgstr "Das Hinzufügen von Geld zu Liberapay per Lastschrift kostet {0} Gebühren."
+
+msgid "Bank Account"
+msgstr "Bankkonto"
+
+msgid "IBAN"
+msgstr "IBAN"
+
+msgid "Use another account"
+msgstr "Anderes Konto verwenden"
+
+msgid "This IBAN is invalid."
+msgstr "Diese IBAN ist ungültig."
+
+msgid "The following fields are about the legal owner of the bank account."
+msgstr "Die folgenden Felder sind über den rechtmäßigen Eigentümer des Bankkontos."
+
+msgid "The amount cannot be zero."
+msgstr "Der Betrag kann nicht Null sein."
+
+#, python-brace-format
+msgid "The transaction fee would be high: {0}% ({1}/{2}). Proceed anyway?"
+msgstr "Die Transaktionsgebühr wäre hoch: {0}% ({1} / {2}). Fahre dennoch fort?"
+
+msgid "Withdrawing Money"
+msgstr "Geld abheben"
+
+#, python-brace-format
+msgid "{0} have been taken from your Liberapay wallet. If the transfer is successful {1} will land in your bank account and {2} will be paid in fees."
+msgstr "{0} wurden aus Ihrer Liberapay Brieftasche genommen. Wenn die Übertragung erfolgreich ist, werden davon {1} auf Ihrem Bankkonto landen, die restlichen {2} werden als Gebühren bezahlt."
+
+#, python-brace-format
+msgid "The attempt to send {0} to your bank account has failed. Error message: {1}"
+msgstr "Der Versuch {0} auf Ihr Bankkonto zu überweisen, ist fehlgeschlagen. Fehlermeldung : {1}"
+
+msgid "Unfortunately you cannot withdraw that money yet, it is still in quarantine."
+msgstr "Leider können Sie sich zur Zeit dieses Geld nicht auszahlen lassen, da es noch unter Quarantäne steht."
+
+#, python-brace-format
+msgid "Out of that, {0} is available for withdrawal, the rest is still in quarantine."
+msgstr "Davon sind {0} frei zum Auszahlen. Der Restbetrag ist noch unter Quarantäne gestellt."
+
+#, python-brace-format
+msgid "We quarantine money for {0} to protect ourselves from credit card fraud, sorry for the inconvenience."
+msgstr "Wir stellen Geld für {0} unter Quarantäne, um uns vor Kreditkartenbetrug zu schützen. Bitte entschuldigen Sie die Unannehmlichkeiten."
+
+msgid "Which currency do you want to withdraw?"
+msgstr "In welcher Währung wollen Sie abheben?"
+
+#, python-brace-format
+msgid "Withdrawing euros to a SEPA bank account is free, transfers to other countries cost {0} each. Withdrawing US dollars costs {1} per transfer regardless of the destination country."
+msgstr "Die Überweisung auf ein SEPA Bankkonto ist kostenlos, Überweisungen in andere Länder kosten {0} Euro. Die Abbuchung in US-Dollar kostet {1} pro Überweisung unabhängig vom Zielland."
+
+#, python-brace-format
+msgid "Withdrawing euros to a SEPA bank account is free, transfers to other countries cost {0} each."
+msgstr "Auszahlungen in Euro auf ein SEPA-Konto sind kostenfrei. Überweisung in andere Länder kosten jeweils {0}."
+
+#, python-brace-format
+msgid "Withdrawing US dollars costs {0} per transfer, whatever the destination country is."
+msgstr "Überweisungen in US-Dollar kosten jeweils {0} für jedes Zielland."
+
+#, python-brace-format
+msgid "You should keep at least {0} in your wallet to fund your donations this week."
+msgstr "Sie sollten mindestens {0} in der Brieftasche behalten, um Ihre Spenden in dieser Woche zu finanzieren."
+
+msgid "Bank account"
+msgstr "Bankkonto"
+
+msgid "Routing Number"
+msgstr "Routing-Nummer"
+
+msgid "Account Number"
+msgstr "Kontonummer"
+
+msgid "Bank Account Type"
+msgstr "Art des Bankkontos"
+
+msgid "Bank Name"
+msgstr "Name der Bank"
+
+msgid "Institution Number"
+msgstr "Institutsnummer"
+
+msgid "Branch Code"
+msgstr "Filialcode"
+
+msgid "Sort Code"
+msgstr "Bankleitzahl"
+
+msgid "SEPA / IBAN"
+msgstr "SEPA / IBAN"
+
+msgid "USA"
+msgstr "USA"
+
+msgid "Canada"
+msgstr "Kanada"
+
+msgid "UK"
+msgstr "UK"
+
+msgid "Other"
+msgstr "Andere"
+
+msgid "checking"
+msgstr "Girokonto"
+
+msgid "savings"
+msgstr "Sparkonto"
+
+msgid "SWIFT codes are 8 or 11 characters long. The first 6 characters are letters, the rest can be letters or digits. Example: CMBRFR2BCME"
+msgstr "Der BIC-Code (auch SWIFT genannt) hat eine Länge von 8 oder 11 Zeichen. Die ersten 6 Zeichen sind Buchstaben, die weiteren Buchstaben oder Ziffern. Beispiel: MARKDEFF"
+
+msgid "only letters (a-z) and digits (0-9) are allowed"
+msgstr "nur Buchstaben (a-z) und Ziffern (0-9) sind erlaubt"
+
+msgid "This account number is invalid."
+msgstr "Die Kontonummer ist ungültig."
+
+msgid "The bank account must belong to you, sending money to third parties is not allowed."
+msgstr "Das Bankkonto muss Ihnen gehören, das Senden von Geld an Dritte ist nicht erlaubt."
+
+#, python-brace-format
+msgid "Account number: {0}"
+msgstr "Kontonummer: {0}"
+
+msgid "Debit"
+msgstr "Lastschrift"
+
+msgid "Credit"
+msgstr "Kredit"
+
+msgid "Date"
+msgstr "Datum"
+
+#, python-brace-format
+msgid "Balance at the beginning: {0}"
+msgstr "Saldo am Anfang: {0}"
+
+#, python-brace-format
+msgid "Fee: {0}"
+msgstr "Gebühr: {0}"
+
+#, python-brace-format
+msgid "Balance at the end: {0}"
+msgstr "Saldo am Ende: {0}"
+
+#, python-brace-format
+msgid "Account balance: {0}"
+msgstr "Kontostand: {0}"
+
+#, python-brace-format
+msgid "I donate {0} per week"
+msgstr "Ich spende {0} pro Woche"
+
+#, python-brace-format
+msgid "I receive {0} per week,{newline} my goal is {1}"
+msgstr "Ich erhalte {0} pro Woche,{newline} mein Ziel ist {1}"
+
+#, python-brace-format
+msgid "I receive {0} per week"
+msgstr "Ich erhalte {0} pro Woche"
+
+#, python-brace-format
+msgid "We donate {0} per week"
+msgstr "Wir spenden {0} pro Woche"
+
+#, python-brace-format
+msgid "We receive {0} per week,{newline} our goal is {1}"
+msgstr "Wir erhalten {0} pro Woche,{newline} unser Ziel ist {1}"
+
+#, python-brace-format
+msgid "We receive {0} per week"
+msgstr "Wir erhalten {0} pro Woche"
+
+msgid "Donation Button"
+msgstr "Spendenknopf"
+
+msgid "Use this code to add a donation button on your website:"
+msgstr "Verwenden Sie diesen Code, um einen Spendenknopf auf Ihrer Website einzufügen:"
+
+msgid "Here's what it looks like:"
+msgstr "So sieht es aus:"
+
+msgid "And here's what it looks like with JavaScript turned off:"
+msgstr "Und so sieht es aus wenn JavaScript deaktiviert ist:"
+
+msgid "Giving & Receiving Widgets"
+msgstr "Spenden & Empfangen Widgets"
+
+msgid "Use this code to add to your website a widget which displays the amount of donations you're receiving on Liberapay:"
+msgstr "Verwenden Sie diesen Code um ein Liberapay-Widget auf Ihre Website zu setzen, welches anzeigt wieviele Spenden Sie erhalten:"
+
+#, python-brace-format
+msgid "This widget is not available because it is not compatible with the {link_open}privacy settings{link_close} you have chosen."
+msgstr "Dieses Widget ist nicht verfügbar, da es nicht kompatibel mit den {link_open}privaten Einstellungen{link_close} ist, die Sie ausgewählt haben."
+
+msgid "Or, if you'd like a widget that shows how much you're giving:"
+msgstr "Oder wenn Sie ein Widget einbinden möchten, welches zeigt wieviel Sie spenden, dann benutzen Sie diesen Code:"
+
+#, python-brace-format
+msgid "Badges from {link_open}Shields.io{link_close}"
+msgstr "Abzeichen von {link_open}Shields.io{link_close}"
+
+msgid "Use these code snippets to add a badge to your website or README:"
+msgstr "Sie können den folgenden Code benutzen um Abzeichen auf Ihrer Webseite oder README zu setzen:"
+
+msgid "To contact us privately:"
+msgstr "Privater Kontakt:"
+
+msgid "Send us an email"
+msgstr "Schreiben Sie uns eine E-Mail"
+
+msgid "We are currently able to answer in English and French."
+msgstr "Wir sind derzeit in der Lage auf Englisch und Französisch zu antworten."
+
+msgid "We currently don't have a phone number."
+msgstr "Derzeit haben wir keine Telefonnummer."
+
+msgid "To report a problem or make a suggestion in English:"
+msgstr "Melden Sie ein Problem oder machen Sie einen Vorschlag in englischer Sprache:"
+
+msgid "Open an issue on GitHub"
+msgstr "Öffnen Sie ein Thema auf GitHub"
+
+msgid "Other communication channels:"
+msgstr "Andere Kommunikationswege:"
+
+msgid "How is Liberapay funded?"
+msgstr "Wie finanziert sich Liberapay?"
+
+#, python-brace-format
+msgid "Liberapay is funded {0}on Liberapay{1}."
+msgstr "Liberapay finanziert sich selbst durch {0}Liberapay{1}."
+
+msgid "Who can use Liberapay?"
+msgstr "Wer kann Liberapay nutzen?"
+
+msgid "In theory, anyone who has a bank account. In practice, payments may not work depending on where you live. Please contact us if you encounter any problems."
+msgstr "Theoretisch jeder, der ein Bankkonto besitzt. In der Praxis können Zahlungen nicht funktionieren, je nachdem wo Sie wohnen. Wenn Sie irgendwelche Probleme haben, kontaktieren Sie uns bitte."
+
+msgid "Liberapay is designed for long-term stable funding and only supports recurring gifts."
+msgstr "Liberapay wurde entwickelt um eine langfristige, planbare Finanzierung zu ermöglichen und unterstützt deshalb nur wiederkehrende Spenden."
+
+msgid "What are the differences between Liberapay and other recurrent crowdfunding platforms like Patreon?"
+msgstr "Was sind die Unterschiede zwischen Liberapay und anderen wiederkehrenden Crowdfunding-Plattformen wie Patreon?"
+
+msgid "Liberapay is only for donations, meaning that transactions must not be linked to a contract nor a promise of recompense."
+msgstr "Liberapay ist nur für Spenden. Das bedeutet, dass Transaktionen weder an einen Vertrag noch an eine Zusage geknüpft werden dürfen."
+
+msgid "Liberapay is an open project structured around a non-profit organization, which sets it apart from commercial platforms like Patreon and Tipeee."
+msgstr "Liberapay ist ein offenes Projekt gebildet um eine gemeinnützige Organisation, die es von kommerziellen Plattformen wie Patreon und Tipeee unterscheidet."
+
+#, python-brace-format
+msgid "We care about internationalization, our service supports multiple currencies and is translated into many languages ({link_open}you can contribute{link_close})."
+msgstr "Internationale Verständigung ist uns wichtig! Unser Dienst kann mit verschiedenen Währungen genutzt werden und die Oberfläche wurde in viele Sprachen übersetzt. ({link_open}Sie können mithelfen die Übersetzungen noch besser zu machen{link_close})."
+
+#, python-brace-format
+msgid "If you'd like more details, the Snowdrift.coop folks have compiled {0}a big list{1} of crowdfunding platforms and the differences between them."
+msgstr "Wenn du mehr Details möchtest, die Snowdrift.coop Leute haben {0} eine große Liste{1} der Crowdfunding Plattformen und die Unterschiede zwischen ihnen zusammengestellt."
+
+msgid "Does Liberapay respect financial regulations?"
+msgstr "Achtet Liberapay die Regularien der Finanzbehörden?"
+
+msgid "Yes. Liberapay is based in France and complies with the European Union's financial regulations. Our payment processors are all properly licensed, and they help us block fraud, money laundering, and terrorism financing."
+msgstr "Ja. Liberapay hat ihren Sitz in Frankreich und unterliegt den Finanzregeln der Europäischen Union. Unsere Zahlungsdienstleister sind lizensiert und helfen uns Betrug, Geldwäsche und Terrorfinazierung zu verhindern."
+
+msgid "How do I know that my donation won't go to an impostor?"
+msgstr "Woher weiß ich, dass meine Spende nicht an einen Betrüger geht?"
+
+#, python-brace-format
+msgid "You can usually check the authenticity of a Liberapay profile by looking at the social accounts connected to it. Only someone who controls a social account can connect it to a Liberapay profile, because the process includes an authentication step. You can also look for a link to a Liberapay profile in a project's official website. Finally if you have doubts about a specific account you can ask us and we'll look into it."
+msgstr "Um die Echtheit eines Liberapay-Profils zu verifizieren, sollte man die verknüpften Social-Media-Konten überprüfen. Nur jemand der Zugriff auf das Social-Media-Konto hat, kann es mit einem Liberapay-Profile verknüpfen, da dies für den Authentifizierungsprozess notwendig ist. Man sollte auf der offiziellen Webseite nach einen Verweis zu dem entsprechenden Liberapay-Profile suchen. Sollten Sie dennoch Zweifel an einem Konto haben, dann fragen Sie uns und wir werden es überprüfen."
+
+msgid "How do I know that my pledges won't be claimed by an impostor?"
+msgstr "Woher weiß ich, dass meine versprochenen Spenden nicht von einem Betrüger eingesammelt werden?"
+
+#, python-brace-format
+msgid "A pledge is linked to an account on another platform (e.g. {platform}) and it can only be claimed by someone who controls this account."
+msgstr "Eine versprochene Spende ist an ein Konto auf einer anderen Plattform (z.B. {platform}) geknüpft. Sie kann nur von dem eingefordert werden, der dieses Konto besitzt."
+
+msgid "Which currencies are supported?"
+msgstr "Welche Währungen werden unterstützt?"
+
+msgid "We currently support most credit and debit cards (VISA and MasterCard), as well as bank wires and direct debits (SEPA only). More options will be added in the future."
+msgstr "Wir unterstützen zur Zeit die meisten Kredit- und Debitkarten  (VISA und Mastercard), außerdem Wire Transferes und Überweisungen (nur SEPA). Weitere Optionen werden in der Zukunft hinzukommen."
+
+msgid "What are the payment processing fees?"
+msgstr "Wie hoch sind die Gebühren zur Bearbeitung einer Zahlung?"
+
+msgid "The fees depend on the payment method as well as the currency."
+msgstr "Die Gebühren sind abhängig von der Zahlungsart und der Währung."
+
+msgid "When adding money into Liberapay the fees are:"
+msgstr "Die Gebühren für das Hinzufügen von Geld zu Liberapay betragen:"
+
+#, python-brace-format
+msgid "{0}% + {1}"
+msgstr "{0}% + {1}"
+
+msgid "Bank wire"
+msgstr "Banküberweisung"
+
+#, python-brace-format
+msgid "{0}%"
+msgstr "{0}%"
+
+msgid "Direct debit"
+msgstr "Lastschriftverfahren"
+
+msgid "not supported"
+msgstr "nicht unterstützt"
+
+msgid "The fees listed above are only those from our payment processors, your bank can also charge you for each transaction, especially international ones. We have no control or visibility over your bank's fees."
+msgstr "Die oben genannten Gebühren entsprechen denen unseres Zahlungsdienstleisters. Es können weitere Bankgebühren anfallen. Wir haben keinen Überblick oder Einfluss auf die Gebühren Ihrer Bank."
+
+msgid "There are no fees for transfers between Liberapay users."
+msgstr "Es fallen keine Gebühren an, wenn Nutzer auf Liberapay untereinander Geld überweisen."
+
+msgid "Is there a minimum or maximum amount I can give or receive?"
+msgstr "Gibt es einen minimalen oder maximalen Betrag, den ich spenden oder erhalten kann?"
+
+#, python-brace-format
+msgid "There are no restrictions on the total amount you can give or receive, but for legal reasons you will need to provide identity documents if you give more than {0}, or receive more than {1}, per year."
+msgstr "Es gibt keine Einschränkungen auf den Betrag, den Sie spenden oder erhalten können. Aber aus rechtlichen Gründen müssen Sie ein Ausweisdokument vorweisen, wenn Sie im Jahr mehr als {0} spenden oder {1} erhalten wollen."
+
+#, python-brace-format
+msgid "The minimum you can give any user is {0}. To minimize processing fees, we charge your credit card at least {1} at a time (the money is stored in your Liberapay wallet and transferred to others during Payday)."
+msgstr "Der minimale Spendenbetrag, den Sie einem Nutzer geben können, beträgt {0}. Zur Minimierung der Bearbeitungsgebühren belasten wir Ihre Kreditkarte mit mindestens {1} auf einmal (das Geld wird Ihrem Liberapay-Konto gutgeschrieben und am Zahltag verteilt)."
+
+#, python-brace-format
+msgid "The maximum you can give any one user is {0} per week. This helps to stabilize income by reducing how dependent it is on a few large patrons."
+msgstr "Sie können maximal {0} pro Woche an einen Nutzer spenden. Dadurch stabilisieren sich die Einnahmen durch die Reduzierung der Abhängigkeit von einzelnen Großspendern."
+
+msgid "Do I have to pay taxes on the income I receive from Liberapay?"
+msgstr "Muss ich die Einnahmen, die ich über Liberapay erhalte, versteuern?"
+
+msgid "We don't know, it's up to you to figure out your country's tax rules."
+msgstr "Das wissen wir nicht. Es liegt an Ihnen die in Ihrem Land geltenden Steuervorschriften herauszufinden."
+
+msgid "Are donations through Liberapay tax-deductible?"
+msgstr "Sind Spenden durch Liberapay steuerlich absetzbar?"
+
+msgid "Probably not, but it depends on the tax rules of your country."
+msgstr "Wahrscheinlich nicht, aber das hängt von den steuerlichen Regeln Ihres Landes hab."
+
+msgid "You can get updates from us on the following social networks:"
+msgstr "Neuigkeiten erhalten Sie von uns auf den folgenden sozialen Netzwerken:"
+
+#, python-brace-format
+msgid "You can also follow the {1}development of the Liberapay software{0}, the {2}adventures of the Liberapay legal entity{0}, and the {3}general discussions of the Liberapay team{0}."
+msgstr "Sie können auch der {1}Entwicklung der Liberapay-Software{0}, den {2}Abenteuern des Rechtsträgers Liberapay{0} und den {3}allgemeinen Diskussionen des Liberapay-Teams{0} folgen."
+
+msgid "What is Liberapay?"
+msgstr "Was ist Liberapay?"
+
+msgid "Liberapay is a way to donate money recurrently to people whose work you appreciate."
+msgstr "Liberapay ermöglicht es, regelmäßig Geld an Menschen zu spenden, deren Arbeit Sie schätzen und unterstützen möchten."
+
+#, python-brace-format
+msgid "Payments come with no strings attached. You don't know exactly who is giving to you, and donations are capped at {0} per week per donor to dampen undue influence."
+msgstr "An die Einnahmen sind keine Bedingungen geknüpft. Sie wissen nicht genau, wer an Sie spendet und Spenden sind auf {0} pro Woche und Spender begrenzt, um eine unangemessene Einflussnahme zu verhindern."
+
+msgid "Donations are public. By default, the total amount you give and the total amount you receive are public (you can opt out of sharing this info)."
+msgstr "Spenden sind öffentlich. Standardmäßig ist die Gesamtsumme, die Sie geben, und der Gesamtbetrag, den Sie erhalten, öffentlich (Sie können die Freigabe dieser Informationen deaktivieren)."
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments, the service is funded by the donations to {1}its own account{0}. So, recipients get the full value of the donations, but there are {2}payment processing fees{0} when moving money in or out of Liberapay."
+msgstr "Liberapay nimmt sich keinen Anteil von Zahlungen. Der Dienst finanziert sich selbst durch Spenden mit {1}einem eigenen Konto{0}. Empfänger bekommen also den gesamten Betrag der Spenden. Es  es gibt aber {2}Bearbeitungsgebühren von Transaktionen{0} beim Überweisen von Geld in oder aus Liberapay."
+
+#, python-brace-format
+msgid "Liberapay is an open project, you can help us {1}translate it{0}, {2}improve its code{0}, and {3}manage its legal entity{0}. If you do so you'll be able to join {4}the Liberapay team{0} and receive a share of the money that our users donate to keep the service running."
+msgstr "Liberapay ist ein offenes Projekt. Sie können uns helfen es {1}zu übersetzen{0}, {2}seinen Code zu verbessern{0} oder {3}es zu verwalten{0}. Wenn Sie das tun, können Sie dem {0}Liberapay-Team{4} beitreten und erhalten einen Anteil des Geldes, das unsere Nutzer uns spenden, um den Service am Laufen zu halten."
+
+msgid "Why should you donate?"
+msgstr "Warum sollten Sie spenden?"
+
+msgid "Who is Liberapay?"
+msgstr "Wer ist Liberapay?"
+
+#, python-brace-format
+msgid "Liberapay is a non-profit organization {0}founded in 2015 in France{1} by {2} and {3}."
+msgstr "Liberapay ist eine gemeinnützige Organisation {0}, die 2015 in Frankreich {1} von {2} und {3} gegründet wurde."
+
+msgid "Legal Information"
+msgstr "Rechtliche Hinweise"
+
+msgid "This website is managed by Liberapay, a non-profit organization legally founded in 2015 in France (identifier: W144000981)."
+msgstr "Diese Website wird von Liberapay verwaltet. Liberapay ist eine Non-Profit-Organisation, die 2015 in Frankreich gegründet wurde (ID: W144000981)."
+
+msgid "Liberapay is registered as a distributor of e-money in the European Union. With the help of our partners we monitor transactions for possible fraud, money laundering, and terrorism financing, as required by financial regulations."
+msgstr "Liberapay ist ein in der Europäischen Union registrierter Verteiler von elektronischem Geld. Mit Hilfe unserer Partner überwachen wir Transaktionen um möglichem Betrug, Geldwäsche oder Terrorfinanzierung zu erkennen, wie es durch die Finanzvorschriften vorgeschrieben wird."
+
+msgid "Postal address:"
+msgstr "Postanschrift:"
+
+#, python-brace-format
+msgid "This website is hosted on {0} by:"
+msgstr "Diese Website wird gehostet auf {0} durch:"
+
+#, python-brace-format
+msgid "The publication director is Liberapay's legal representative, currently {0}."
+msgstr "Liberapay wird verteten durch {0}."
+
+msgid "Terms of Service"
+msgstr "Allgemeine Geschäftsbedingungen"
+
+msgid "Terms of Use of the MangoPay Electronic Money"
+msgstr "Nutzungsbedingungen für die e-Geld-MangoPay"
+
+#, python-brace-format
+msgid "{0} is our payments partner, you have to accept their terms of service to be able to fully use Liberapay."
+msgstr "{0} ist unser Zahlungs-Partner. Sie müssen die Nutzungsbedingungen akzeptieren um Liberapay im vollen Umfang nutzen zu können."
+
+msgid "Privacy Policy"
+msgstr "Datenschutzerklärung"
+
+msgid "We do our best to protect everyone's privacy: we do not attempt to track people who visit our website, we strive to collect only the personal information we actually need, and we don't sell it to anyone."
+msgstr "Wir tun unser Bestes, um Ihre Privatsphäre zu schützen: Wir versuchen Besucher unserer Webseite nicht zu tracken. Wir bemühen uns nur tatsächlich benötigte personenbezogene Daten zu sammeln und wir verkaufen keine Daten."
+
+msgid "You need to log in to access this page."
+msgstr "Du musst dich einloggen um auf diese Seite zugreifen zu können."
+
+msgid "Quarantine"
+msgstr "Quarantäne"
+
+msgid "Concretely, you are prevented from withdrawing the quarantined money from your Liberapay account to your bank account."
+msgstr "Konkret werden Sie daran gehindert, die in Quarantäne befindlichen Geldbeträge von Ihrem Liberapay-Konto auf Ihr Bankkonto zu überweisen."
+
+msgid "Chargebacks"
+msgstr "Rückbelastungen"
+
+msgid "If despite our fraud prevention efforts you receive money whose origin is revealed to be fraudulent, it falls on you to pay it back."
+msgstr "Wenn Sie, trotz unserer Bemühungen Betrug zu verhindern, widerrechtlich Geld erhalten, dann ist es an Ihnen dieses zurück zu zahlen."
+
+msgid "Safety"
+msgstr "Sicherheit"
+
+msgid "We guarantee that the funds you put in our custody will not be lost in case of bankruptcy, whether it affects us or a third party to whom we have delegated the custody of the funds."
+msgstr "Wir garantieren, dass die Gelder, die Sie in unsere Obhut legen, nicht durch Insolvenzen verloren gehen. Unabhängig davon, ob es unsere Insolvenz oder die Dritter ist."
+
+msgid "Wallets"
+msgstr "Brieftaschen"
+
+msgid "A user's money is held in their wallet. It's like an online bank account, but more limited."
+msgstr "Das Geld des Benutzers wird in dessen Brieftasche verwaltet. Die Brieftasche ist wie ein Konto, aber mit weniger Funktionen."
+
+msgid "Payday"
+msgstr "Zahltag"
+
+#, python-brace-format
+msgid "Payday is when donations are actually executed. It's a program ({0}this one{1}) that we run every Wednesday."
+msgstr "Am Zahltag werden die Spenden tatsächlich gebucht. Es ist ein Programm ({0}dieses hier{1}), das wir jeden Mittwoch ausführen."
+
+#, python-brace-format
+msgid "Liberapay was launched {0} ago and has {1} users."
+msgstr "Liberapay wurde vor {0} gegründet und hat {1} Benutzer."
+
+#, python-brace-format
+msgid "{0} is escrowed within Liberapay."
+msgstr "{0} werden von Liberapay treuhänderisch verwaltet."
+
+#, python-brace-format
+msgid "The last payday was {0} ago and transferred {1} between {2} users."
+msgstr "Der letzte Zahltag war vor {0} und es wurden {1} zwischen {2} Benutzern gespendet."
+
+#, python-brace-format
+msgid "{0} participants gave money."
+msgstr "{0} Nutzer haben Geld gespendet."
+
+#, python-brace-format
+msgid "{0} received money."
+msgstr "{0} Nutzer haben Geld erhalten."
+
+#, python-brace-format
+msgid "{0} did both."
+msgstr "{0} Nutzer haben Geld gespendet und erhalten."
+
+#, python-brace-format
+msgid "On average, people who donate give {0} each to one other user."
+msgid_plural "On average, people who donate give {0} each to {n} other users."
+msgstr[0] "Im Durchschnitt spenden Benutzer an einen anderen Benutzer {0}."
+msgstr[1] "Im Durchschnitt spenden Nutzer an weitere {n} Nutzer einen Betrag von {0}."
+
+msgid "Open Accounts"
+msgstr "Offene Konten"
+
+msgid "Number of open individual and organization accounts on Liberapay"
+msgstr "Anzahl der offenen Konten von Personen und Organisationen auf Liberapay"
+
+msgid "Active Users"
+msgstr "Aktive Nutzer"
+
+msgid "Users that gave and/or received money within Liberapay (per week)"
+msgstr "Nutzer, die spendeten und/oder Geld erhalten haben durch Liberapay (pro Woche)"
+
+msgid "Weekly Gifts (€)"
+msgstr "Wöchentliche Spenden (€)"
+
+msgid "Money transferred within Liberapay (per week)"
+msgstr "Geld überwiesen innerhalb Liberapay (pro Woche)"
+
+msgid "Deposits (€)"
+msgstr "Einlagen (€)"
+
+msgid "Money moved into Liberapay"
+msgstr "Geld an Liberapay überwiesen"
+
+msgid "Withdrawals (€)"
+msgstr "Abhebungen (€)"
+
+msgid "Money moved out of Liberapay"
+msgstr "Geld von Liberapay ausbezahlt"
+
+msgid "A Liberapay team coordinates donations from multiple donors to multiple donees. Donors choose how much they want to give, donees decide how to share the money, Liberapay computes and executes the transfers from donors to donees."
+msgstr "Liberapay koordiniert Spenden von mehreren Spendern an mehrere Empfänger. Spender entscheiden welchen Betrag sie geben möchten. Empfänger entscheiden wie diese das Geld aufteilen. Liberapay berechnet und führt die Transaktionen von Spendern zu Empfänger aus."
+
+msgid "Teams are for peer-to-peer donations, they can't be used by a legal entity to distribute donations to its members."
+msgstr "Teams sind für Peer-to-Peer (Gruppen-)Spenden. Teams können nicht von juristischen Personen (z.B. Unternehmen) verwendet werden um Spenden an ihre Mitglieder zu verteilen."
+
+msgid "Creating a team"
+msgstr "Ein Team gründen"
+
+#, python-brace-format
+msgid "You need to {0}sign into your own account{1} first."
+msgstr "Sie müssen sich erst {0}mit Ihrem eigenen Konto{1} anmelden."
+
+msgid "Becoming a team member"
+msgstr "Teammitglied werden"
+
+msgid "Once you have contributed to a team's project, ask its members to invite you. Don't forget to tell them what your username is."
+msgstr "Sobald Sie zu einem Projekt beigetragen haben, fragen Sie das entsprechende Team nach einer Mitgliedschaft. Vergessen Sie nicht, ihnen zu sagen, wie Ihr Benutzername lautet."
+
+msgid "Sharing the money"
+msgstr "Das Geld teilen"
+
+msgid "Teams don't have a hierarchy, all their members are equal and set their own take."
+msgstr "Teams haben keine Hierarchie. Ihre Mitglieder sind gleichberechtigt die eigene Entnahme zu bestimmen."
+
+#, python-brace-format
+msgid "You can change your takes from {0}your teams dashboard{1}. It contains tables that show the nominal takes of all members for the next and previous payday, as well as an estimate of the actual amounts of money they'll receive in the next payday."
+msgstr "Sie können Ihre Entnahme im {0}Dashboard für Teams{1} ändern. Die dortigen Tabellen zeigen die nominelle Entnahme aller Mitglieder für den nächsten und vorherigen Zahltag an. Darüber hinaus wird eine Schätzung der tatsächlichen Beträge, die sie am nächsten Zahltag erhalten werden, angezeigt."
+
+msgid "The nominal takes are the raw numbers that the members input themselves, the actual takes are computed by the system: first it sums up the nominal takes, then it computes the percentage that each take represents, and finally it applies those percentages to the available income. Nominal takes also act as maximums: the actual takes are never higher than the nominal ones, even if additional income is available."
+msgstr "Die nominellen Entnahmen werden von den Mitgliedern selbst bestimmt. Die tatsächlichen Auszalungen werden vom System berechnet: Zuerst summiert es die nominellen Entnahmen, dann berechnet es den Prozentsatz, dem jede Entnahme entspricht. Anschließend wendet es diese Prozentsätze auf die verfügbaren Einnahmen an. Nominelle Entnahmen können auch als Maxima verstanden werden: Die tatsächliche Auszahlung ist nie höher als die nominelle Entnahme, selbst wenn zusätzliche Einnahmen zur Verfügung stünden."
+
+msgid "You may wonder why we treat nominal takes as maximums instead of simple percentages. It's because having maximums allows a team to have unused income (called “leftover”), and that is good in several ways. Firstly, it provides a “cushion” that stabilizes the income of the team's members. Secondly, it eases the integration of new members into a team, because as they increase their takes they reduce the leftover instead of affecting the income of the other members. Thirdly, it allows our software to adjust the amounts that donors actually transfer to the team's members, in a way that balances the donors' contributions over time, thus making the system more fair. Finally, it encourages donating to a team even if it has already reached its funding goal, which is good for the stability of the team's income."
+msgstr "Sie wundern sich vielleicht, warum wir nominelle Entnahmen als Maxima anstelle von Prozenten verwenden. Maxima erlauben Teams einen Überschuss (oder Rest) zu erzielen. Erstens bildet dies einen Puffer um die Einnahmen der Teammitgleider zu stabilisieren. Zweitens verringern neue Mitglieder zuerst den Puffer, bevor sie die Einnahmen der anderen Mitglieder mindern. Drittens erlaubt unsere Software die Beträge, die tatsächlich von Spendern überwiesen werden, anzupassen. Dies gleicht den Betrag eines Spenders über die Zeit aus und macht das Spendensystem gerechter. Außerdem ermutigt es Spender für Teams zu spenden, die ihr Spendenziel schon erreicht haben. Denn dies stabilisiert das Einkommen des Teams weiter."
+
+msgid "Regulation of take amounts"
+msgstr "Regelung der Entnahmebeträge"
+
+msgid "When this feature is enabled for a team, its members can't raise their takes higher than a maximum computed on the basis of the nominal takes at the time of the previous payday. This mechanism is meant to encourage inviting new contributors to join the team, by ensuring that they won't take a disproportionate share of the income in their first weeks."
+msgstr "Wenn diese Funktion für das Team aktiviert ist, dann können Mitglieder ihre Entnahmen nicht über das berechnet Maximum setzen. Dieses wird auf Basis der nominellen Entnahmen des vorherigen Zahltags brechnet. Dieses Vorgehen soll Sie ermutigen weitere Mitglieder ins Team einzuladen. Diese können in den ersten Wochen dann keine überproportional hohe Anteile entnehmen."
+
+msgid "The limit works like this: you can always increase your take to 1.00 if it was below that, you can double your take compared to the previous week, you can raise your take to claim the team's leftover income, and you can bring your take up to the level of the median take in the previous payday. Whichever of these possibilities results in the highest amount is your maximum take for the week."
+msgstr "Das Limit funktioniert folgendermaßen: Sie können Ihre Entnahme immer auf 1.00 erhöhen sofern es darunter war; Sie können Ihre Entnahme im Vergleich zur vorigen Woche verdoppeln; Sie können Ihre Entnahme erhöhen, um die übrigen Einnahmen Ihres Teams zu entnehmen; Sie können Ihre Entnahme auf den Wert der Median-Entnahme des vorigen Zahltags erhöhen. Die Möglichkeit, die im höchsten Wert resultiert, definiert Ihre maximale Entanhme für die Woche."
+
+msgid "Takes are not limited if the team has only one member, or if the previous week's takes were all zero (which is the case for any new team that has been created after the most recent payday)."
+msgstr "Entnahmen sind nicht limitiert, sofern das Team nur ein Mitglied hat, oder sofern die Entnahmen der vorigen Wochen alle null waren (was der Fall für jedes neue Team ist, welches nach dem jüngsten Zahltag angelegt wurde)."
+
+msgid "Removing team membership"
+msgstr "Entfernen der Teammitgliedschaft"
+
+#, python-brace-format
+msgid "You can leave a team from {0}your teams dashboard{1}."
+msgstr "Sie können ein Team von {0} Ihrem Team-Dashboard {1} aus verlassen."
+
+msgid "Kicking a member out of a team is not implemented yet. Please contact support with evidence that the member needs to be kicked out and that there is consensus on that among the other members."
+msgstr "Ein Mitglied aus einem Team zu werfen ist noch nicht implementiert. Bitte kontaktieren Sie den Support mit Beweisen, die zeigen, dass ein Konsens unter den anderen Mitgliedern besteht."
+
+#, python-brace-format
+msgid "Last changed {timedelta} ago by {username}."
+msgstr "Zuletzt vor {timedelta} verändert durch {username}."
+
+msgid "Communities allow you to find people that work on things you care about. You can also subscribe to their newsletters to stay informed."
+msgstr "Gemeinschaften helfen Ihnen Menschen zu finden, die an Dingen arbeiten, die Sie interessieren. Sie können auch Newsletter abonnieren um auf dem Laufenden zu bleiben."
+
+msgid "Start a new community"
+msgstr "Starten Sie eine neue Gemeinschaft"
+
+#, python-brace-format
+msgid "There is {n} community on Liberapay."
+msgid_plural "There are {n} communities on Liberapay."
+msgstr[0] "Es gibt {n} Gemeinschaft auf Liberapay."
+msgstr[1] "Es gibt {n} Gemeinschaften auf Liberapay."
+
+msgid "Search communities"
+msgstr "Gemeinschaften suchen"
+
+msgid "Popular Communities"
+msgstr "Beliebte Gemeinschaften"
+
+msgid "Top Communities In Your Language"
+msgstr "Top-Gemeinschaften in Ihrer Sprache"
+
+msgid "Sorry, we haven't found any. Why don't you start one?"
+msgstr "Leider haben wir keine Gefunden. Warum gründen Sie nicht eine?"
+
+msgid "Which platform would you like to explore?"
+msgstr "Welche Plattform möchten Sie erkunden?"
+
+#, python-brace-format
+msgid "{n} connected account"
+msgid_plural "{n} connected accounts"
+msgstr[0] "{n} verbundenes Konto"
+msgstr[1] "{n} verbundene Konten"
+
+#, python-brace-format
+msgid "Explore {0}"
+msgstr "Erkunde {0}"
+
+#, python-brace-format
+msgid "Explore Your {0} Contacts"
+msgstr "Entdecken Sie {0} Ihrer Kontakte"
+
+#, python-brace-format
+msgid "<unused singular (hash=913600022f5361dd8872dc74f6b023e8)>"
+msgid_plural "Here are {n} random Liberapay users who have connected their {0} account:"
+msgstr[0] "<unused singular (hash=913600022f5361dd8872dc74f6b023e8)>"
+msgstr[1] "Hier sind {n} zufällige Liberapay-Nutzer, die ihr {0}-Konto verknüpft haben:"
+
+#, python-brace-format
+msgid "<unused singular (hash=fa66aed7cc36b8a0d266394a9f2b8fef)>"
+msgid_plural "This page shows {n} Liberapay users who have connected their {0} account, in reverse chronological order."
+msgstr[0] "<unused singular (hash=fa66aed7cc36b8a0d266394a9f2b8fef)>"
+msgstr[1] "Diese Seite zeigt {n} Liberapay-Nutzer, die ihr {0}-Konto verknüpft haben, in umgekehrter chronologischer Reihenfolge."
+
+#, python-brace-format
+msgid "Here is the {n} Liberapay user who has connected their {0} account:"
+msgid_plural "Here are the {n} Liberapay users who have connected their {0} account:"
+msgstr[0] "Hier ist die {n} Liberapay-Nutzerin, die ihr {0}-Konto verknüpft hat:"
+msgstr[1] "Hier sind die {n} Liberapay-Nutzer, die ihr {0}-Konto verknüpft haben:"
+
+msgid "Explore other platforms:"
+msgstr "Erkunde andere Plattformen:"
+
+msgid "Liberapay provides several ways of finding great people to donate to:"
+msgstr "Liberapay bietet verschiedene Möglichkeiten tolle Leute zu finden, die Spenden brauchen:"
+
+msgid "A team is a group of users working on a specific project."
+msgstr "Ein Team ist eine Gruppe von Benutzern, die an einem bestimmten Projekt arbeitet."
+
+msgid "Explore Teams"
+msgstr "Teams entdecken"
+
+msgid "Great nonprofits and companies trying to improve the world."
+msgstr "Großartige Non-Profit-Organisationen und Unternehmen versuchen die Welt zu verbessern."
+
+msgid "Explore Organizations"
+msgstr "Erkunde Organisationen"
+
+msgid "People like you who contribute to the commons (art, knowledge, software, etc). "
+msgstr "Menschen wie Sie, die zur Allgemeinheit beisteuern (Kunst, Wissen, Software, etc). "
+
+msgid "Explore Individuals"
+msgstr "Entdecke Personen"
+
+msgid "Liberapay allows pledging to fund people who haven't joined the site yet."
+msgstr "Liberapay erlaubt es an Personen Spenden zu versprechen, die noch keine Mitglieder sind."
+
+msgid "Explore Pledges"
+msgstr "Entdecken Sie versprochene Spenden"
+
+msgid "A repository contains a project's data, for example the source code of an application."
+msgstr "Ein Repository enthält die Dateien eines Projekts z.B. den Quelltext eines Programms."
+
+msgid "See the most popular repositories belonging to Liberapay users, and browse lists of repos that you've starred on other platforms."
+msgstr "Durchstöbern Sie die beliebtesten Repositorys der Liberapay-Nutzer. Finden Sie ihre Lieblings-Repositorys auf anderen Plattformen."
+
+msgid "Explore Repositories"
+msgstr "Erkunde Repositorys"
+
+msgid "Browse the accounts that Liberapay users have on other platforms. Find your contacts by connecting your own accounts."
+msgstr "Erkunde Konten, die Liberapay-Nutzern auf anderen Plattformen haben. Finden Sie Kontakte indem Sie ihre eigenen Konten verknüpfen."
+
+msgid "Explore Social Networks"
+msgstr "Erkunde soziale Netzwerke"
+
+msgid "Explore Communities"
+msgstr "Gemeinschaften entdecken"
+
+#, python-brace-format
+msgid "The top {0} individuals on Liberapay are:"
+msgstr "Die Top-{0}-Personen auf Liberapay sind:"
+
+#, python-brace-format
+msgid "List of individuals on Liberapay, page {number} of {total}:"
+msgstr "Liste von Personen auf Liberapay, Seite {number} von {total}:"
+
+#, python-brace-format
+msgid "The top {0} organizations on Liberapay are:"
+msgstr "Die Top-{0}-Organisationen auf Liberapay sind:"
+
+#, python-brace-format
+msgid "List of organizations on Liberapay, page {number} of {total}:"
+msgstr "Liste von Organisationen auf Liberapay, Seite {number} von {total}:"
+
+msgid "Create an organization account"
+msgstr "Erstellen Sie ein Konto für eine Organisation"
+
+msgid "Top pledges"
+msgstr "Top-Zusagen"
+
+msgid "There are no unclaimed donations right now."
+msgstr "Es gibt zurzeit keine unbeanspruchte Spenden."
+
+msgid "Make a pledge"
+msgstr "Eine Spende zusagen"
+
+msgid "Do you have someone in mind?"
+msgstr "Haben Sie jemanden im Sinn?"
+
+msgid "We can help you find pledgees if you connect your accounts:"
+msgstr "Wir helfen Ihnen mögliche Spendenempfänger zu finden, wenn Sie Ihre Konten verknüpfen:"
+
+#, python-brace-format
+msgid "The most popular repository currently linked to a Liberapay account is:"
+msgid_plural "The {n} most popular repositories currently linked to a Liberapay account are:"
+msgstr[0] "Das beliebteste Repository verknüpft mir einem Liberapay-Konto ist:"
+msgstr[1] "Die {n} beliebtesten Repositorys verknüpft mit einem Liberapay-Konto sind:"
+
+#, python-brace-format
+msgid "List of repositories currently linked to a Liberapay account, page {number} of {total}:"
+msgstr "Liste der Repositorys, die mit einem Liberapay-Konto verknüpft sind, Seite {number} von {total}:"
+
+#, python-brace-format
+msgid "by {author_name}"
+msgstr "von {author_name}"
+
+msgid "Stars"
+msgstr "Sterne"
+
+msgid "Browse your favorite repositories"
+msgstr "Blättern Sie durch Ihre Lieblings-Repositorys"
+
+msgid "Link your repositories to your profile"
+msgstr "Verknüpfen Sie Ihre Repositorys mit Ihrem Profil"
+
+#, python-brace-format
+msgid "The top team on Liberapay is:"
+msgid_plural "The top {n} teams on Liberapay are:"
+msgstr[0] "Das Spitzenteam auf Liberapay ist:"
+msgstr[1] "Die {n} Spitzenteams auf Liberapay sind:"
+
+#, python-brace-format
+msgid "List of teams on Liberapay, page {number} of {total}:"
+msgstr "Liste der Teams auf Liberapay, Seite {number} von {total}:"
+
+msgid "Create a team"
+msgstr "Ein Team erstellen"
+
+#, python-brace-format
+msgid "{0} community settings"
+msgstr "{0} Einstellungen für Gemeinschaften"
+
+msgid "Sidebar text"
+msgstr "Text in der Seitenleiste"
+
+#, python-brace-format
+msgid "This community was created {0} ago and has {n} member."
+msgid_plural "This community was created {0} ago and has {n} members."
+msgstr[0] "Diese Gemeinschaft entstand vor {0} und hat {n} Mitglied."
+msgstr[1] "Diese Gemeinschaft entstand vor {0} und hat {n} Mitglieder."
+
+#, python-brace-format
+msgid ""
+"Are you a contributor in the {0} community? Then join it on Liberapay!\n"
+"Soon you'll be able to advertise your community projects here and post status updates about your work."
+msgstr ""
+"Möchten Sie sich in der {0} Gemeinschaft engagieren? Dann treten Sie auf Liberapay bei!\n"
+"Sie können Ihre eigenen Projekte präsentieren und Neuigkeiten über ihre Arbeit mitteilen."
+
+msgid "Join"
+msgstr "Mitmachen"
+
+msgid "New Members"
+msgstr "Neue Mitglieder"
+
+msgid "Community newsletters will help you stay informed about what's going on and which projects need support. They're not operational yet but you can already subscribe."
+msgstr "Gemeinschafts-Newsletter informieren Sie über Ereignisse und welche Projekte Unterstützung brauchen. Newsletter sind noch nicht funktional, aber Sie können diese bereits abonnieren."
+
+#, python-brace-format
+msgid "{n} subscriber"
+msgid_plural "{n} subscribers"
+msgstr[0] "{n} Abonnent"
+msgstr[1] "{n} Abonnenten"
+
+msgid "Use underscores (_) instead of spaces. All unicode alphanumeric characters are allowed, as well as dots (.) and dashes (-)."
+msgstr "Verwenden Sie anstelle von Leerzeichen Unterstriche (_). Alle alphanumerischen Unicode-Zeichen sind erlaubt, sowie Punkte (.) und Bindestriche (-)."
+
+msgid "Language of the name"
+msgstr "Sprache mit dem Namen"
+
+msgid "We help you fund the creators and projects you appreciate."
+msgstr "Wir helfen Ihnen Schöpfer und Projekte zu fördern, die Ihnen wichtig sind."
+
+msgid "Liberapay is a recurrent donations platform."
+msgstr "Liberapay ist eine Plattform für wiederkehrende Spenden."
+
+msgid "Receive"
+msgstr "Erhalten"
+
+msgid "Are you a creator of commons? Do you make free art, spread free knowledge, write free software? Or something else that can be funded by recurrent donations?"
+msgstr "Tragen Sie zur Allgemeinheit bei? Schaffen Sie Kunst, teilen Wissen oder schreiben Freie Software? Oder machen Sie etwas anderes, dass durch wiederkehrende Spenden finanziert werden kann?"
+
+msgid "Yes? Then Liberapay is for you! Create your account, fill your profile, and ask your audience to financially support your work."
+msgstr "Ja? Dann ist Liberapay für Sie! Erstellen Sie Ihr Konto, füllen Sie Ihr Profil, und Fragen Sie Ihr Publikum, Ihre Arbeit finanziell zu unterstützen."
+
+msgid "Create your account"
+msgstr "Erstellen Sie Ihr Konto"
+
+#, python-brace-format
+msgid "You receive {0} per week."
+msgstr "Sie erhalten {0} pro Woche."
+
+#, python-brace-format
+msgid "You are currently refusing donations, you can change that {0}on your profile{1}."
+msgstr "Sie verweigern zurzeit Spenden. Sie können das {0}auf Ihrem Profil{1} ändern."
+
+#, python-brace-format
+msgid "Congratulations, you have reached your goal of receiving {0} per week!"
+msgstr "Gratulation, Sie haben Ihr Ziel {0} pro Woche zu erhalten erreicht!"
+
+msgid "To receive money, do something awesome and then tell people about it:"
+msgstr "Um Geld zu erhalten machen Sie etwas großartiges und erzählen Sie davon:"
+
+#, python-brace-format
+msgid "{0}Fill out your profile{1}."
+msgstr "{0}Füllen Sie Ihr Profil aus{1}."
+
+#, python-brace-format
+msgid "{0}Embed our widgets{1} on your blog/website."
+msgstr "{0}Fügen Sie unsere Widgets{1} auf Ihrem Blog oder Ihrer Webseite hinzu."
+
+msgid "Contact the people who benefit from your work and ask them to support you."
+msgstr "Kontaktieren Sie die Menschen, die von Ihrer Arbeit profitieren und bitten sie Sie zu unterstützen."
+
+msgid "We need to know who you are before we can legally start to collect money for you."
+msgstr "Damit wir legal Geld für Sie sammeln können, müssen wir wissen wer Sie sind."
+
+msgid "How it works for donors"
+msgstr "Der Ablauf für Spender"
+
+msgid "1. Set up a donation"
+msgstr "1. Eine Spende einrichten"
+
+msgid "Find someone you want to give money to, then choose an amount and a period (weekly, monthly, or yearly)."
+msgstr "Suchen Sie jemanden, dem Sie Geld geben möchten. Wählen Sie einen Betrag und einen Rhythmus (wöchentlich, monatlich oder jährlich) aus."
+
+msgid "2. Add money"
+msgstr "2. Laden Sie Geld auf"
+
+#, python-brace-format
+msgid "On Liberapay donations are funded in advance. You have control over how much money you put in and when. Adding more money at once results in a lower percentage of {0}transaction fees{1}."
+msgstr "Bei Liberpay werden Spenden im Voraus bezahlt. Sie haben die Kontrolle darüber wie viel Geld Sie einzahlen. Höhere Beträge führen zu geringeren prozentualen {0}Transaktionskosten{1}."
+
+msgid "3. Keep your donation funded"
+msgstr "3. Halten Sie ihre Spende am Laufen"
+
+msgid "When your account no longer contains enough money to fund your donations we send you a notification via email so you can add money again. Or you can discontinue your donation."
+msgstr "Wenn Ihr Konto nicht mehr genug Geld zur Finanzierung ihrer Spenden enthält, schicken wir Ihnen eine Benachrichtigungs-E-Mail. Sie können dann weiteres Geld einzahlen oder Ihre Spende beenden."
+
+msgid "How it works for creators"
+msgstr "Ablauf für Urheber/Kreative"
+
+msgid "1. Create your account"
+msgstr "1. Legen Sie ein Konto an"
+
+msgid "An email address is all you'll need. No PayPal account required."
+msgstr "Eine E-Mail-Adresse ist alles was Sie brauchen. Es wird kein PayPal-Konto benötigt."
+
+msgid "2. Fill out your profile"
+msgstr "2. Füllen Sie ihr Profil aus"
+
+msgid "Explain what you do, why you've chosen to ask for donations, what the money will be used for, etc."
+msgstr "Erklären Sie weshalb Sie um Spenden bitten und wofür Sie das Geld verwenden wollen, usw."
+
+msgid "3. Reach out to your audience"
+msgstr "3. Wenden Sie sich an Ihre Zielgruppe"
+
+msgid "How it works internally"
+msgstr "Ablauf intern"
+
+#, python-brace-format
+msgid "Liberapay is run transparently by a {1}non-profit organization{0}, its {2}source code{0} is public."
+msgstr "Liberapay wird transparent durch eine {1}Non-Profit-Organisation{0} geführt. Der {2}Quellcode{0} ist öffentlich einsehbar."
+
+#, python-brace-format
+msgid "We rely on your support to keep Liberapay running and {link_start}improving{link_end}."
+msgstr "Wir brauchen Ihre Unterstützung um Liberapay zu betreiben und {link_start}zu verbessern{link_end}."
+
+msgid "Fund Liberapay"
+msgstr "Liberapay-Finanzierung"
+
+msgid "Features"
+msgstr "Funktionen"
+
+#, python-brace-format
+msgid "A team allows members of a project to receive money and share it, without having to set up a legal entity. {0}Learn more…{1}"
+msgstr "Ein Team erlaubt es Mitgliedern eines Projektes Geld zu erhalten und zu teilen. Dazu müssen sie keine juristische Person (Unternehmen o.ä.) gründen. {0}Weitere Informationen...{1}"
+
+msgid "Multiple languages"
+msgstr "Mehrere Sprachen"
+
+#, python-brace-format
+msgid "Our service is currently available in {n} language."
+msgid_plural "Our service is currently available in {n} languages."
+msgstr[0] "Unseren Dienst gibt es zur Zeit in {n} Sprache."
+msgstr[1] "Unseren Dienst gibt es zur Zeit in {n} Sprachen."
+
+#, python-brace-format
+msgid "It's also partially translated into {n} other language ({link_open}you can contribute{link_close})."
+msgid_plural "It's also partially translated into {n} other languages ({link_open}you can contribute{link_close})."
+msgstr[0] "Es ist weiterhin teilweise in {n} andere Sprache übersetzt. ({link_open}Sie können mithelfen{link_close})."
+msgstr[1] "Es ist weiterhin teilweise in {n} andere Sprachen übersetzt. ({link_open}Sie können mithelfen{link_close})."
+
+#, python-brace-format
+msgid "<unused singular (hash=e8738ad6e84751becc01756b41d4dc45)>"
+msgid_plural "Your profile descriptions and other texts can be published in up to {n} languages."
+msgstr[0] "<unused singular (hash=e8738ad6e84751becc01756b41d4dc45)>"
+msgstr[1] "Ihre Beschreibung in Ihrem Profil  und andere Texte können in bis zu {n} Sprachen veröffentlicht werden."
+
+msgid "Multiple currencies"
+msgstr "Mehrere Währungen"
+
+msgid "We currently support two currencies: the euro (€) and the US dollar ($). We do not handle crypto-currencies like bitcoin."
+msgstr "Wir unterstützen zur Zeit zwei Währungen: Euro (€) und US-Dollar ($). Kryptografische Währungen wie Bitcoin werden nicht unterstützt."
+
+msgid "Integrations"
+msgstr "Anbindungen"
+
+#, python-brace-format
+msgid "<unused singular (hash=299a6b08add23ce80f4607e9a9e15261)>"
+msgid_plural "You can link to your profile the accounts you own on {platform1}, {platform2}, {platform3}, and {n} other platforms."
+msgstr[0] "<unused singular (hash=299a6b08add23ce80f4607e9a9e15261)>"
+msgstr[1] "Sie können Ihr Profil mit anderen Konten auf {platform1}, {platform2}, {platform3} und {n} weiteren Plattformen verknüpfen."
+
+#, python-brace-format
+msgid "You can also easily list on your profile the repositories you contribute to on {platforms_list}."
+msgstr "Sie können einfach die Repositorys, an denen Sie auf {platforms_list} mitarbeiten, in ihrem Profil auflisten."
+
+msgid "Liberapay allows you to pledge to donate to people who haven't joined the site yet. The donation will automatically start if they sign up to receive it. We'll send you a notification when that happens."
+msgstr "Mit Liberapay können sie Spenden an Menschen versprechen, die noch nicht Mitglied sind. Die Spende wird automatisch gestartet, sobald diese sich registrieren um die Spende zu empfangen. Wir schicken Ihnen eine Benachrichtigung, wenn das passiert."
+
+msgid "Sponsors"
+msgstr "Sponsoren"
+
+#, python-brace-format
+msgid "Donations from businesses and nonprofits are welcome on Liberapay. If you have any questions, don't hesitate to {0}contact us{1}."
+msgstr "Spenden von Unternehmen und Non-Profit-Organisationen sind auf Liberapay willkommen. Wenn Sie Fragen haben, dann zögern Sie nicht {0}uns zu kontaktieren{1}."
+
+#, python-brace-format
+msgid "There is currently {n} sponsor on the platform, this section is our way of thanking them."
+msgid_plural "There are currently {n} sponsors on the platform, this section is our way of thanking them."
+msgstr[0] "Es gibt zurzeit {n} Sponsor von Liberapay. Dieser Abschnitt ist unsere Art ihm/ihr zu danken."
+msgstr[1] "Es gibt zurzeit {n} Sponsoren von Liberapay. Dieser Abschnitt ist unsere Art ihnen zu danken."
+
+msgid "The list below is rotated pseudorandomly."
+msgstr "Die folgende Liste ist pseudo-zufällig gedreht."
+
+msgid "Thanks"
+msgstr "Danke"
+
+msgid "Liberapay benefits from sponsored accounts on the following open source services:"
+msgstr "Liberapay nutzt gesponserte Konten bei den folgenden Open-Source-Diensten:"
+
+msgid "Recent Activity"
+msgstr "Letzte Aktivitäten"
+
+#, python-brace-format
+msgid "<unused singular (hash=4f244253609169be367af59d103aa723)>"
+msgid_plural "{n} user accounts have been created in the past month. The most recent was {0} ago."
+msgstr[0] "{n} Nutzerkonto wurden im vergangenen Monat angelegt. Das war vor {0}."
+msgstr[1] "{n} Nutzerkonten wurden im vergangenen Monat angelegt. Das letzte wurde vor {0} angelegt."
+
+#, python-brace-format
+msgid "<unused singular (hash=e5b7d2c32b1e52c487dbaf69fc0de6a6)>"
+msgid_plural "{n} new donations have been started in the past month, increasing total weekly funding by {money_amount}."
+msgstr[0] "{n} neue Spende wurden im letzten Monat eingerichtet. Diese erhöht die wöchentliche Spendensumme um {money_amount}."
+msgstr[1] "{n} neue Spenden wurden im letzten Monat eingerichtet. Diese erhöhen die wöchentliche Spendensumme um {money_amount}."
+
+#, python-brace-format
+msgid "<unused singular (hash=ac451209b33be4d9667ad1626138debd)>"
+msgid_plural "{n} new {link_open}pledges{link_close} have been made in the past month, adding {money_amount} of weekly donations waiting to be claimed."
+msgstr[0] "{n} neue {link_open}Spenden{link_close} wurden im letzten Monat versprochen. Diese erhöhen die wöchentlichen Spenden, die noch eingesammelt werden müssen, um {money_amount}."
+msgstr[1] "{n} neue {link_open}Spenden{link_close} wurden im letzten Monat versprochen. Diese erhöhen die wöchentlichen Spenden, die noch eingesammelt werden müssen, um {money_amount}."
+
+#, python-brace-format
+msgid "<unused singular (hash=d75fb4039659890366270f5c2f3af63a)>"
+msgid_plural "{money_amount} were transferred last week between {n} users."
+msgstr[0] "{money_amount} wurden letzte Woche zwischen {n} Nutzern verteilt."
+msgstr[1] "{money_amount} wurden letzte Woche zwischen {n} Nutzern verteilt."
+
+msgid "More stats"
+msgstr "Mehr Statistiken"
+
+msgid "Learn more"
+msgstr "Mehr erfahren"
+
+msgid "Follow us"
+msgstr "Folgen Sie uns"
+
+msgid "Log In"
+msgstr "Anmelden"
+
+#, python-brace-format
+msgid "Fetching your account data from {platform} has failed (error code {x}). If the problem persists please contact support@liberapay.com."
+msgstr "Das Abholen Ihrer Accountdaten von {platform} ist fehlgeschlagen (Fehlercode {x}). Sollte das Problem weiterhin bestehen, wenden Sie sich bitte an support@liberapay.com."
+
+msgid "Migrating from Gratipay"
+msgstr "Migration von Gratipay"
+
+msgid "Oops, you need to go back to Gratipay and log in before starting the migration."
+msgstr "Ups, Sie müssen sich vor der Migration wieder bei Gratipay anmelden."
+
+msgid "Go back"
+msgstr "Zurück"
+
+#, python-brace-format
+msgid "Welcome, {username}!"
+msgstr "Willkommen, {username}!"
+
+#, python-brace-format
+msgid "Please confirm that you want us to create a Liberapay account for you and import data from {platform}."
+msgstr "Bitte bestätigen Sie, dass wir ein Liberapay-Konto für Sie einrichten und Daten aus {platform} importieren sollen."
+
+#, python-brace-format
+msgid "Here is an overview of what we will import from {platform}:"
+msgstr "Hier ist ein Überblick über das, was wir aus {platform} importieren werden:"
+
+msgid "basic account data (username, avatar, some privacy settings, etc)"
+msgstr "Grundlegende Kontodaten (Benutzername, Avatar, einige Privatsphäre-Einstellungen, etc.)"
+
+msgid "profile descriptions"
+msgstr "Profilbeschreibungen"
+
+msgid "teams (we will create them for you)"
+msgstr "Teams (wir erstellen diese für Sie)"
+
+msgid "ongoing donations (if the donee hasn't joined Liberapay yet a pledge will be created instead)"
+msgstr "laufende Spenden (wenn der Spender noch nicht bei Liberapay registriert ist, wird stattdessen eine Verpfändung erstellt)"
+
+#, python-brace-format
+msgid "elsewhere accounts (e.g. if your Twitter account is connected to your {platform} account it will also be linked on Liberapay)"
+msgstr "andere Accounts (z. B. wenn Ihr Twitter-Account mit Ihrem {platform} Account verbunden ist, wird dieser auch bei Liberapay verlinkt)"
+
+#, python-brace-format
+msgid "email addresses (we won't ask you to prove ownership when it's already been verified by {platform})"
+msgstr "E-Mail-Adressen (wir werden Sie nicht um die Verifizierung der Adresse bitten, wenn diese bereits von {platform} verifiziert wurde)"
+
+msgid "and what we cannot import:"
+msgstr "und was wir nicht importieren können:"
+
+msgid "any saved credit card number"
+msgstr "jede gespeicherte Kreditkartennummer"
+
+msgid "any money currently in the account"
+msgstr "jegliches Geld, das sich derzeit auf dem Konto befindet"
+
+msgid "the account's history (ledger, etc)"
+msgstr "die Historie des Kontos (Bestandsbuch, etc...)"
+
+msgid "any paypal address (our payment processor doesn't support paypal yet)"
+msgstr "jede Paypal-Adresse (unsere Zahlungsabwicklung unterstützt Paypal noch nicht)"
+
+#, python-brace-format
+msgid "Please input an email address (your {platform} account doesn't have a primary one):"
+msgstr "Bitte geben Sie eine E-Mail-Adresse an (Ihr {platform} Account hat keine primäre E-Mail-Adresse):"
+
+msgid "Proceed"
+msgstr "Weiter"
+
+msgid "Does this existing account belong to you?"
+msgstr "Gehört dieses Konto zu Ihnen?"
+
+msgid "If this address belongs to you please log in before continuing:"
+msgstr "Wenn diese Adresse zu Ihnen gehört, loggen Sie sich bitte ein, bevor Sie fortfahren:"
+
+msgid "Otherwise please input an email address which does belong to you:"
+msgstr "Andernfalls geben Sie bitte eine E-Mail-Adresse ein, die Ihnen gehört:"
+
+#, python-brace-format
+msgid "The data import from {platform} has been successfully completed."
+msgstr "Der Datenimport von {platform} wurde erfolgreich abgeschlossen."
+
+#, python-brace-format
+msgid "Your username \"{0}\" was the same as your team's name, so it was attributed to the team instead of your personal account."
+msgstr "Ihr Benutzername \"{0}\" war derselbe wie der Name Ihres Teams, so dass er dem Team statt Ihrem persönlichen Konto zugewiesen wurde."
+
+#, python-brace-format
+msgid "{n} profile statement was imported."
+msgid_plural "{n} profile statements were imported."
+msgstr[0] "{n} Profilauszug wurde importiert."
+msgstr[1] "{n} Profilauszüge wurden importiert."
+
+#, python-brace-format
+msgid "The import failed, sorry. The error has been recorded, we'll fix it as soon as possible. Identifier: {0}."
+msgstr "Der Import ist gescheitert. Der Fehler wurde aufgezeichnet und wird so bald wie möglich korrigiert. ID: {0}."
+
+#, python-brace-format
+msgid "{n} elsewhere account was imported:"
+msgid_plural "{n} elsewhere accounts were imported:"
+msgstr[0] "{n} anderes Konto wurde importiert:"
+msgstr[1] "{n} andere Konten wurden importiert:"
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" has been linked to your Liberapay profile."
+msgstr "Das {elsewhere_platform} Konto \"{account_name}\" wurde mit Ihrem Liberapay-Profil verlinkt."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" was already linked to your Liberapay profile."
+msgstr "Das {elsewhere_platform} Konto \"{account_name}\" war bereits mit Ihrem Liberapay Profil verlinkt."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" could not be linked to your Liberapay profile because another {elsewhere_platform} account was already linked."
+msgstr "Das {elsewhere_platform} Konto \"{account_name}\" konnte nicht mit Ihrem Liberapay-Profil verknüpft werden, da bereits ein anderes {elsewhere_platform}Konto verlinkt war."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" could not be linked to your Liberapay profile because it was already linked to another account."
+msgstr "Das {elsewhere_platform} Konto \"{account_name}\" konnte nicht mit Ihrem Liberapay-Profil verknüpft werden, da es bereits mit einem anderen Konto verlinkt war."
+
+msgid "Manage this team"
+msgstr "Dieses Team leiten"
+
+#, python-brace-format
+msgid "This team was not recreated because an account named \"{0}\" already exists."
+msgstr "Dieses Team wurde nicht neu erstellt, da bereits ein Konto mit dem Namen \"{0}\" existiert."
+
+msgid "No teams were imported."
+msgstr "Es wurden keine Teams importiert."
+
+msgid "Donations"
+msgstr "Spenden"
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} has been recreated on Liberapay and allocated to {name2} based on email address matching."
+msgstr "Ihre Spende von {money_amount} pro Woche an {name} auf {platform} wurde bei Liberapay neu erstellt und auf {name2} verteilt, basierend auf dem Abgleich der Email-Adresse."
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} has been recreated on Liberapay as a pledge to the {elsewhere_platform} user {name2}."
+msgstr "Ihre Spende von {money_amount} pro Woche an {name} auf {platform} wurde auf Liberapay als Zusage an den {elsewhere_platform} Nutzer {name2} zurückgegeben."
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} was not recreated because {name2} has opted out of receiving donations on Liberapay."
+msgstr "Ihre Spende von {money_amount} pro Woche an {name} auf {platform} wurde nicht neu erstellt, da {name2} sich bei Liberapay gegen den Erhalt von Spenden entschieden hat."
+
+msgid "Manage your donations"
+msgstr "Spenden verwalten"
+
+msgid "Email addresses"
+msgstr "E-Mail-Adressen"
+
+#, python-brace-format
+msgid "The email address {0} has been linked to your Liberapay account."
+msgstr "Die E-Mail-Adresse {0} wurde mit Ihrem Liberapay-Konto verknüpft."
+
+#, python-brace-format
+msgid "The email address {0} has been linked to your Liberapay account, however it still needs to be verified."
+msgstr "Die E-Mail-Adresse {0} wurde mit Ihrem Liberapay-Konto verknüpft, wartet aber noch auf Verifizierung."
+
+#, python-brace-format
+msgid "The email address {0} was already linked to your account."
+msgstr "Die E-Mail-Adresse {0} war bereits mit Ihrem Konto verknüpft."
+
+#, python-brace-format
+msgid "The email address {0} could not be linked to your account because it was already connected to another account."
+msgstr "Die E-Mail-Adresse {0} konnte nicht mit Ihrem Konto verknüpft werden, da es bereits mit einem anderen Konto verbunden war."
+
+#, python-brace-format
+msgid ""
+"We were unable to determine if you are a member of the {0} team on {1}.\n"
+"\n"
+"Please {2}check that you gave us the necessary permissions{3}."
+msgstr ""
+"Wir konnten nicht feststellen, ob Sie ein Mitglied des Teams {0} auf {1} sind. \n"
+"\n"
+"Bitte überprüfen Sie {2}, ob Sie uns die notwendigen Berechtigungen {3} gegeben haben."
+
+#, python-brace-format
+msgid "Are you really an administrator of the {0} team?"
+msgstr "Sind Sie wirklich ein Administrator des {0} Teams?"
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone who isn't an administrator of the {1} team. Please sign out and {2}try again{3}."
+msgstr "Ihr Versuch dieses Konto zu beanspruchen ist fehlgeschlagen, da Sie bei {0} als jemand, der nicht Administrator des {1} Teams angemeldet sind. Bitte melden Sie sich ab und {2}versuchen es erneut{3}."
+
+#, python-brace-format
+msgid "Are you really {0}?"
+msgstr "Sind Sie wirklich {0}?"
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone else. Please sign out and {1}try again{2}."
+msgstr "Ihr Versuch dieses Konto zu beanspruchen ist fehlgeschlagen, da Sie bei {0} als eine andere Person angemeldet sind. Bitte melden Sie sich ab und {1}versuchen es erneut{2}."
+
+#, python-brace-format
+msgid "{0} is a private team"
+msgstr "{0} ist ein privates Team"
+
+#, python-brace-format
+msgid "{0} is a big team"
+msgstr "{0} ist ein großes Team"
+
+#, python-brace-format
+msgid "{0} is a team with {n} public member"
+msgid_plural "{0} is a team with {n} public members"
+msgstr[0] "{0} ist ein Team mit {n} öffentlichen Mitglied"
+msgstr[1] "{0} ist ein Team mit {n} öffentlichen Mitgliedern"
+
+msgid "Explore unclaimed donations"
+msgstr "Versprochene Spenden entdecken"
+
+#, python-brace-format
+msgid "This page is dedicated to the {platform} user {user_name}:"
+msgstr "Die Seite ist dem Nutzer {user_name} auf {platform} gewidmet:"
+
+#, python-brace-format
+msgid "Profile on {0}"
+msgstr "Profil auf {0}"
+
+#, python-brace-format
+msgid "A Liberapay user has pledged to donate {0} per week to {1}."
+msgid_plural "{n} Liberapay users have pledged to donate a total of {0} per week to {1}."
+msgstr[0] "Ein Liberapay-Nutzer hat zugesagt {0} pro Woche an {1} zu spenden."
+msgstr[1] "{n} Liberapay-Nutzer haben zugesagt insgesamt {0} pro Woche an {1} zu spenden."
+
+#, python-brace-format
+msgid "{0} has opted out of Liberapay"
+msgstr "{0} hat sich gegen Liberapay entschieden"
+
+#, python-brace-format
+msgid "If you are an administrator of this {0} team account, you can unlock it to allow people to pledge tips to your team on Liberapay."
+msgstr "Wenn Sie ein Administrator dieses {0} Team-Kontos sind, dann können Sie Spenden für Ihr Team auf Liberapay freischalten."
+
+#, python-brace-format
+msgid "If you are {username} on {platform}, you can unlock your account to allow people to pledge to donate to you on Liberapay."
+msgstr "Wenn Sie {username} auf {platform} sind, können Sie Ihr Konto entsperren, damit man Ihnen auf Liberapay spenden kann."
+
+msgid "Unlock"
+msgstr "Entsperren"
+
+msgid "You can donate directly to the team's members:"
+msgstr "Sie können direkt an die Mitglieder des Teams spenden:"
+
+#, python-brace-format
+msgid "{0} declines donations"
+msgstr "{0} nimmt keine Spenden an"
+
+#, python-brace-format
+msgid "{0} accepts donations"
+msgstr "{0} akzeptiert Spenden"
+
+#, python-brace-format
+msgid "{0} opted out of Liberapay"
+msgstr "{0} hat sich gegen Liberapay entschieden"
+
+#, python-brace-format
+msgid "{0} hasn't joined Liberapay yet"
+msgstr "{0} ist bei Liberapay noch nicht registriert"
+
+#, python-brace-format
+msgid "Are you {0}?"
+msgstr "Sind Sie {0}?"
+
+#, python-brace-format
+msgid "Are you an administrator of this {0} team account? Connect it to your Liberapay account."
+msgstr "Sind Sie ein Administrator des {0} Teams? Verknüpfen Sie es mit Ihrem Liberapay-Konto."
+
+msgid "Connect team account"
+msgstr "Teamkonto verknüpfen"
+
+msgid "We never collect money for you unless you join."
+msgstr "Wir sammeln erst Geld für Sie, wenn Sie uns beitreten."
+
+#, python-brace-format
+msgid "Connect this {0} account to your Liberapay profile."
+msgstr "Verbinden Sie dieses Konto {0} mit Ihrem Liberapay Profil."
+
+msgid "Don't like what you see?"
+msgstr "Ihnen gefällt nicht was Sie sehen?"
+
+#, python-brace-format
+msgid "If you are an owner of this {0} account, you can explicitly opt out of Liberapay by locking it. We don't allow new pledges to locked accounts."
+msgstr "Wenn Sie der Besitzer des {0} Kontos sind, können Sie sich explizit gegen Liberapay entscheiden, indem sie es sperren. Wir erlauben dann keine neuen Zusagen für gesperrte Konten."
+
+msgid "Lock"
+msgstr "Sperren"
+
+msgid "Liberapay is a way to thank and support your favorite artists, musicians, writers, programmers, etc. by setting up a small weekly cash gift to them."
+msgstr "Liberpay ermöglicht es Ihnen zum Beispiel Ihren Lieblingskünstlern, -Musikern, -Programmierern zu danken oder diese zu unterstützen, indem sie eine wöchentliche, kleine Spende versenden."
+
+#, python-brace-format
+msgid "{0} returned this error message: {1}"
+msgstr "{0} hat diese Fehlermeldung zurück gegeben: {1}"
+
+msgid "Social Explorer"
+msgstr "Social Explorer"
+
+#, python-brace-format
+msgid "Note: privacy settings may prevent Liberapay from seeing some of your {0} friends."
+msgstr "Hinweis: Die Privatsphäre-Einstellungen von Liberapay verhindert möglicherweise einige Ihrer {0} Freunde zu sehen."
+
+#, python-brace-format
+msgid "Please refresh your {0} connection to find your friends from there."
+msgstr "Bitte aktualisieren Sie ihre {0} Verbindung um ihre Freunde dort zu finden."
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#, python-brace-format
+msgid "Connect your {0} account to find your friends from there."
+msgstr "Verbinden Sie ihr {0} Konto um Freunde von dort zu finden."
+
+msgid "No friends found."
+msgstr "Keine Freunde gefunden."
+
+#, python-brace-format
+msgid "You have {n} friend on {0}."
+msgid_plural "You have {n} friends on {0}."
+msgstr[0] "Sie haben {n} Freund auf {0}."
+msgstr[1] "Sie haben {n} Freunde auf {0}."
+
+msgid "On Liberapay?"
+msgstr "Auf Liberapay?"
+
+msgid "Receives"
+msgstr "erhält"
+
+msgid "Support"
+msgstr "Support"
+
+msgid "hidden"
+msgstr "versteckt"
+
+#, python-brace-format
+msgid "{0} doesn't accept donations"
+msgstr "{0} akzeptiert keine Spenden"
+
+msgid "The address you provided is not valid: it doesn't contain any “@” symbol."
+msgstr "Die von Ihnen angegebene Adresse ist ungültig: Sie enthält kein \"@\" Zeichen."
+
+#, python-brace-format
+msgid "'{0}' is not a valid domain name."
+msgstr "'{0}' ist kein gültiger Domainname."
+
+msgid "Which account?"
+msgstr "Welches Konto?"
+
+#, python-brace-format
+msgid "Please enter the name of the {0} account you would like to connect:"
+msgstr "Bitte geben Sie den Namen des Kontos {0} an, das Sie verknüpfen möchten:"
+
+#, python-brace-format
+msgid "{0} username"
+msgstr "{0} Benutzername"
+
+#, python-brace-format
+msgid "Please enter the address of the {0} account you would like to connect:"
+msgstr "Bitte geben Sie die Adresse des {0} Kontos an, das Sie verknüpfen wollen:"
+
+msgid "Please Confirm"
+msgstr "Bitte bestätigen"
+
+#, python-brace-format
+msgid "{0} is connected to {1} on Liberapay. Transfer it?"
+msgstr "{0} ist mit {1} auf Liberapay verknüpft. Übertragen?"
+
+msgid "How the accounts are now"
+msgstr "Wie sind nun die Konten"
+
+msgid "How the accounts will be after the transfer"
+msgstr "Wie werden die Konten nach der Übertragung sein"
+
+msgid "Abandoned:"
+msgstr "Aufgegeben:"
+
+msgid "Transfer the account"
+msgstr "Konto übertragen"
+
+msgid "Sorry, we didn't find anything matching your query."
+msgstr "Es tut uns leid, wir konnten keine Übereinstimmungen mit Ihrer Suchanfrage finden."
+
+msgid "Whose work do you appreciate?"
+msgstr "Wessen Arbeit schätzen Sie?"
+
+msgid "Found a matching username"
+msgid_plural "Found matching usernames"
+msgstr[0] "zutreffenden Benutzernamen gefunden"
+msgstr[1] "zutreffende Benutzernamen gefunden"
+
+msgid "Found a matching community name"
+msgid_plural "Found matching community names"
+msgstr[0] "zutreffenden Community-Namen gefunden"
+msgstr[1] "zutreffende Community-Namen gefunden"
+
+#, python-brace-format
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} Mitglied"
+msgstr[1] "{n} Mitglieder"
+
+msgid "Found a matching repository"
+msgid_plural "Found matching repositories"
+msgstr[0] "zutreffendes Repository gefunden"
+msgstr[1] "zutreffende Repositorys gefunden"
+
+#, python-brace-format
+msgid "{username} has a repository named {repo_name} in their {platform} account"
+msgstr "{username} hat ein Repository mit Namen {repo_name} auf dem {platform}-Konto"
+
+msgid "Found a matching user statement"
+msgid_plural "Found matching user statements"
+msgstr[0] "zutreffenden Kontoauszug gefunden"
+msgstr[1] "zutreffende Kontoauszüge gefunden"
+
+msgid "Didn't find who you were looking for?"
+msgstr "Haben Sie die gesuchte Person nicht gefunden?"
+
+msgid "You can also pledge to people who haven't joined Liberapay yet:"
+msgstr "Sie können sich auch verpflichten an Personen zu spenden, die Liberapay noch nicht beigetreten sind:"
+
+msgid "Sign In"
+msgstr "Anmelden"
+
+msgid "If you already have an account, log in:"
+msgstr "Wenn Sie bereits ein Konto besitzen, loggen Sie sich ein:"
+
+msgid "Otherwise, sign up:"
+msgstr "Ansonsten, registrieren Sie sich:"
+
+msgid "Sign Out"
+msgstr "Abmelden"
+
+msgid "Sign Up"
+msgstr "Registrieren"
+
+#, python-brace-format
+msgid "You are already logged in as {0}."
+msgstr "Sie sind bereits als {0} angemeldet."

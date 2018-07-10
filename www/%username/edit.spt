@@ -1,0 +1,13 @@
+# coding: utf8
+
+from liberapay.utils import get_participant
+
+[---]
+participant = get_participant(state, restrict=True, allow_member=True)
+
+if request.method == 'POST':
+    response.render('www/%username/edit/statement.spt', state)
+
+response.redirect(participant.path('edit/username'))
+
+[---] text/html

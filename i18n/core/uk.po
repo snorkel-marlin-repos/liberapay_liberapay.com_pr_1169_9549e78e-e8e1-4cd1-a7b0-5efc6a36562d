@@ -1,0 +1,4157 @@
+
+msgid ""
+msgstr ""
+"Language-Team: Ukrainian (https://hosted.weblate.org/projects/liberapay/core/uk/)\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.6.0\n"
+
+#, python-brace-format
+msgid "The {language} translation of this page is not yet complete."
+msgstr "Переклад цієї сторінки на {language} ще не завершено."
+
+msgid "Greetings,"
+msgstr "Вітаємо,"
+
+msgid "Something not right? Reply to this email for help."
+msgstr "Щось не так? Дайте відповідь на цей лист для допомоги."
+
+msgid "Change your email settings"
+msgstr "Змінити налаштування електронної пошти"
+
+msgid "Someone wants to donate to you on Liberapay"
+msgstr "Хтось бажає зробити Вам пожертвування через Liberapay"
+
+msgid "Someone wants to donate to you on Liberapay, but you need to fill out the identity form before we can legally start to collect money for you."
+msgstr "Хтось хоче пожертвувати вам на Liberapay, але вам потрібно заповнити форму особи, перш ніж ми зможемо на законних підставах збирати гроші для вас."
+
+msgid "Fill identity form"
+msgstr "Заповнити форму ідентифікації"
+
+msgid "If you do not wish to receive donations on Liberapay, you can reject them by editing your profile accordingly."
+msgstr "Якщо ви не бажаєте отримувати пожертвування в Liberapay, ви можете відмовитися від них, відредагувавши свій профіль."
+
+msgid "Edit your profile"
+msgstr "Редагувати профіль"
+
+#, python-brace-format
+msgid "You have received approximately {0} this week"
+msgstr "Ви отримали приблизно {0} на цьому тижні"
+
+#, python-brace-format
+msgid "You have received {0} this week"
+msgstr "Ви отримали {0} за цей тиждень"
+
+#, python-brace-format
+msgid "{0} was given to you personally."
+msgstr "Вам особисто нарахували {0}."
+
+msgid "You are not a member of any team, so you haven't received any money for participation in teams."
+msgstr "Ви не перебуваєте в жодній команді, тому ви не отримаєте гроші за участь в командах."
+
+#, python-brace-format
+msgid "No money was given to you for your role in the {0} team."
+msgid_plural "No money was given to you for your roles in the {n} teams you are a member of."
+msgstr[0] "Ви не отримали гроші за вашу роль в команді {0}."
+msgstr[1] "Ви не отримали гроші за вашу роль в {n} командах."
+msgstr[2] "Ви не отримали гроші за вашу роль в {n} командах, в яких ви перебуваєте."
+
+#, python-brace-format
+msgid "{0} was given to you for your role in the {1} team."
+msgstr "Ви отримали {0} за вашу роль в команді {1}."
+
+#, python-brace-format
+msgid "{0} was given to you for your roles in the following teams:"
+msgstr "Ви отримали {0} за ваші ролі в наступних командах:"
+
+#, python-brace-format
+msgid "{0}: {1}"
+msgstr "{0}: {1}"
+
+#, python-brace-format
+msgid "You now have {0} in your wallet."
+msgstr "Теперь у вас {0} в гаманці."
+
+msgid "See your account's transaction logs"
+msgstr "Лог транзакцій вашого аккаунту"
+
+#, python-brace-format
+msgid "- {0}: {1}"
+msgstr "- {0}: {1}"
+
+#, python-brace-format
+msgid "Your invoice to {0} has been accepted - Liberapay"
+msgstr "Ваш рахунок для {0} прийнято - Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been accepted."
+msgstr "Ваш запит на оплату {amount} від {addressee_name} прийнято."
+
+#, python-brace-format
+msgid "Unfortunately the wallet of {0} does not contain enough money to pay you right now, but as soon as it does you will be paid automatically."
+msgstr "Нажаль, в гаманці {0} зараз недостатньо коштів задля виплати, але як тільки вони там з'являться, вам буде виплачено автоматично."
+
+msgid "View the invoice"
+msgstr "Переглянути рахунок"
+
+#, python-brace-format
+msgid "Your invoice to {0} has been accepted and paid - Liberapay"
+msgstr "Рахунок {0} було прийнято та оплачено - Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been accepted, and the money has been transferred to your wallet."
+msgstr "Запит на виплату {amount} від {addressee_name} прийнято, гроші переведені на ваш гаманець."
+
+msgid "Withdraw the money"
+msgstr "Зняти гроші"
+
+msgid "However you cannot withdraw the money yet as it is still in quarantine."
+msgstr "Однак, ви ще не зможете зняти гроші, бо вони поки ще в карантині."
+
+#, python-brace-format
+msgid "Your invoice to {0} has been rejected - Liberapay"
+msgstr "Рахунок {0} відхилено - Liberapay"
+
+#, python-brace-format
+msgid "Your request for a payment of {amount} from {addressee_name} has been rejected."
+msgstr "Ваш запит на сплату {amount} від {addressee_name} відхилено."
+
+#, python-brace-format
+msgid "Reason: “{0}”"
+msgstr "Причина: \"{0}\""
+
+msgid "Log in to Liberapay"
+msgstr "Увійти в Liberapay"
+
+#, python-brace-format
+msgid "Someone (hopefully you) requested access to the {0} account on Liberapay."
+msgstr "Хтось (сподіваємося, ви) запросили доступ до аккаунту {0} в Liberapay."
+
+msgid "Follow this link to proceed:"
+msgstr "Перейдіть за цим посиланням для продовження:"
+
+#, python-brace-format
+msgid "Please note that the link is only valid for {0}."
+msgstr "Зверніть увагу, що це посилання дійсне протягом {0}."
+
+msgid "It's time to top up your Liberapay wallet"
+msgstr "Час поповнити ваш гаманець Liberapay"
+
+#, python-brace-format
+msgid "You have {0} left in your Liberapay wallet, but you need at least {1} to cover your donations next week."
+msgstr "У вас залишилось {0} в гаманці Liberapay, але вам треба щонайменше {1}, щоб мати можливість робити пожертви наступного тижня."
+
+msgid "Add money"
+msgstr "Поповнити гаманець"
+
+#, python-brace-format
+msgid "Invoice from {0} on Liberapay"
+msgstr "Рахунок від {0} в Liberapay"
+
+#, python-brace-format
+msgid "{sender_name} has submitted an invoice for a payment of {amount}."
+msgstr "{sender_name} надійслав рахунок на оплату {amount}."
+
+#, python-brace-format
+msgid "Description: {0}"
+msgstr "Опис: {0}"
+
+msgid "Unsubscribe"
+msgstr "Відмінити підписку"
+
+msgid "The password of your Liberapay account is weak"
+msgstr "Пароль вашого Liberapay аккаунта є слабким"
+
+msgid "We have detected that your password is a commonly used one. It appears many times in various leaked databases, which makes it very insecure."
+msgstr "Ми помітили, що ваш пароль широко використовується. Він багато разів виявлявся в базах даних, які були скомпрометовані, що робить ваш пароль дуже небезпечним."
+
+msgid "We have detected that your password has been compromised: it appears in one or more public data leaks."
+msgstr "Ми виявили, що ваш пароль було скомпрометовано: він виявлявся в одній або більше баз даних які були скомпрометовані."
+
+#, python-brace-format
+msgid "You should {link_start}change your password{link_end} now."
+msgstr "Ви повинні {link_start}змінити ваш пароль{link_end} зараз."
+
+msgid "Bank wire to your Liberapay wallet"
+msgstr "Банківський переказ у ваш гаманець Liberapay"
+
+#, python-brace-format
+msgid "We are ready to receive the funds. Please send exactly {0} to the following account using the reference code below so we'll know the money came from you:"
+msgstr "Ми готові прийняти фінансування. Надішліть рівно {0} на вказаний рахунок, використовуючи код посилання нижче, щоб ми знали, що гроші прийшли від вас:"
+
+msgid "IBAN (International Bank Account Number)"
+msgstr "Номер міжнародного банківського рахунку (IBAN)"
+
+msgid "BIC (Bank Identifier Code)"
+msgstr "БІК (Банківський Ідентифікаційний код)"
+
+msgid "Wire Reference Code"
+msgstr "Код посилання для переказу"
+
+msgid "Destination Country"
+msgstr "Країна призначення"
+
+msgid "Bank Account Owner Name"
+msgstr "Ім'я власника банківського рахунку"
+
+msgid "Bank Account Owner Address"
+msgstr "Адреса власника банківського рахунку"
+
+msgid "The bank wire to your Liberapay wallet has expired"
+msgstr "Не вдалося виконати банківський переказ у ваш гаманець Liberapay - вийшов строк очікування"
+
+#, python-brace-format
+msgid "On {date} you declared that you were going to transfer {money_amount} from your bank account to your Liberapay wallet, but the money never arrived."
+msgstr "{date} ви заявили, що збираєтеся перевести {money_amount} з вашого банківського рахунку на ваш гаманець Liberapay, але гроші так і не надійшли."
+
+msgid "If you forgot to do it you can initiate a new payment:"
+msgstr "Якщо ви забули зробити це, то ви зможете ініціювати новий платіж:"
+
+msgid "Try again"
+msgstr "Спробуйте ще раз"
+
+msgid "The bank wire to your Liberapay wallet has failed"
+msgstr "Не вдалося зробити банківський переказ у ваш гаманець Liberapay"
+
+#, python-brace-format
+msgid "The attempt to transfer {0} from your bank account has failed with the following error message:"
+msgstr "Спроба переказу {0} з вашого рахунку в банку не вдалася, отримано повідомлення про помилку:"
+
+msgid "You can try again, possibly with another payment method, by clicking on the link below:"
+msgstr "Можете спробувати ще раз, можливо, використовуючи інший метод оплати, натиснувши на посилання нижче:"
+
+msgid "The bank wire to your Liberapay wallet has succeeded"
+msgstr "Банківський переказ в ваш гаманець Liberapay виконано успішно"
+
+#, python-brace-format
+msgid "We're happy to report that the transfer from your bank account has succeeded. Of the {0} that were sent, {1} went into your Liberapay wallet, and {2} were paid in fees."
+msgstr "Раді повідомити, що переказ з вашого банківського рахунку виконано успішно. З {0}, що ви відправили, {1} нараховані на ваш гаманець Liberapay, та {2} пішли на оплату комісій."
+
+msgid "View receipt"
+msgstr "Переглянути квитанцію"
+
+msgid "The direct debit payment to your Liberapay wallet has failed"
+msgstr "Прямий дебетовий платіж на ваш гаманець Liberapay не пройшов"
+
+msgid "The direct debit payment to your Liberapay wallet has succeeded"
+msgstr "Прямий дебетовий платіж на ваш гаманець Liberapay пройшов успішно"
+
+#, python-brace-format
+msgid "{0} from {1} has joined Liberapay!"
+msgstr "{0} з {1} приєднався до Liberapay!"
+
+#, python-brace-format
+msgid "Your pledge to give {0} every week to {1} will be turned into action now that they have joined Liberapay. Huzzah!"
+msgstr "Ваща обіцянка робити пожертвування для {1} кожну неділю у розмірі {0} тепер стануть реальністю, тому що він або вона приєдналися до Liberapay. Ура!"
+
+#, python-brace-format
+msgid "Follow this link to view {0}'s profile:"
+msgstr "Перейдить за цим посиланням, щоб переглянути профіль {0}:"
+
+msgid "A team you're a member of has been modified"
+msgstr "В команді, в який ви перебуваєте, відбулися зміни"
+
+#, python-brace-format
+msgid "The reference currency used by the team “{0}” has been changed from {1} to {2} by {3}."
+msgstr "Валюта, що використовується командою {0} змінена з {1} на {2} користувачем {3}."
+
+msgid "You have been invited to join a team on Liberapay"
+msgstr "Вас запросили в команду в Liberapay"
+
+#, python-brace-format
+msgid "{0} has invited you to join the {1} team."
+msgstr "{0} запросив вас до команди {1}."
+
+msgid "See the team's profile"
+msgstr "Переглянути профіль команди"
+
+msgid "Accept"
+msgstr "Прийняти"
+
+msgid "Refuse"
+msgstr "Відмовитися"
+
+msgid "A team you're a member of has been renamed"
+msgstr "Команда, в якій ви перебуваєте, була перейменована"
+
+#, python-brace-format
+msgid "The team “{0}” has been renamed to “{1}” by {2}."
+msgstr "Команда {0} перейменована в {1} користувачем {2}."
+
+msgid "Email address verification - Liberapay"
+msgstr "Підтвердження адреси електронної пошти - Liberapay"
+
+#, python-brace-format
+msgid "We've received a request to associate the email address {0} to the Liberapay account whose current address is {1}. Sound familiar?"
+msgstr "Ми отримали запит на те, щоб зв'язати адресу електронної пошти {0} з аккаунтом Liberapay, чия поточна адреса є {1}. Звучить знайомо?"
+
+#, python-brace-format
+msgid "A Liberapay account was created on {0} with the email address {1}. Was it you?"
+msgstr "{0} було створено аккаунт Liberapay з адресою електронної пошти {1}. Це були ви?"
+
+msgid "Yes, proceed"
+msgstr "Так, продовжити"
+
+#, python-brace-format
+msgid "Please note that the verification code contained in this message is only valid for {time_interval}."
+msgstr "Зверніть увагу, що код підтвердження, що міститься в цьому повідомленні дійсний тільки {time_interval}."
+
+msgid "Follow this link to validate your email address:"
+msgstr "Перейдіть за цим посиланням, щоб підтвердити вашу адресу електронної пошти:"
+
+#, python-brace-format
+msgid "Connecting {0} to {1} on Liberapay"
+msgstr "Підключення {0} до {1} в Liberapay"
+
+#, python-brace-format
+msgid "We are connecting {0} to the {1} account on Liberapay. This is a notification sent to {2} because that is the primary email address we have on file."
+msgstr "Ми підключаємо {0} до аккаунту {1} в Liberapay. Це повідомлення відправлено на {2}, тому що це основна адреса електронної пошти, який було вказано."
+
+msgid "Withdrawal initiated"
+msgstr "Ініційовано зняття грошей"
+
+#, python-brace-format
+msgid "We have initiated a transfer of {0} from your Liberapay wallet to your bank account. Please note that it can take several business days for the transaction to complete."
+msgstr "Ми ініціювали переказ {0} з вашого гаманця Liberapay на ваш банківський рахунок. Зверніть увагу, що переказ може зайняти декілька робочіх днів."
+
+msgid "Withdrawal failure"
+msgstr "Не вдалося зняти гроші"
+
+#, python-brace-format
+msgid "We tried to transfer {0} from your Liberapay wallet to your bank account, but the transfer failed with this message:"
+msgstr "Ми намагалися переказати {0} з вашого гаманця Liberapay на ваш банківський рахунок, але переказати не вдалося, отримано повідомлення про помилку:"
+
+#, python-brace-format
+msgid "You can try again: {0}"
+msgstr "Можете спробувати ще раз: {0}"
+
+msgid "Looks like you've found a bug! Sorry for the inconvenience, we'll get it fixed ASAP!"
+msgstr "Схоже, ви знайшли баґ! Приносимо вибачення за завдані незручності, ми виправимо його якомога швидше!"
+
+#, python-brace-format
+msgid "The details of this error have been recorded. If you decide to contact us please include the following error identification code in your message: {0}."
+msgstr "Деталі цієї помилки були зафіксовані. Якщо ви вирішите зв'язатися з нами,  будь ласка, додайте наступний ідентіфікатор помилки до вашого повідомлення: {0}."
+
+msgid "When I receive money"
+msgstr "Коли я отримаю гроші"
+
+msgid "When there isn't enough money in my wallet to cover my donations"
+msgstr "Коли в моєму гаманці недостатньо грошей, щоб мати можливість робити пожертви"
+
+msgid "When a transfer to my bank account is initiated"
+msgstr "Коли ініційовано переказ на мій банківський рахунок"
+
+msgid "When a transfer to my bank account fails"
+msgstr "Коли переказ на мій банківський рахунок не пройшов"
+
+msgid "When someone I pledge to joins Liberapay"
+msgstr "Коли хтось, кому я пообіцяв спонсорувати, приєднався до Liberapay"
+
+msgid "When someone invites me to join a team"
+msgstr "Коли хтось запрошує мене до команди"
+
+msgid "When a bank wire transfer to my Liberapay wallet fails"
+msgstr "Коли банківський переказ у мій гаманець Liberapay не пройшов"
+
+msgid "When a bank wire transfer to my Liberapay wallet succeeds"
+msgstr "Коли банківський переказ у мій гаманець Liberapay виконано успішно"
+
+msgid "When a bank wire transfer to my Liberapay wallet expires"
+msgstr "Коли закінчується термін очікування банківського переказу на мій гаманець Liberapay"
+
+msgid "When a direct debit from my bank account fails"
+msgstr "Коли прямий дебетовий платіж від мого банківського рахунка не пройшов"
+
+msgid "When a direct debit from my bank account succeeds"
+msgstr "Коли прямий дебетовий платіж з мого банківського рахунку виконано успішно"
+
+msgid "Expense Report"
+msgstr "Звіт про витрати"
+
+msgid "Draft"
+msgstr "Чернетка"
+
+msgid "Sent (awaiting approval)"
+msgstr "Відправлено (очікує підтвердження)"
+
+msgid "Retracted"
+msgstr "Відкликано"
+
+msgid "Accepted (awaiting payment)"
+msgstr "Прийнято (очікує оплати)"
+
+msgid "Paid"
+msgstr "Оплачено"
+
+msgid "Rejected"
+msgstr "Відхилено"
+
+msgid "Individual"
+msgstr "Приватна особа"
+
+msgid "Organization"
+msgstr "Організація"
+
+msgid "Team"
+msgstr "Команда"
+
+msgid "Direct Debit"
+msgstr "Пряме дебетування"
+
+msgid "Bank Wire"
+msgstr "Банківський переказ"
+
+msgid "Credit Card"
+msgstr "Кредитна картка"
+
+msgid "Hide total giving from others."
+msgstr "Сховати загальну віддаваєму суму від інших."
+
+msgid "Hide total receiving from others."
+msgstr "Сховати загальну отримуєму суму від інших."
+
+msgid "Hide this profile from search results on Liberapay."
+msgstr "Не показувати цей профіль в результатах пошуку по Liberapay."
+
+msgid "Tell web search engines not to index this profile."
+msgstr "Вказувати пошуковим машинам не індексувати цей профіль."
+
+msgid "Prevent this profile from being listed on Liberapay."
+msgstr "Не показувати цей профіль в Liberapay."
+
+msgid "Symbolic"
+msgstr "Символічна"
+
+msgid "Small"
+msgstr "Маленька"
+
+msgid "Medium"
+msgstr "Середня"
+
+msgid "Large"
+msgstr "Велика"
+
+msgid "Maximum"
+msgstr "Максимальна"
+
+#, python-brace-format
+msgid "You've consumed your quota of requests, you can try again in {0}."
+msgstr "Ви перевищили межу запитів, спробуйте знову через {0}."
+
+msgid "You're making requests too fast, please try again later."
+msgstr "Ви робите запити дуже швидко, спробуйте ще раз пізніше."
+
+#, python-brace-format
+msgid "{0} returned an error, please try again later."
+msgstr "{0} повернув помилку, спробуйте ще раз пізніше."
+
+msgid "example@mastodon.social"
+msgstr "example@mastodon.social"
+
+#, python-brace-format
+msgid "Is {0} really a {1} server? It is currently not acting like one."
+msgstr "{0} - це дійсно сервер {1}? Він веде себе не так, як повинен."
+
+msgid "You need to sign in first"
+msgstr "Спочатку необхідно увійти в систему"
+
+msgid "You need to log in"
+msgstr "Вам необхідно увійти"
+
+msgid "We're unable to process your request right now, sorry."
+msgstr "Вибачте, зараз ми не можемо обробити ваш запит."
+
+msgid "You need to provide a username!"
+msgstr "Необхідно ввести ім'я користувача!"
+
+#, python-brace-format
+msgid "The username '{0}' is too long."
+msgstr "Ім'я користувача {0} занадто довге."
+
+#, python-brace-format
+msgid "The username '{0}' contains invalid characters."
+msgstr "Ім'я користувача {0} містить неприпустимі символи."
+
+#, python-brace-format
+msgid "The username '{0}' is restricted."
+msgstr "Ім'я користувача {0} заборонено."
+
+#, python-brace-format
+msgid "The username '{0}' is already taken."
+msgstr "Ім'я користувача '{0}' вже зайнято."
+
+#, python-brace-format
+msgid "The username '{0}' begins with a restricted character."
+msgstr "Ім'я користувача {0} починається з забороненого символу."
+
+#, python-brace-format
+msgid "The username '{0}' ends with the forbidden suffix '{1}'."
+msgstr "Ім'я користувача {0} закінчується на заборонений суфікс '{1}'."
+
+msgid "You've already changed your username many times recently, please retry later (e.g. in a week) or contact support@liberapay.com."
+msgstr "Ви вже змінили і'мя користувача декілька разів за останній час, будь ласка, спробуйте ще раз пізніше (наприклад через тиждень) або зв'яжіться з support@liberapay.com."
+
+#, python-brace-format
+msgid "The value '{0}' is too long."
+msgstr "Значення '{0}\" дуже довге."
+
+#, python-brace-format
+msgid "The value '{0}' contains the following forbidden characters: {1}."
+msgstr "Значення '{0}' містить наступні заборонені символи: {1}."
+
+#, python-brace-format
+msgid "{0} is already connected to a different Liberapay account."
+msgstr "{0} вже підключений до іншого аккаунту Liberapay."
+
+msgid "You cannot remove your primary email address."
+msgstr "Ви не можете видалити основну адресу електронної пошти."
+
+#, python-brace-format
+msgid "The email address '{0}' is not verified."
+msgstr "Адресу електронної пошти '{0}' не підтверджено."
+
+msgid "You've reached the maximum number of email addresses we allow."
+msgstr "Ви досягли максимальної кількості дозволених електронних адрес."
+
+#, python-brace-format
+msgid "'{0}' is not a valid email address."
+msgstr "'{0}' не є коректною адресою електронної пошти."
+
+#, python-brace-format
+msgid "The email address {0} is already connected to your account."
+msgstr "Адресу електронної пошти {0} вже з'єднано до вашого аккаунту."
+
+#, python-brace-format
+msgid "A verification email has already been sent to {email_address} recently."
+msgstr "Лист для підтвердження нещодавно було надіслано на {email_address}."
+
+msgid "You are not allowed to add another email address right now, please try again in a few days."
+msgstr "Ви не можете додати іншу адресу електронної пошти зараз, будь ласка, спробуйте ще раз через декілька днів."
+
+msgid "There have been too many attempts to log in from your IP address or country recently. Please try again in an hour and email support@liberapay.com if the problem persists."
+msgstr "З вашого IP адреси або з вашої країни було забагато спроб входу. Спробуйте ще раз протягом години та відправте листа на адресу support@liberapay.com, якщо проблема не зникне."
+
+msgid "You have consumed your quota of email logins, please try again tomorrow, or contact support@liberapay.com."
+msgstr "Ви вичерпали межу логінів електронної пошти, будь ласка. спробуйте завтра, або зв'яжіться з нами за адресою support@liberapay.com."
+
+msgid "There have been too many attempts to log in to this account recently, please try again in a few hours or log in via email."
+msgstr "За останній час було забагато спроб увійти в цей аккаунт, будь ласка, спробуйте ще раз через декілька годин або увійдіть за допомогою електронної пошти."
+
+msgid "Too many accounts have been created recently. This either means that a lot of people are trying to join Liberapay today, or that an attacker is trying to overload our system. As a result we have to ask you to come back later (e.g. in a few hours), or send an email to support@liberapay.com. We apologize for the inconvenience."
+msgstr "За останній час було створено забагато аккаунтів. Це означає, що забагато людей намагаються сьогодні зареєструватися в Liberapay, або зловмисники намагаються перевантажити нашу систему. В підсумку ми вимушені попросити спробувати пізніше (наприклад через декілька годин), або надіслати листа на адресу support@liberapay.com. Приносимо вибачення за створенні незручності."
+
+msgid "You've already created several teams recently, please come back in a week."
+msgstr "Ви нещодавно створили декілька команд, будь ласка, поверніться через тиждень."
+
+#, python-brace-format
+msgid "The password must be at least {0} and at most {1} characters long."
+msgstr "Пароль повинен бути не коротше {0} та й не більший за {1} символів."
+
+msgid "You can't donate to yourself."
+msgstr "Ви не можете робити пожертвування самому собі."
+
+#, python-brace-format
+msgid "There is no user named {0}."
+msgstr "Користувач {0} не існує."
+
+#, python-brace-format
+msgid "'{0}' is not a valid weekly donation amount (min={1}, max={2})"
+msgstr "'{0}' не є коректною щотижневою сумою для пожертвування (мінімум={1}, максимум={2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid monthly donation amount (min={1}, max={2})"
+msgstr "'{0}' не є коректною щомісячною сумою для пожертвування (мінімум={1}, максимум={2})"
+
+#, python-brace-format
+msgid "'{0}' is not a valid yearly donation amount (min={1}, max={2})"
+msgstr "'{0}' не є коректною щорічною сумою для пожертвування (мінімум={1}, максимум={2})"
+
+#, python-brace-format
+msgid "The user {0} doesn't accept donations."
+msgstr "Користувач {0} не приймає пожертвування."
+
+#, python-brace-format
+msgid "Donations to {username} must be in {main_currency}, not {rejected_currency}."
+msgstr "Пожертвування для {username} повинні бути в {main_currency}, а не в {rejected_currency}."
+
+msgid "It seems you're trying to delete something that doesn't exist."
+msgstr "Здається, ви намагаєтесь видалити те, чого не існує."
+
+msgid "There isn't enough money in your wallet."
+msgstr "У вашому гаманці недостатньо коштів."
+
+#, python-brace-format
+msgid "You can't withdraw more than {0} at this time."
+msgstr "У даний момент ви не можете зняти більше ніж {0}."
+
+msgid "The transaction's fee would exceed its amount."
+msgstr "Комісія переказу збільшить розмір суми цієї транзакції."
+
+msgid "Sorry, we're running payday right now, and we're not set up to do payouts while payday is running. Please check back in a few hours."
+msgstr "Вибачте, але сьогодні день виплат, та ми не робимо інші виплати, поки він не закінчиться. Будь ласка, спробуйте ще раз через декілька годин."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid number."
+msgstr "\"{0}\" не є коректним числом."
+
+#, python-brace-format
+msgid "\"{0}\" is not a properly formatted number. Perhaps you meant {list_of_suggestions}?"
+msgstr "\"{0}\" не є корректно відформатованим числом. Можливо, ви мали на увазі {list_of_suggestions}?"
+
+#, python-brace-format
+msgid "\"{0}\" is not a properly formatted number."
+msgstr "\"{0}\" не є коректно відформатованим числом."
+
+#, python-brace-format
+msgid "The \"{0}\" community already exists."
+msgstr "Спільнота \"{0}\" вже існує."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid community name."
+msgstr "\"{0}\" не є коректною назвою спільноти."
+
+#, python-brace-format
+msgid "Transferring the money failed, sorry. Please contact support@liberapay.com if the problem persists. Error message: {0}"
+msgstr "На жаль, переказ грошей не вийшов. Зв'яжіться з support@liberapay.com якщо проблема не зникла. Повідомлення про помилку: {0}"
+
+msgid "You are not allowed to do this because your account is currently suspended."
+msgstr "Операцію заборонено, бо ваш аккаунт деактивовано."
+
+msgid "You've already changed your main currency recently, please retry later (e.g. in a week) or contact support@liberapay.com."
+msgstr "Ви нещодавно змінювали вашу основну валюту, будь ласка, спробуйте пізніше (наприклад через тиждень) або зв'яжіться з support@liberapay.com."
+
+msgid "There have been too many attempts to perform this action recently, please retry later (e.g. in a week) or contact support@liberapay.com if you require assistance."
+msgstr "Нещодавно було зроблено надто багато спроб виконати цю дію, будь ласка, спробуйте пізніше (наприклад, протягом тижня) або напишіть на support@liberapay.com якщо вам потрібна допомога."
+
+msgid "You're sending requests at an unusually fast pace. Please retry in a few seconds, and contact support@liberapay.com if the problem persists."
+msgstr "Ви надсилаєте запити незвично швидкими темпами. Повторіть спробу через декілька секунд, і зв'яжіться з support@liberapay.com, якщо проблема не зникне."
+
+#, python-brace-format
+msgid "'{0}' doesn't seem to be a valid user id on {platform}."
+msgstr "Схоже, '{0}' не є коректним ідентифікатором користувача в {platform}."
+
+#, python-brace-format
+msgid "There doesn't seem to be a user named {0} on {1}."
+msgstr "Не вдалося знайти користувача {0} в {1}."
+
+msgid "Bad username or password."
+msgstr "Неправильне ім'я користувача або пароль."
+
+#, python-brace-format
+msgid "\"{0}\" is not a valid email address."
+msgstr "\"{0}\" не є коректною адресою електронної пошти."
+
+#, python-brace-format
+msgid "{0} is linked to a team account. It's not possible to log in as a team."
+msgstr "{0} пов'язано з обліковим записом команди. Неможливо увійти як команда."
+
+#, python-brace-format
+msgid "We didn't find any account whose primary email address is {0}."
+msgstr "Ми не знайшли аккаунт з основною адресою електронної пошти {0}."
+
+msgid "This login link is expired or invalid."
+msgstr "Посилання для входу прострочено або неправильне."
+
+msgid "You are not authorized to access this page."
+msgstr "Ви не маєте дозволу на доступ до цієї сторінки."
+
+msgid "Forbidden"
+msgstr "Заборонено"
+
+msgid "Not Found"
+msgstr "Не знайдено"
+
+msgid "Too Many Requests"
+msgstr "Забагато запитів"
+
+msgid "Internal Server Error"
+msgstr "Внутрішня помилка сервера"
+
+msgid "Upstream Error"
+msgstr "Помилка передачі від вищого серверу"
+
+msgid "Service Unavailable"
+msgstr "Сервіс недоступний"
+
+msgid "Gateway Timeout"
+msgstr "Перевищено термін очікування шлюзу"
+
+msgid "Processing your request failed because our server was unable to communicate with a service located on another machine. This is a temporary issue, please try again later."
+msgstr "Обробка вашого запиту не вдалася, бо наш сервер не зміг зв'язатися з сервісом розташованим на іншій машині. Це тимчасова проблема, будь ласка спробуйте ще раз пізніше."
+
+msgid "This account is closed"
+msgstr "Це аккаунт закрито"
+
+msgid "Are you the account owner?"
+msgstr "Ви власник цього аккаунту?"
+
+msgid "Log in to reopen your account."
+msgstr "Увійдіть, щоб поновити ваш аккаунт."
+
+msgid "Log in"
+msgstr "Увійти"
+
+msgid "You need an account for this. Please fill one of the forms below."
+msgstr "Вам потрібен аккаунт для цього. Будь ласка заповніть одну із форм нижче."
+
+msgid "Create an account"
+msgstr "Створити аккаунт"
+
+msgid "Use an existing account"
+msgstr "Використати існуючий аккаунт"
+
+msgid "We're currently experiencing technical failures. As a result most things don't work. Sorry for the inconvenience, we'll get everything back to normal ASAP."
+msgstr "В даний момент у нас технічні проблеми. В результаті майже нічого не працює. Приносимо вибачення за незручності, ми все полагодимо як можна швидше."
+
+msgid "Liberapay is currently in read-only mode as we are migrating the database. This shouldn't take more than a few minutes."
+msgstr "В даний момент Liberapay знаходиться в режимі \"тільки для читання\", так як ми переносимо базу даних. Це не повинно зайняти більше декілька хвилин."
+
+msgid "Toggle navigation"
+msgstr "Переключити навігацію"
+
+msgid "Homepage"
+msgstr "Домашня сторінка"
+
+msgid "Explore"
+msgstr "Навігація"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "About"
+msgstr "Про нас"
+
+msgid "Contact Us"
+msgstr "Контакти"
+
+msgid "FAQ"
+msgstr "ЧаПи"
+
+msgid "Legal"
+msgstr "Юридична інформація"
+
+msgid "Find great people to donate to"
+msgstr "Знайти гідних людей, щоб зробити їм пожертвування"
+
+msgid "Whose work do you appreciate? See if they're on Liberapay"
+msgstr "Чию роботу ви цінуєте? Перевірте, чи є вони в Liberapay"
+
+msgid "Communities"
+msgstr "Спільноти"
+
+#, python-brace-format
+msgid "with {n} other"
+msgid_plural "with {n} others"
+msgstr[0] "з {n} іншим"
+msgstr[1] "з {n} іншими"
+msgstr[2] "з {n} іншими"
+
+msgid "Leave"
+msgstr "Вийти"
+
+msgid "Explore communities"
+msgstr "Перелік спільнот"
+
+msgid "Cancel"
+msgstr "Відмінити"
+
+msgid "Confirm"
+msgstr "Підтвердити"
+
+msgid "Accounts Elsewhere"
+msgstr "Аккаунти в інших сервісах"
+
+msgid "Connecting the accounts you own on other platforms makes your Liberapay profile easier to find, and helps to demonstrate that you are who you claim to be."
+msgstr "Підключення аккаунтів, які у вас є на інших сайтах, дозволяє простіше знайти ваш профіль Liberapay, та допомагає підтвердити, що ви той, за кого ви себе видаєте."
+
+#, python-brace-format
+msgid "{0} owns the following accounts on other platforms:"
+msgstr "{0} володіє наступними аккаунтами на інших сайтах:"
+
+msgid "Name of the team"
+msgstr "Назва команди"
+
+msgid "Email of the team (optional)"
+msgstr "Адреса електронної пошти команди (не обов'язково)"
+
+#, python-brace-format
+msgid "Enable {0}limits on team takes{1}"
+msgstr "Активувати {0} межі на виручку команди {1}"
+
+msgid "Create"
+msgstr "Створити"
+
+msgid "Disconnect"
+msgstr "Відключити"
+
+msgid "This is not supported yet"
+msgstr "Не підтримується"
+
+msgid "Connect"
+msgstr "Підключити"
+
+msgid "Drop files here"
+msgstr "Перетягніть файли сюди"
+
+msgid "Processing dropped files…"
+msgstr "Обробка файлів…"
+
+msgid "Add a file"
+msgstr "Додати файл"
+
+msgid "Edit filename"
+msgstr "Редагувати ім'я файлу"
+
+msgid "Retry"
+msgstr "Повторити спробу"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "No"
+msgstr "Ні"
+
+msgid "Yes"
+msgstr "Так"
+
+msgid "Ok"
+msgstr "Ок"
+
+#, python-brace-format
+msgid "You have uploaded {n} document of this type:"
+msgid_plural "You have uploaded {n} documents of this type:"
+msgstr[0] "Ви завантажили {n} документ вказаного типу:"
+msgstr[1] "Ви завантажили {n} документів вказаного типу:"
+msgstr[2] "Ви завантажили {n} документи вказаного типу:"
+
+#, python-brace-format
+msgid "Document #{id} is awaiting validation."
+msgstr "Документ #{id} чекає перевірки."
+
+#, python-brace-format
+msgid "Document #{id} has been validated."
+msgstr "Документ #{id} перевірено."
+
+#, python-brace-format
+msgid "Document #{id} has been rejected: {refused_reason_type} - {refused_reason_message}."
+msgstr "Документ #{id} відхилено: {refused_reason_type} - {refused_reason_message}."
+
+msgid "If you need assistance you can send an email to support@liberapay.com."
+msgstr "Якщо вам потрібна допомога, надішліть листа на адресу support@liberapay.com."
+
+msgid "Occupation"
+msgstr "Рід занять"
+
+msgid "Your main professional activity."
+msgstr "Ваша основна професійна діяльність."
+
+msgid "Income Range"
+msgstr "Дохід"
+
+#, python-brace-format
+msgid "Less than {0}"
+msgstr "Менш ніж {0}"
+
+#, python-brace-format
+msgid "More than {0}"
+msgstr "Більш ніж {0}"
+
+#, python-brace-format
+msgid "Between {0} and {1}"
+msgstr "Між {0} та {1}"
+
+msgid "How much money you earn per year, approximately."
+msgstr "Скільки грошей ви заробляєте в рік, приблизно."
+
+msgid "Postal Address"
+msgstr "Поштова адреса"
+
+msgid "Identity Proof"
+msgstr "Посвідчення особи"
+
+msgid "Passport, or ID Card (front and back), or UK driving licence."
+msgstr "Паспорт, посвідчення особи (лицева та звортня сторони) або водійське посвідчення міжнародного зразка."
+
+msgid "Organization Information"
+msgstr "Інформація про організацію"
+
+msgid "Headquarters Address"
+msgstr "Адреса головного офісу"
+
+msgid "Articles of Association"
+msgstr "Статут"
+
+msgid "Certified articles of association (Statute) - formal memorandum stated by the entrepreneurs, in which the following information is mentioned: business name, activity, registered address, shareholding."
+msgstr "Прийнятий статут - формальний меморандум, прийнятий власниками, в якому вказана наступна інформація: найменування фірми, її діяльність, юридична адреса, тип акціонерного товариства."
+
+msgid "Registration Proof"
+msgstr "Свідоцтво про реєстрацію"
+
+msgid "Extract from the Company Register issued within the last three months."
+msgstr "Виписка з реєстру компаній за останні 3 місяці."
+
+msgid "Proof of registration from the official authority."
+msgstr "Доказ реєстраціі від офіційної особи."
+
+msgid "Shareholder Declaration"
+msgstr "Перелік власників"
+
+#, python-brace-format
+msgid "Please download and fill the {link_start}shareholder declaration form{link_end}."
+msgstr "Завантажте та заповніть {link_start} форму переліку власників {link_end}."
+
+msgid "Legal Representative Information"
+msgstr "Інформація про юридичного представника"
+
+msgid "The following fields are about the organization's legal representative (you, probably)."
+msgstr "Ці поля про юридичного представника організації (можливо, про вас)."
+
+msgid "Email"
+msgstr "Адреса електронної пошти"
+
+#, python-brace-format
+msgid "The following file formats are supported: {0}."
+msgstr "Підтримуються наступні формати файлів: {0}."
+
+#, python-brace-format
+msgid "The maximum size of each file is {0}MB."
+msgstr "Максимальний розмір кожного файлу {0} Мб."
+
+msgid "We need to know who you are in order to comply with financial regulations. Only authorized personnel will be able to see this information, we will not show it to other users or anyone else unless required by law."
+msgstr "Через фінансовий регламент нам потрібно знати, хто ви. Лише авторизований персонал зможе побачити цю інформацію, та ми не покажемо її іншим користувачам або іншим особам, крім випадків передбачених законом."
+
+msgid "Given Name"
+msgstr "Ім'я"
+
+msgid "Family Name"
+msgstr "Прізвище"
+
+msgid "Country (residence)"
+msgstr "Країна (проживання)"
+
+msgid "Country (nationality)"
+msgstr "Країна (громадянство)"
+
+msgid "Date of Birth"
+msgstr "Дата народження"
+
+msgid "YYYY-MM-DD"
+msgstr "РРРР-ММ-ДД"
+
+msgid "Are you acting as the representative of an organization?"
+msgstr "Ви є представником організації?"
+
+msgid "Yes, I represent a business or nonprofit."
+msgstr "Так, я представляю, бізнес або некомерційну організацію."
+
+msgid "Organization Type"
+msgstr "Тип організації"
+
+msgid "Business"
+msgstr "Бізнес"
+
+msgid "Organization Name"
+msgstr "Назва організації"
+
+#, python-brace-format
+msgid "I agree to {0}MangoPay's Terms of Service{1}"
+msgstr "Я згоден з {0}умовами користування MangoPay{1}"
+
+msgid "The following repositories are currently displayed on your profile:"
+msgstr "В даний момент у вашому профілі показані наступні репозитарії:"
+
+msgid "We can import a list of your team's repositories from:"
+msgstr "Ми можемо імпортувати перелік репозітаріїв вашої команди звідси:"
+
+msgid "We can import a list of your repositories from:"
+msgstr "Ми можемо імпортувати перелік репозітаріїв звідси:"
+
+msgid "username"
+msgstr "ім'я користувача"
+
+msgid "Go"
+msgstr "Далі"
+
+msgid "We've sent you a single-use login link. Check your inbox, open the provided link in a new tab, then come back to this page and click on the button below to carry on with what you wanted to do."
+msgstr "Ми надіслали вам одноразове посилання для входу. Перевірте вашу пошту, відкрийте надіслане посилання в новій вкладці, потім поверніться на цю сторінку та натисніть кнопку нижче, щоб продовжити робити те, що ви хотіли."
+
+msgid "Carry on"
+msgstr "Продовжити"
+
+#, python-brace-format
+msgid "You're still not logged in as {0}."
+msgstr "Ви все ще не увійшли як {0}."
+
+msgid "Email address"
+msgstr "Адреса електронної пошти"
+
+msgid "Password (optional)"
+msgstr "Пароль (необов'язково)"
+
+msgid "Leave the previous field empty if your account doesn't have a password, or if you've lost it. We'll send you a login link via email."
+msgstr "Не заповнюйте це поле, якщо у вашого аккаунту нема паролю або ви його забули. Ми надішлемо вам посилання для входу через електронну пошту."
+
+msgid "Members"
+msgstr "Учасники"
+
+msgid "View income shares"
+msgstr "Переглянути частку доходу"
+
+msgid "Introduction"
+msgstr "Вступ"
+
+msgid "Money"
+msgstr "Гроші"
+
+msgid "Teams"
+msgstr "Команди"
+
+msgid "Stats"
+msgstr "Статистика"
+
+msgid "Feeds"
+msgstr "Інформаційні стрічки"
+
+msgid "Contact"
+msgstr "Контакти"
+
+msgid "Security"
+msgstr "Безпека"
+
+msgid "Overview"
+msgstr "Огляд"
+
+msgid "Organizations"
+msgstr "Організації"
+
+msgid "Individuals"
+msgstr "Приватні особи"
+
+msgid "Unclaimed Donations"
+msgstr "Незатребовані пожертвування"
+
+msgid "Repositories"
+msgstr "Репозітарії"
+
+msgid "Social Networks"
+msgstr "Соціальні мережі"
+
+msgid "Name"
+msgstr "Ім'я"
+
+msgid "Avatar"
+msgstr "Аватар"
+
+msgid "Currencies"
+msgstr "Валюти"
+
+msgid "Goal"
+msgstr "Мета"
+
+msgid "Statement"
+msgstr "Опис"
+
+msgid "Privacy"
+msgstr "Приватність"
+
+msgid "Switch to another language"
+msgstr "Обрати іншу мову"
+
+#, python-brace-format
+msgid "({x_percent} translated)"
+msgstr "({x_percent} перекладено)"
+
+msgid "Help us translate Liberapay"
+msgstr "Допоможіть нам перекласти Liberapay"
+
+msgid "Profile"
+msgstr "Профіль"
+
+msgid "Giving"
+msgstr "Витрати"
+
+msgid "Receiving"
+msgstr "Прибутки"
+
+msgid "Wallet"
+msgstr "Гаманець"
+
+msgid "Withdraw money"
+msgstr "Зняти гроші"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Identity"
+msgstr "Ідентифікація"
+
+msgid "Emails"
+msgstr "Адреса електронної пошти"
+
+msgid "Widgets"
+msgstr "Віджети"
+
+msgid "Notifications"
+msgstr "Сповіщення"
+
+msgid "Create a new community"
+msgstr "Створити нову спільноту"
+
+msgid "Create a new team"
+msgstr "Створити нову команду"
+
+msgid "Please try again in a few minutes."
+msgstr "Спробуйте ще раз через декілька хвилин."
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Next"
+msgstr "Вперед"
+
+msgid "First"
+msgstr "На початок"
+
+msgid "Last"
+msgstr "До кінця"
+
+msgid "View More"
+msgstr "Показати ще"
+
+msgid "Print"
+msgstr "Друк"
+
+msgid "Setting a password allows you to log in directly, instead of waiting for a single-use link sent via email. Keep in mind that Liberapay is a financial service, use a strong password!"
+msgstr "Вказавши пароль, ви можете увійти одразу, а не чекати одноразове посилання в пошту. Пам'ятайте, що Liberapay працює з грошима, тому використовуйте стійкий пароль!"
+
+msgid "Current password"
+msgstr "Поточний пароль"
+
+msgid "New password"
+msgstr "Новий пароль"
+
+msgid "This new password is not safe"
+msgstr "Новий пароль не є безпечним"
+
+msgid "We have detected that your current password is easy to guess, and thus insecure."
+msgstr "Ми виявили, що ваш поточний пароль можна легко вгадати, його використання може бути небезпечним."
+
+msgid "Do you still want to use this password?"
+msgstr "Ви ще бажаєте користуватися цим паролем?"
+
+msgid "No, cancel"
+msgstr "Ні, відмовитися"
+
+msgid "People who contribute to the commons need you to support their work. Building free software, spreading free knowledge, these things take time and cost money, not only to do the initial work, but also to maintain it over time."
+msgstr "Людям, які роблять внесок у розвиток суспільства, потрібні ви для того, щоб підтримувати їх працю. Створення безкоштовного програмного забезпечення, розповсюдження вільних знань - ці речі вимагають часу та коштують грошей, та не тільки для того, щоб почати роботу, але і мати можливість продовжувати її."
+
+msgid "Liberapay's recurrent donations system is designed to provide a stable crowdfunded basic income to creators, enabling them to keep doing great work that benefits everyone. Ready to contribute? Then let's get started:"
+msgstr "Система періодичних пожертвувань Liberapay створена для того, щоб забезпечити стабільний базовий прибуток авторам від краудфандингу, дозволяючи їм продовжувати займатися їх прекрасною справою, від котрої усі в виграші. Готові зробити пожертвування? Тоді почнемо:"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Address (second line)"
+msgstr "Адреса (друга строка)"
+
+msgid "City"
+msgstr "Місто"
+
+msgid "Region"
+msgstr "Регіон"
+
+msgid "Postal Code"
+msgstr "Поштовий індекс"
+
+msgid "Alphanumeric (with no spaces)"
+msgstr "Тільки цифри та літери (без пробілів)"
+
+msgid "Country"
+msgstr "Країна"
+
+msgid "Patrons"
+msgstr "Спонсори"
+
+msgid "Income"
+msgstr "Прибуток"
+
+msgid "per week"
+msgstr "в тиждень"
+
+msgid "Pledges"
+msgstr "Подарунки"
+
+msgid "Sum"
+msgstr "Сума"
+
+msgid "View"
+msgstr "Переглянути"
+
+msgid "The changes have been saved."
+msgstr "Зміни були збережено."
+
+#, python-brace-format
+msgid "Goal: {0}"
+msgstr "Мета: {0}"
+
+#, python-brace-format
+msgid "Income: {0}/week"
+msgstr "Прибуток: {0}/тиждень"
+
+msgid "Mission accomplished!"
+msgstr "Мета досягнута!"
+
+#, python-brace-format
+msgid "Joined {0} ago."
+msgstr "Приєднався {0} тому."
+
+#, python-brace-format
+msgid "Closed {0} ago."
+msgstr "Закрито {0} тому."
+
+#, python-brace-format
+msgid "{0} doesn't publish how much they give."
+msgstr "{0} не публікує інформацію про те, як забагато вони віддають."
+
+#, python-brace-format
+msgid "{0} gives {1} per week."
+msgstr "{0} віддає {1} в тиждень."
+
+msgid "This user doesn't accept donations."
+msgstr "Цей користувач не приймає пожертвування."
+
+#, python-brace-format
+msgid "{0} has {n} patron."
+msgid_plural "{0} has {n} patrons."
+msgstr[0] "У {0} є {n} спонсор."
+msgstr[1] "{0} має {n} спонсора."
+msgstr[2] "У {0} є {n} спонсорів."
+
+#, python-brace-format
+msgid "{0}'s goal is to receive {1} per week."
+msgstr "Мета {0} - отримати {1} в тиждень."
+
+#, python-brace-format
+msgid "{0} receives {1} per week from {n} patron."
+msgid_plural "{0} receives {1} per week from {n} patrons."
+msgstr[0] "{0} отримує {1} в тиждень від {n} спонсора."
+msgstr[1] "{0} отримує {1} в тиждень від {n} спонсорів."
+msgstr[2] "{0} отримує {1} в тиждень від {n} спонсорів."
+
+#, python-brace-format
+msgid "Donating ({amount})"
+msgstr "Вже спонсоруєте ({amount})"
+
+msgid "Donate"
+msgstr "Підтримати"
+
+#, python-brace-format
+msgid "{platform} rejected our request to access your data. Reconnecting your {platform} account should fix the problem."
+msgstr "{platform} відхилив наш запит на доступ до ваших даних. Повторне підключення облікового запису {platform} має вирішити проблему."
+
+msgid "Reconnect"
+msgstr "Повторне підключення"
+
+msgid "(fork)"
+msgstr "(форк)"
+
+msgid "Updated this week"
+msgstr "Оновлено на цьому тижні"
+
+#, python-brace-format
+msgid "Updated {0} ago"
+msgstr "Оновлено {0} тому"
+
+msgid "Unlist"
+msgstr "Виключити з переліку"
+
+msgid "Show on your profile"
+msgstr "Показати свій профіль"
+
+msgid "Pledge"
+msgstr "Подарунок"
+
+msgid "You are in sandbox mode, do not input any real payment or personal data!"
+msgstr "Ви знаходитесь в режимі пісочниці, не вводьте жодних реальних платежів або персональні дані!"
+
+msgid "Search Liberapay"
+msgstr "Пошук по Liberapay"
+
+msgid "Log In or Create Account"
+msgstr "Увійти або створити аккаунт"
+
+msgid "Sign out"
+msgstr "Вийти"
+
+msgid "Please input your email address:"
+msgstr "Введіть вашу адресу електронної пошти:"
+
+msgid "and select your preferred currency:"
+msgstr "та оберіть потрібну валюту:"
+
+#, python-brace-format
+msgid "By creating a Liberapay account you accept our {0}Terms of Service{1}."
+msgstr "Створюючи аккаунт в Liberapay, ви приймаєте наші {0}умови використання{1}."
+
+msgid "Enter a username"
+msgstr "Введіть ім'я користувача"
+
+msgid "Invite"
+msgstr "Запросити"
+
+msgid "Explore teams"
+msgstr "Перелік команд"
+
+msgid "About teams"
+msgstr "Про команди"
+
+#, python-brace-format
+msgid "Your nominal take from the {0} team is limited to {1} this week. {2}Why?{3}"
+msgstr "Ваша номінальна виручка від команди {0} обмежена {1} цього тижня. {2}Чому?{3}"
+
+msgid "Last Payday"
+msgstr "Останній день виплат"
+
+msgid "Next Payday"
+msgstr "Наступний день виплат"
+
+msgid "Member"
+msgstr "Учасник"
+
+msgid "Nominal Take"
+msgstr "Номінальна виручка"
+
+msgid "Actual Take"
+msgstr "Реальна виручка"
+
+msgid "Update my nominal take"
+msgstr "Оновити мою номінальну виручку"
+
+msgid "Unclaimed income stays in the wallets of donors, it does not accrue in the team account. As teams are not legal entities, we cannot hold money in their names."
+msgstr "Нерозподілений дохід залишається в гаманцях жертводавців, та накопичується на аккаунті команді. Так як команди не є юридичними особами, ми не можемо зберігати гроші на їх аккаунтах."
+
+msgid "Leftover"
+msgstr "Залишок"
+
+#, python-brace-format
+msgid "You are currently donating {money_amount} per week to {name}, but they no longer accept donations in {currency}. You can input a new amount in {new_currency} below, or stop the donation."
+msgstr "В даний момент ви жертвуєте {money_amount} в тиждень для {name}, але він/вона більше не приймає пожертвування в валюті {currency}. Ви можете ввести нове значення в валюти {new_currency}нижче або припинити робити пожертвування."
+
+msgid "Modify"
+msgstr "Змінити"
+
+msgid "Stop"
+msgstr "Зупинити"
+
+#, python-brace-format
+msgid "You are currently donating {money_amount} per week to {name}, but they no longer accept donations in {currency}. You can select or input a new amount in {new_currency} below, or stop the donation by clicking on the Stop button."
+msgstr "В даний момент ви жертвуєте {money_amount} в тиждень для {name}, але він або вона більше не приймає пожертвування в валюті {currency}. Ви можете обрати або ввести нове значення в валюті {new_currency} або припинити робити пожертвування, натиснувши кнопку Зупинити."
+
+#, python-brace-format
+msgid "You are currently donating {0} per week to {1}. You can select or input a different amount below, or stop the donation by clicking on the Stop button."
+msgstr "В даний момент ви робите пожертвування для {1} на {0} в тиждень. Ви можете обрати або ввести іншу суму нижче, або припинити робити пожертвування, натиснувши кнопку Зупинити."
+
+msgid "Please select or input an amount:"
+msgstr "Будь ласка оберіть або введіть суму:"
+
+msgid "Amount"
+msgstr "Сума"
+
+msgid "per month"
+msgstr "в місяць"
+
+msgid "per year"
+msgstr "в рік"
+
+#, python-brace-format
+msgid "{0} per week ~ {1} per month ~ {2} per year"
+msgstr "{0} в тиждень ~ {1}в місяць ~ {2} в рік"
+
+msgid "Custom"
+msgstr "Довільно"
+
+msgid "Modify the donation"
+msgstr "Змінити розмір пожертвування"
+
+msgid "Next step →"
+msgstr "Наступний крок →"
+
+msgid "Stop the donation"
+msgstr "Припинити робити пожертвування"
+
+msgid "Subscribe"
+msgstr "Підписатися"
+
+#, python-brace-format
+msgid "Subscribe to updates from {0}?"
+msgstr "Підписатися на оновлення від {0}?"
+
+msgid "← Go back"
+msgstr "← Назад"
+
+msgid "Please confirm"
+msgstr "Підтвердити дію"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Dashboard"
+msgstr "Панель керування"
+
+#, python-brace-format
+msgid "Donate to {0} via Liberapay"
+msgstr "Робіть пожертвування для {0} за допомогою Liberapay"
+
+#, python-brace-format
+msgid "Support {username}'s work with a recurrent donation."
+msgstr "Підтримайте роботу {username} за допомогою періодичних пожертвувань."
+
+#, python-brace-format
+msgid "Donate to {0}"
+msgstr "Зробити пожертвування для {0}"
+
+msgid "This account is temporarily suspended, donations to it will not be processed."
+msgstr "Цей аккаунт тимчасово вимкнений, пожертвування для нього не обробляються."
+
+#, python-brace-format
+msgid "{0} currently receives {1} per week, they need your help to reach their funding goal ({2} per week)."
+msgstr "В даний момент {0} отримує {1} в тиждень, йому або їй потрібна ваша допомога, щоб досягти мети фінансування ({2} в тиждень)."
+
+msgid "Be the first to contribute!"
+msgstr "Будьте першими, хто зробить пожертвування!"
+
+#, python-brace-format
+msgid "{0} currently receives {1} per week."
+msgstr "В даний момент {0} отримує {1} в тиждень."
+
+msgid "Recipient Identity"
+msgstr "Ідентифікація отримувача"
+
+#, python-brace-format
+msgid "We have confirmed through an automated verification process that {0} has control of the following accounts on other platforms:"
+msgstr "Автоматичний процес перевірки підтверджує, що {0} володіє наступними аккаунтами на інших сайтах:"
+
+msgid "Frequently Asked Questions"
+msgstr "Поширені запитання"
+
+msgid "What payment methods are available?"
+msgstr "Які методи оплати доступні?"
+
+msgid "We currently support most credit and debit cards (VISA and MasterCard), as well as bank wires (in euros) and direct debits (SEPA only). More options will be added in the future."
+msgstr "В даний момент ми підтримуємо більшість кредитних та дебетових карт (VISA та MasterCard), а також банківські перекази (в євро) та пряме дебетування (тільки в єдиній зоні платежів в євро (SEPA)). В майбутньому буде додано більше варіантів оплати."
+
+msgid "How do recurrent donations work?"
+msgstr "Як працюють періодичні пожертвування?"
+
+msgid "Can I make a one-time donation?"
+msgstr "Можу я зробити одноразове пожертвування?"
+
+msgid "No, but you can stop your donation at any time, and it will de facto cease if you don't top up your account when needed."
+msgstr "Ні, але ви можете припинити робити пожертвування в будь-який момент, і це фактично відбудеться, якщо ви не поповните ваш аккаунт завчасно."
+
+msgid "Is this platform legit and secure?"
+msgstr "Цей сайт законний та безпечний?"
+
+#, python-brace-format
+msgid "Yes. Liberapay is run by a non-profit organisation {0}legally registered{1} in France, we comply with the European Union's financial regulations, and the security of our service is of paramount importance to us."
+msgstr "Так. Liberapay створений некомерційною організацією, {0}офіційно зареєстрований{1} в Франції, ми дотримуємося фінансового регламенту Євросоюзу, а безпека нашого сервісу грає для нас першорядну роль."
+
+#, python-brace-format
+msgid "We were unable to get an avatar for you from {0}."
+msgstr "Ми не змогли завантажити аватар для вас з {0}."
+
+#, python-brace-format
+msgid "Your new avatar URL is: {0}"
+msgstr "URL вашого нового аватара: {0}"
+
+msgid "Modify your Libravatar"
+msgstr "Змінити свій Libravatar"
+
+msgid "What is Libravatar?"
+msgstr "Що таке Libravatar?"
+
+msgid "Avatar source"
+msgstr "Джерело аватара"
+
+msgid "Avatar email (for Libravatar only)"
+msgstr "Адреса електронної пошти аватара (тільки для Libreavatar)"
+
+msgid "The submitted settings are incoherent."
+msgstr "Надіслані налаштунки не узгоджені."
+
+#, python-brace-format
+msgid "You currently receive the equivalent of {money_amount} per week from donations in foreign currencies. These donations will not be converted to your main currency."
+msgstr "Ви вже отримуєте еквівалент {money_amount} в тиждень від пожертвувань в іноземних валютах. Ці пожертвування не будуть конвертовані в вашу основну валюту."
+
+msgid "Which currencies should your donors be allowed to send you, and which one do you prefer?"
+msgstr "В яких валютах ваші спонсори можуть надсилати, та якій ви надаєте перевагу?"
+
+msgid "accept"
+msgstr "прийняти"
+
+msgid "prefer"
+msgstr "надати перевагу"
+
+msgid "Accepting foreign currencies can complicate things for you, but rejecting them can discourage some donors."
+msgstr "Можливість приймати іноземні валюти можуть ускладнити вам життя, але якщо відхиляти їх, то це може збентежити деяких спонсорів."
+
+msgid ""
+"Warning: Doing this will remove all the tips you are currently receiving.\n"
+"\n"
+"That cannot be undone!"
+msgstr ""
+"Увага: Ця дія прибере увесь дохід, який ви отримуєте.\n"
+"\n"
+"Цю операцію не можна скасувати!"
+
+msgid "I'm grateful for gifts, but don't have a specific funding goal."
+msgstr "Я вдячний за пожертвування, але в мене нема певної мети фінансування."
+
+msgid "I'm here as a patron."
+msgstr "Я тут як спонсор."
+
+msgid "I'm here as a patron, and politely decline to receive gifts."
+msgstr "Я тут як спонсор та люб'язно відмовляюся приймати пожертвування."
+
+#, python-brace-format
+msgid "My goal is to receive {0}"
+msgstr "Моя мета - отримувати {0}"
+
+msgid "We're grateful for gifts, but don't have a specific funding goal."
+msgstr "Ми вдячні за пожертвування, але у нас нема певної мети фінансування."
+
+msgid "We're here as a patron."
+msgstr "Ми тут як спонсори."
+
+msgid "We're here as a patron, and politely decline to receive gifts."
+msgstr "Ми тут як спонсори та люб'язно відмовляємося приймати пожертвування."
+
+#, python-brace-format
+msgid "Our goal is to receive {0}"
+msgstr "Наша мета - отримувати {0}"
+
+msgid "Your privacy settings have been changed."
+msgstr "Налаштунки приватності змінено."
+
+msgid "Admin override is on.*"
+msgstr "Налаштування примусово задано адміністрацією сайту.*"
+
+msgid "Save changes"
+msgstr "Зберегти зміни"
+
+msgid "*The referencing of Liberapay profiles is subject to admin approval."
+msgstr "*Посилання на профілі Liberapay здійснюється з дозволу адміністрації сайту."
+
+#, python-brace-format
+msgid "The submitted summary is too long ({0} > {1})."
+msgstr "Відправлений опис дуже довгий ({0} > {1})."
+
+msgid "You haven't saved your changes, are you sure you want to discard them?"
+msgstr "Незбережені зміни будуть втрачені, ви впевнені, що бажаєте продовжити?"
+
+msgid "This is a preview."
+msgstr "Це попередній огляд."
+
+msgid "Excerpt that will be used in social media:"
+msgstr "Витримка, яка буде використовуватися в соціальних медіа:"
+
+msgid "Describe your work, why you're asking for donations, etc. We need both a short summary and a full statement."
+msgstr "Опишіть вашу роботу, чому ви просите робити пожертвування та інше. Нам потрібен як короткий, так і повний опис."
+
+msgid "Liberapay allows you to internationalize your texts. Use the selector below to switch between languages."
+msgstr "Liberapay дозволяє робити ваші тексти міжнародними. Використовуйте перемикач нижче, щоб обрати мову."
+
+#, python-brace-format
+msgid "Current language: {0}"
+msgstr "Поточна мова: {0}"
+
+msgid "Short description"
+msgstr "Короткий опис"
+
+msgid "Full statement"
+msgstr "Повний опис"
+
+msgid "Markdown supported."
+msgstr "Підтримується Markdown."
+
+msgid "What is Markdown?"
+msgstr "Що таке Markdown?"
+
+msgid "Preview"
+msgstr "Попередній огляд"
+
+msgid "Switch to another language:"
+msgstr "Перемкнути на іншу мову:"
+
+msgid "Switch"
+msgstr "Перемкнути"
+
+msgid "Username"
+msgstr "Ім'я користувача"
+
+msgid "A unique name, required for users who wish to receive donations."
+msgstr "Унікальне ім'я, потрібне користувачам хто бажає отримувати пожертвування."
+
+#, python-brace-format
+msgid "Maximum length is {0}."
+msgstr "Максимальна довжина - {0}."
+
+msgid "Allowed characters: latin alphanumerics, dots (.), dashes (-), and underscores (_)."
+msgstr "Дозволені символи: латинські буквено-цифрові символи, крапки (.), тире (-), та підкреслення (_)."
+
+msgid "Have you linked to your Liberapay profile from other websites? Be sure to update those links!"
+msgstr "Ви вже зв'язали профіль Liberapay з іншими сайтами? Не забудьте оновити ці посилання!"
+
+msgid "Name (optional)"
+msgstr "Ім'я (необов'язково)"
+
+msgid "A name to show alongside your username on your public profile page. It doesn't have to be your legal name."
+msgstr "Ім'я яке відображатиметься поруч з іменем користувача на вашій публічної сторінці. Це не повинно бути вашим юридичним ім'ям."
+
+msgid "The full name of your project or organization. It will be shown alongside the username on the public profile page."
+msgstr "Повне ім'я вашого проекту або організації. Воно буде відображено поруч з іменем користувача на публичної сторінці профілю."
+
+msgid "Allowed characters: alphanumerics, spaces, and punctuation."
+msgstr "Дозволені символи: буквено-цифрові, пробіли та пунктуація."
+
+msgid "Email settings"
+msgstr "Налаштування електронної пошти"
+
+msgid "Email Address (Private)"
+msgid_plural "Email Addresses (Private)"
+msgstr[0] "Адреса електронної пошти (Особиста)"
+msgstr[1] "Адреси електронної пошти (Особисті)"
+msgstr[2] "Адреси електронної пошти (Особистих)"
+
+msgid "Primary"
+msgstr "Основна"
+
+msgid "Remove"
+msgstr "Видалити"
+
+msgid "Unverified"
+msgstr "Непідтверджена"
+
+msgid "Resend email"
+msgstr "Відправити листа ще раз"
+
+msgid "Verified"
+msgstr "Підтверджено"
+
+msgid "Set as primary"
+msgstr "Встановити основним"
+
+msgid "Add"
+msgstr "Додати"
+
+msgid "Send me notifications via email:"
+msgstr "Надсилати повідомлення поштою:"
+
+msgid "Language"
+msgstr "Мова"
+
+#, python-brace-format
+msgid "The {language} translation of Liberapay is not yet complete, you may receive emails in English instead."
+msgstr "Переклад Liberapay на {language} ще не завершено, тому ви можете отримувати листи англійською мовою."
+
+msgid "You have already added and verified this address."
+msgstr "Ви вже додали та підтвердили цю адресу."
+
+#, python-brace-format
+msgid "A verification email has been sent to {0}."
+msgstr "Листа для підтвердження надіслано на {0}."
+
+msgid "Your notification settings have been changed."
+msgstr "Налаштування повідомлень змінено."
+
+msgid "Success!"
+msgstr "Вийшло!"
+
+msgid "Your email address is now verified."
+msgstr "Вашу адресу електронної пошти підтверджено."
+
+msgid "Address Taken"
+msgstr "Адреса зайнята"
+
+msgid "This email address is already connected to a different Liberapay account."
+msgstr "Ця адреса електронної пошти вже зв'язана з іншим аккаунтом Liberapay."
+
+msgid "Already Verified"
+msgstr "Вже підтверджено"
+
+msgid "This email address has already been verified."
+msgstr "Цю адресу електронної пошти вже підтверджено."
+
+msgid "Expired"
+msgstr "Термін дії закінчився"
+
+msgid "The verification code has expired."
+msgstr "Термін дії коду підтвердження закінчився."
+
+msgid "Failure"
+msgstr "Помилка"
+
+msgid "The verification code is invalid."
+msgstr "Неправильний код підтвердження."
+
+msgid "Missing Info"
+msgstr "Неповні дані"
+
+msgid "Please check that the link you clicked on or copy-pasted hasn't been truncated or altered in any way."
+msgstr "Перевірте, чи посилання, на яке ви натиснули або скопіювали, не обрізано або якимось чином змінено."
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Manage your email addresses"
+msgstr "Керування адресами електронної пошти"
+
+msgid "Liberapay needs your support"
+msgstr "Liberapay потрібна ваша підтримка"
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments and is only funded by the donations to {0}its own account{1}, please consider chipping in:"
+msgstr "Liberapay не бере комісію з платежів та фінансується тільки за рахунок пожертвувань на {0}особистий рахунок{1}, і ми були б раді вашій фінансовій підтримці:"
+
+msgid "Support Liberapay"
+msgstr "Підтримати Liberapay"
+
+msgid "Building Liberapay is a lot of work, and there still is much to do, but our developers, translators, and other contributors are severely underpaid, and it's slowing down our progress."
+msgstr "Працювати над Liberapay - важка праця та й ще багато чого доведеться зробити, але нашим розробникам, перекладачам та іншим учасникам платять дуже замало, та це сповільнює наш прогрес."
+
+#, python-brace-format
+msgid "You give {0} per week."
+msgstr "Ви віддаєте {0} в тиждень."
+
+#, python-brace-format
+msgid "You have {0} in your Liberapay wallet."
+msgstr "У вашому гаманці Liberapay {0}."
+
+#, python-brace-format
+msgid "Your donations are only funded for another week."
+msgid_plural "Your donations are funded for another {n} weeks."
+msgstr[0] "Ваші пожертвування забезпечені грошами тільки на наступний тиждень."
+msgstr[1] "Ваші пожертвування забезпечені грошами тільки на {n} наступні тижні."
+msgstr[2] "Ваші пожертвування забезпечені грошами тільки на {n} наступних тижнів."
+
+#, python-brace-format
+msgid "Your donations in {currency} are only funded for another week."
+msgid_plural "Your donations in {currency} are funded for another {n} weeks."
+msgstr[0] "Ваші пожертвування в {currency} забезпечені тільки на наступний тиждень."
+msgstr[1] "Ваші пожертвування в {currency} забезпечені тільки на {n} наступні тижні."
+msgstr[2] "Ваші пожертвування в {currency} забезпечені тільки на {n} наступних тижнів."
+
+msgid "You need to transfer money to your wallet to fund your donations."
+msgstr "Вам потрібно перевести гроші на гаманець, щоб забезпечити пожертвування грошами."
+
+#, python-brace-format
+msgid "You need to transfer money to your wallet to fund your donations in {currency}."
+msgstr "Вам потрібно перевести гроші в ваш гаманець, щоб забезпечити ваші пожертвування в валюті {currency}."
+
+#, python-brace-format
+msgid "Your donations are funded by your income: you receive {income} and give back {donations_amount} (per week)."
+msgstr "Ваші пожертвування забезпечуються вашим доходом: ви отримуєте {income} та віддаєте {donations_amount} (в тиждень)."
+
+#, python-brace-format
+msgid "Your donations in {currency} are funded by your income: you receive {income} and give back {donations_amount} (per week)."
+msgstr "Ваші пожертвування в валюті {currency} забезпечуються вашим доходом: ви отримуєте {income} та віддаєте {donations_amount} (в тиждень)."
+
+msgid "Recipient"
+msgstr "Отримувач"
+
+msgid "Created"
+msgstr "Створено"
+
+msgid "Modified"
+msgstr "Змінено"
+
+msgid "Active?"
+msgstr "Активно?"
+
+msgid "No: the donee hasn't filled the identity form"
+msgstr "Ні: отримувач не заповнив форму ідентифікації"
+
+msgid "No: the donee's account is temporarily suspended"
+msgstr "Ні: аккаунт отримувача тимчасово деактивовано"
+
+msgid "No: the donee's account is closed"
+msgstr "Ні: аккаунт отримувача закрито"
+
+msgid "No: the recipient no longer accepts donations"
+msgstr "Ні: отримувач більше не приймає пожертвування"
+
+msgid "No: insufficient funds"
+msgstr "Ні: не вистачає коштів"
+
+msgid "Recently Cancelled"
+msgstr "Недавно відхилені"
+
+msgid "within the last 30 days"
+msgstr "за останні 30 днів"
+
+msgid "Cancelled"
+msgstr "Відхилено"
+
+msgid "Are you sure you want to change the type of your account? For legal reasons we will have to create a new account for you in our payment partner's system, and transfer the money from your old account."
+msgstr "Ви впевнені, що бажаєте змінити тип аккаунту? Через юридичні причини нам доведеться створити для вас новий аккаунт в платіжній системі наших партнерів, та нарахувати гроші з вашого старого аккаунту."
+
+msgid "We can't change the type of your account during payday, please try again in a few minutes."
+msgstr "Ми не можемо змінити тип аккаунту в час дня виплат, спробуйте ще раз через декілька хвилин."
+
+msgid "Are you sure you want to change your identity information? If you do, you may have to go through the identity verification process again."
+msgstr "Ви впевнені, що бажаєте змінити вашу особисту інформацію? В цьому випадку вам мабуть знадобиться пройти ідентифікацію особистості ще раз."
+
+msgid "You haven't filled all the required fields."
+msgstr "Ви не заповнили усі обов'язкові поля."
+
+msgid "Invalid date of birth."
+msgstr "Неправильна дата народження."
+
+msgid "Your identity information has been updated."
+msgstr "Особиста інформація оновлена."
+
+msgid "Your identity information has been registered."
+msgstr "Особиста інформація зареєстрована."
+
+msgid "You have to agree to MangoPay's Terms of Service."
+msgstr "Вам необхідно прийняти умови обслуговування MangoPay."
+
+msgid "JavaScript is required"
+msgstr "Потрібна підтримка JavaScript"
+
+msgid "Level 2"
+msgstr "Рівень 2"
+
+msgid "You have completed the identity verification process, the amount of money you can give and receive per year is no longer limited."
+msgstr "Ви завершили процес підтвердження особистості, та сума грошей, яку ви можете віддавати та отримувати в рік більше не обмежена."
+
+#, python-brace-format
+msgid "If you give more than {0} in a year, or receive more than {1} in a year, or if your account shows signs of suspicious activity, then you will have to provide additional information:"
+msgstr "Якщо ви віддаєте більше {0} в рік, або отримуєте більше {1} в рік, або у вашого аккаунту помічені ознаки підозрілої активності, то вам необхідно надати додаткову інформацію:"
+
+msgid "Income Shares"
+msgstr "Розподіл доходу"
+
+#, python-brace-format
+msgid "{0} receives {1} per week"
+msgstr "{0} отримує {1} в тиждень"
+
+msgid "You can't receive money until you've filled the identity form in your account settings."
+msgstr "Ви не можете отримувати гроші доти поки не заповните форму ідентифікації в налаштуваннях аккаунту."
+
+#, python-brace-format
+msgid "You are not a member of the {0} team."
+msgstr "Ви не є учасником команди {0}."
+
+#, python-brace-format
+msgid "Your take is now {0} (you can't go higher this week)."
+msgstr "Ваша виручка в даний момент складає {0} (ви не можете отримувати більше на цьому тижні)."
+
+#, python-brace-format
+msgid "Your take is now {0}."
+msgstr "Ваша виручка в даний момент складає {0}."
+
+#, python-brace-format
+msgid "{username}'s profile"
+msgstr "Профіль {username}"
+
+msgid "Edit"
+msgstr "Редагувати"
+
+msgid "History"
+msgstr "Історія"
+
+#, python-brace-format
+msgid "{0} joined {1} ago."
+msgstr "{0} приєднався {1} тому."
+
+msgid "No data to show."
+msgstr "Дані для відображення відсутні."
+
+msgid "View income history"
+msgstr "Переглянути історію доходів"
+
+msgid "Euros Received Per Week"
+msgstr "Отримано євро в тиждень"
+
+msgid "weeks"
+msgstr "тижні"
+
+msgid "Number of Patrons Per Week"
+msgstr "Кількість спонсорів в тиждень"
+
+msgid "Invoice documents are private."
+msgstr "Документи з рахунками конфіденційні."
+
+msgid "The message is too long."
+msgstr "Повідомлення занадто довге."
+
+#, python-brace-format
+msgid "Invoice #{0}"
+msgstr "Рахунок #{0}"
+
+msgid "Please input a short message explaining why you are rejecting this invoice:"
+msgstr "Введіть невеличке повідомлення, яке пояснює, чому ви відмовляєтесь від рахунку:"
+
+msgid "Short explanation"
+msgstr "Коротке пояснення"
+
+msgid "Reject"
+msgstr "Відмовитися"
+
+msgid "The invoice is ready, please check that everything is correct, then click the button below to send it."
+msgstr "Рахунок готовий, перевірте що все правильно, після чого натисніть на кнопку нижче, щоб відправити його."
+
+msgid "This invoice has been paid."
+msgstr "Рахунок сплачено."
+
+msgid "This invoice has been rejected."
+msgstr "Рахунок відхилено."
+
+#, python-brace-format
+msgid "From: {0}"
+msgstr "Від: {0}"
+
+#, python-brace-format
+msgid "To: {0}"
+msgstr "До: {0}"
+
+#, python-brace-format
+msgid "Date: {0}"
+msgstr "Дата: {0}"
+
+#, python-brace-format
+msgid "Amount: {0}"
+msgstr "Сума: {0}"
+
+msgid "Details:"
+msgstr "Подробиці:"
+
+msgid "Documents:"
+msgstr "Документи:"
+
+msgid "Download"
+msgstr "Завантажити"
+
+msgid "Send"
+msgstr "Відправити"
+
+msgid "Accept and Pay"
+msgstr "Прийняти та сплатити"
+
+#, python-brace-format
+msgid "Message: {0}"
+msgstr "Повідомлення: {0}"
+
+#, python-brace-format
+msgid "Status: {0}"
+msgstr "Статус: {0}"
+
+#, python-brace-format
+msgid "Invoices - {username}"
+msgstr "Рахунки - {username}"
+
+msgid "Nothing to show."
+msgstr "Нема даних для відображення."
+
+#, python-brace-format
+msgid "You are not allowed to invoice {0}."
+msgstr "Ви не можете виставити рахунок {0}."
+
+msgid "The description is too short."
+msgstr "Опис дуже короткий."
+
+msgid "The description is too long."
+msgstr "Опис дуже довгий."
+
+msgid "The details are too long."
+msgstr "Докладний опис дуже довгий."
+
+#, python-brace-format
+msgid "Invoice {someone}"
+msgstr "Рахунок для {someone}"
+
+msgid "Nature"
+msgstr "Тип"
+
+msgid "(Liberapay only supports one kind of invoice for now.)"
+msgstr "(В даний момент Liberapay підтримує тільки один тип рахунку.)"
+
+msgid "Description"
+msgstr "Опис"
+
+msgid "A short description of the invoice"
+msgstr "Короткий опис рахунку"
+
+msgid "Details (optional)"
+msgstr "Деталі (необов'язково)"
+
+msgid "Details of the invoice (e.g. the breakdown of the amount into its components)"
+msgstr "Деталі рахунку (наприклад розбивка загальної суми на проміжні)"
+
+msgid "Documents (private)"
+msgstr "Документи (особисті)"
+
+msgid "A reimbursement request is more likely to be accepted if you provide proof that the expense actually happened."
+msgstr "Запит на повернення грошей буде прийнято з більшою вірогідністю, якщо ви надасте докази того, що збиток було дійсно заподіяно."
+
+#, python-brace-format
+msgid "Only the administrators of {0} will be able to download these files."
+msgstr "Тільки адміністратори {0} можуть завантажувати ці файли."
+
+#, python-brace-format
+msgid "Allowed file extensions: {0}. Maximum file size: {1}MB."
+msgstr "Дозволені розширення файлів: {0}. Максимальний розмір файлів: {1} Мб."
+
+msgid "We will not store these documents forever, archiving them for the long term is your responsibility."
+msgstr "Ми не зберігаємо ці документи постійно, тому відповідальність за їх збереження для архіву покладається на вас."
+
+msgid "You are not invited to join this team."
+msgstr "Вас не запрошували в цю команду."
+
+msgid "You have already accepted this invitation."
+msgstr "Ви вже прийняли це запрошення."
+
+msgid "You have already refused this invitation."
+msgstr "Ви вже відмовились від цього запрошення."
+
+msgid "You are not a member of this team."
+msgstr "Ви не є учасником цієї команди."
+
+msgid "User not found."
+msgstr "Користувача(-ки) не знайдено."
+
+msgid "A team can't join a team"
+msgstr "Команда не може приєднатися до команди"
+
+msgid "You can't invite an inactive user to join a team."
+msgstr "Ви не можете запросити неактивного користувача в команду."
+
+#, python-brace-format
+msgid "{0} has already been invited to join this team {1} ago."
+msgstr "{0} вже запросив в цю команду {1} тому."
+
+#, python-brace-format
+msgid "{0} has already refused to join this team {1} ago."
+msgstr "{0} вже відмовився вступати в цю команду {1} тому."
+
+#, python-brace-format
+msgid "{0} has been invited to the team."
+msgstr "{0} запрошений в команду."
+
+#, python-brace-format
+msgid "{0} is already a member of this team."
+msgstr "{0} вже є учасником цієї команди."
+
+msgid "Are you sure you want to leave this team?"
+msgstr "Ви впевнені, що бажаєте покинути команду?"
+
+msgid "You are now a member of the team."
+msgstr "Ви стали учасником команди."
+
+msgid "Mark all notifications as read"
+msgstr "Відмітити усі повідомлення як прочитані"
+
+msgid "No notifications to show."
+msgstr "Немає сповіщень для показу."
+
+#, python-brace-format
+msgid "liberapay_receipt_{number}"
+msgstr "рахунок_liberapay_{number}"
+
+msgid "Receipt"
+msgstr "Рахунок"
+
+#, python-brace-format
+msgid "We confirm the receipt of a transfer initiated by {payer} on {date}."
+msgstr "Ми підтверджуємо отримання переказу, відправленого {payer} в {date}."
+
+#, python-brace-format
+msgid "Of the {0} that were sent, {1} went into the account of {owner_name} ({link}), and {2} were paid in transaction fees."
+msgstr "З {0}, які ми відправили, {1} прийшли на аккаунт {owner_name} ({link}), та {2} були сплачені у вигляді комісії."
+
+msgid "Beneficiaries"
+msgstr "Отримувачі"
+
+#, python-brace-format
+msgid "The money will fund the donations of {name} on Liberapay. The table below shows the donations as they were when the payment was initiated ({datetime}, UTC)."
+msgstr "Гроші підуть на фінансування пожертвувань для {name} в Liberapay. Таблиця нижче показує пожертвування в порядку їх надходження ({datetime}, UTC)."
+
+msgid "Amount per week"
+msgstr "Кількість в тиждень"
+
+msgid "Payment Details"
+msgstr "Деталі платежу"
+
+#, python-brace-format
+msgid "Payment method: {0}"
+msgstr "Спосіб оплати: {0}"
+
+#, python-brace-format
+msgid "Debited card: {number} ({brand}, {country})"
+msgstr "Карта списання: {number} ({brand}, {country})"
+
+#, python-brace-format
+msgid "Debited account: {0}"
+msgstr "Аккаунт списання: {0}"
+
+#, python-brace-format
+msgid "Execution date: {0}"
+msgstr "Дата виконання: {0}"
+
+#, python-brace-format
+msgid "Transaction ID: {0}"
+msgstr "ID транзакції: {0}"
+
+msgid "This document is not an invoice."
+msgstr "Цей документ не є рахунком."
+
+#, python-brace-format
+msgid "{0} receives {1} per week."
+msgstr "{0} отримує {1} в тиждень."
+
+msgid "You are not a member of any team."
+msgstr "Ви не перебуваєте в жодній команді."
+
+msgid "Details of Donations"
+msgstr "Подробиці пожертвувань"
+
+msgid "The table below lists the donations you receive, grouped by amount."
+msgstr "В таблиці нижче показані пожертвування, які ви отримали, згруповані за величиною пожертвувань."
+
+msgid "Tip Amount"
+msgstr "Об'єм пожертвувань"
+
+msgid "Count"
+msgstr "Кількість"
+
+msgid "Percentages"
+msgstr "Частки"
+
+#, python-brace-format
+msgid "{x_percent} of donations"
+msgstr "{x_percent} пожертвувань"
+
+#, python-brace-format
+msgid "{x_percent} of total income"
+msgstr "{x_percent} загального доходу"
+
+msgid "Your profile has been updated."
+msgstr "Профіль оновлено."
+
+#, python-brace-format
+msgid "{username}'s Repositories"
+msgstr "Репозитарії {username}"
+
+msgid "We can also import lists of repositories for your teams:"
+msgstr "Також можна імпортувати перелік репозитаріїв ваших команд:"
+
+#, python-brace-format
+msgid "You don't have any {platform} account connected to your profile."
+msgstr "У вас нема аккаунтів {platform} підключених до вашого профілю."
+
+#, python-brace-format
+msgid "Connect {0} account"
+msgstr "Підключити аккаунт {0}"
+
+#, python-brace-format
+msgid "We found {n} repository in your {platform} account, {time} ago."
+msgid_plural "A list of {n} repositories has been imported from your {platform} account, {time} ago."
+msgstr[0] "Ми знайшли {n} репозитарій в вашому аккаунті в {platform}, {time} тому."
+msgstr[1] "Ми знайшли {n} репозитаріїв в вашому аккаунті в {platform}, {time} тому."
+msgstr[2] "Перелік з {n} репозитаріїв було імпортовано з вашого аккаунту в {platform}, {time} тому."
+
+msgid "No repositories found."
+msgstr "Репозитарії не знайдені."
+
+msgid "Next Page →"
+msgstr "Наступна сторінка →"
+
+#, python-brace-format
+msgid "Starred Repositories on {platform}"
+msgstr "Обрані репозитарії в {platform}"
+
+msgid "Starred Repositories"
+msgstr "Обрані репозитарії"
+
+msgid "We can import a list of repositories you have starred from:"
+msgstr "Можна імпортувати перелік ваших обраних репозитаріїв:"
+
+#, python-brace-format
+msgid "Your {platform} account needs to be reconnected."
+msgstr "Ваш аккаунт {platform} потрібно підключити повторно."
+
+#, python-brace-format
+msgid "You have starred {n} repository on {platform}."
+msgid_plural "You have starred {n} repositories on {platform}."
+msgstr[0] "{n} репозитарій з сайту {platform} додано до обраного."
+msgstr[1] "{n} репозитаріїв з сайту {platform} додано в обране."
+msgstr[2] "{n} репозитаріїв з сайту {platform} додано до обраного."
+
+msgid "The BIC you provided appears to be invalid."
+msgstr "Здається, що введений БІК (BIC) не є коректним."
+
+msgid "You still have money in this Liberapay account, please choose a disbursement method below or contact support."
+msgstr "У вас залишились гроші на цьому аккаунті Liberapay, оберіть спосіб оплати нижче, або зв'яжіться зі службою підтримки."
+
+msgid "Close Account"
+msgstr "Закрити аккаунт"
+
+msgid "Try Again Later"
+msgstr "Спробуйте ще раз пізніше"
+
+msgid "Sorry, we're running payday right now, and we're not set up to close accounts while payday is running. Please check back in a few hours."
+msgstr "На жаль, але сьогодні день виплат, та ми не закриваємо аккаунти, поки він не закінчиться. Будь ласка, спробуйте ще раз через декілька годин."
+
+#, python-brace-format
+msgid "You have {0} in your wallet. What should we do with it?"
+msgstr "У вас {0} в гаманці. Що робити з цією сумою?"
+
+msgid "Withdraw it"
+msgstr "Зняти її"
+
+#, python-brace-format
+msgid "Give it to the {0}people I donate to{1}"
+msgstr "Віддати її {0} людям, котрих я спонсорую {1}"
+
+msgid "If neither option works for you, please contact support@liberapay.com."
+msgstr "Якщо нічого з цих варіантів не підходить, зв'яжіться з support@liberapay.com."
+
+msgid "You have a pending transfer to your bank account. If it fails, the money will reappear in your wallet and your account will be automatically reopened."
+msgstr "У вас незавершений переказ на ваш банківський рахунок. Якщо він не пройде, гроші знову з'являться в вашому гаманці та аккаунт буде знову відкритим автоматично."
+
+msgid "Data retention"
+msgstr "Зберігання даних"
+
+msgid "We don't erase your email address and password immediately, so for a while you'll be able to reopen your account by simply logging in, until your account is definitively archived."
+msgstr "Ми не стираємо вашу адресу електронної пошти та пароль одразу, так як через деякий час ви зможете знову відкрити свій обліковий запис, просто ввійшовши, доки ваш обліковий запис не буде остаточно заархівований."
+
+msgid "We will start to erase the personal data attached to your account 7 days after it is closed. This delay is meant to protect your account from an accidental or malicious closure."
+msgstr "Ми почнемо видаляти особисті дані, зв'язані з вашим аккаунтом, через 7 днів після його закриття. Ця затримка потрібна, щоби захистити ваш аккаунт від випадкового або навмисного закриття."
+
+msgid "Identity information and transaction records are kept for as long as is necessary to comply with all legal obligations."
+msgstr "Інформація про особу та записи переказів зберігаються так довго, як цього потребують усі зобов'язання перед законом."
+
+msgid "We may give your username to someone else if they ask for it, but not for at least a year after you close your account (unless we determine that you've been infringing a trademark)."
+msgstr "Ми можемо віддати ваше ім'я комусь іншому, якщо він попросить про це, але не раніше, ніж через рік після закриття вашого аккаунту (якщо не виявиться, що ви порушили права на торгову марку)."
+
+msgid "Ready?"
+msgstr "Готові?"
+
+msgid "Yes, close my Liberapay account"
+msgstr "Так, закрити мій аккаунт Liberapay"
+
+msgid "Incorrect password"
+msgstr "Неправильний пароль"
+
+msgid "Your password has been changed."
+msgstr "Пароль було змінено."
+
+msgid "Account"
+msgstr "Аккаунт"
+
+msgid "Account type"
+msgstr "Тип аккаунта"
+
+msgid "modify"
+msgstr "змінити"
+
+msgid "not modifiable"
+msgstr "незмінне"
+
+#, python-brace-format
+msgid "You are now donating {0} per week to {1}. Thank you!"
+msgstr "Ви жертвуєте {0} в тиждень для {1}. Дякуємо!"
+
+#, python-brace-format
+msgid "You are now donating {0} per month to {1}. Thank you!"
+msgstr "Ви жертвуєте {0} в місяць для {1}. Дякуємо!"
+
+#, python-brace-format
+msgid "You are now donating {0} per year to {1}. Thank you!"
+msgstr "Ви жертвуєте {0} в рік для {1}. Дякуємо!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per week to {1}. Thank you!"
+msgstr "Ви обіцяли робити пожертвування на {0} в тиждень для {1}. Дякуємо!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per month to {1}. Thank you!"
+msgstr "Ви обіцяли робити пожертвування на {0} в місяць для {1}. Дякуємо!"
+
+#, python-brace-format
+msgid "You have now pledged to donate {0} per year to {1}. Thank you!"
+msgstr "Ви обіцяли робити пожертвування на {0} в рік для {1}. Дякуємо!"
+
+msgid "The donation amount is missing."
+msgstr "Сума пожертвувань відсутня."
+
+#, python-brace-format
+msgid "Your donation to {0} has been stopped."
+msgstr "Ваше пожертвування {0} зупинено."
+
+msgid "Export History"
+msgstr "Історія експорту"
+
+msgid "awaiting confirmation"
+msgstr "очікування підтвердження"
+
+msgid "preparing"
+msgstr "підготовка"
+
+msgid "pending"
+msgstr "очікування"
+
+msgid "failed"
+msgstr "помилка"
+
+msgid "succeeded"
+msgstr "успіх"
+
+#, python-brace-format
+msgid "You have approximately {converted_amount} in your account (exactly: {exact_amounts})."
+msgstr "У вас приблизно {converted_amount} на рахунку (точно: {exact_amounts})."
+
+#, python-brace-format
+msgid "You have {money_amount} in your account."
+msgstr "У вас на рахунку {money_amount}."
+
+#, python-brace-format
+msgid "Their balance is {0}."
+msgstr "Баланс {0}."
+
+msgid "Account Statement"
+msgstr "Інформація про аккаунт"
+
+#, python-brace-format
+msgid "Total money sent: {0}"
+msgstr "Всього грошей відправлено: {0}"
+
+#, python-brace-format
+msgid "{money_amount} in recurrent donations to {n} person"
+msgid_plural "{money_amount} in recurrent donations to {n} people"
+msgstr[0] "Періодичні пожертвування складають {money_amount} для {n} особи"
+msgstr[1] "Періодичні пожертвування складають {money_amount} для {n} осіб"
+msgstr[2] "Періодичні пожертвування складають {money_amount} для {n} осіб"
+
+msgid "Export as CSV"
+msgstr "Експортувати в CSV"
+
+#, python-brace-format
+msgid "{money_amount} in expense reimbursements to {n} person"
+msgid_plural "{money_amount} in expense reimbursements to {n} people"
+msgstr[0] "Сума повертаючих грошей складає {money_amount} для {n} людини"
+msgstr[1] "Сума повертаючих грошей складає {money_amount} для {n} осіб"
+msgstr[2] "Сума повертаючих грошей складає {money_amount} для {n} осіб"
+
+#, python-brace-format
+msgid "Total money received: {0}"
+msgstr "Усього грошей отримано: {0}"
+
+#, python-brace-format
+msgid "{money_amount} in recurrent donations from {n} donor"
+msgid_plural "{money_amount} in recurrent donations from {n} donors"
+msgstr[0] "Періодичні пожертвування складають {money_amount} від {n} донора"
+msgstr[1] "Періодичні пожертвування складають {money_amount} від {n} осіб"
+msgstr[2] "Періодичні пожертвування складають {money_amount} від {n} осіб"
+
+#, python-brace-format
+msgid "{money_amount} in expense reimbursements from {n} organization"
+msgid_plural "{money_amount} in expense reimbursements from {n} organizations"
+msgstr[0] "Сума повертаючих грошей складає {money_amount} від {n} організації"
+msgstr[1] "Сума повертаючих грошей складає {money_amount} від {n} організацій"
+msgstr[2] "Сума повертаючих грошей складає {money_amount} від {n} організацій"
+
+msgid "End of day balance"
+msgstr "Баланс на кінець дня"
+
+msgid "Fees"
+msgstr "Комісії"
+
+msgid "The amount you should see on your bank account statement."
+msgstr "Сума, яку ви повинні побачити в вашому банківському переказі."
+
+msgid "Amount in bank"
+msgstr "Сума в банку"
+
+#, python-brace-format
+msgid "Weekly Payday #{0}"
+msgstr "Щотижневий день виплат #{0}"
+
+msgid "refund"
+msgstr "відшкодування"
+
+msgid "withdrawal"
+msgstr "зняття"
+
+msgid "deposit"
+msgstr "депозит"
+
+#, python-brace-format
+msgid "refund of failed withdrawal (error message: {0})"
+msgstr "відшкодування або невдале зняття грошей (повідомлення про помилку: {0})"
+
+msgid "canceled"
+msgstr "відхилено"
+
+#, python-brace-format
+msgid "error message: {0}"
+msgstr "повідомлення про помилку: {0}"
+
+#, python-brace-format
+msgid "anonymous donation for your role in the {0} team"
+msgstr "анонімне пожертвування за вашу роль в команді {0}"
+
+msgid "donation refund"
+msgstr "відшкодування пожертвувань"
+
+#, python-brace-format
+msgid "reimbursement of {link_open}expense #{invoice_id}{link_close} from {payer}"
+msgstr "повернення {link_open} грошей #{invoice_id}{link_close} від {payer}"
+
+msgid "anonymous donation"
+msgstr "анонімне пожертвування"
+
+msgid "one-off donation from someone closing their account"
+msgstr "одноразове пожертвування від когось, хто закрив свій аккаунт"
+
+msgid "chargeback"
+msgstr "відшкодування грошей"
+
+msgid "debt repayment"
+msgstr "повернення боргу"
+
+msgid "currency exchange"
+msgstr "обмін валют"
+
+#, python-brace-format
+msgid "final gift to {0}"
+msgstr "останній подарунок для {0}"
+
+#, python-brace-format
+msgid "donation to {0} for their role in the {1} team"
+msgstr "пожертвування для {0} за роль в команді {1}"
+
+msgid "refund of anonymous donation"
+msgstr "відшкодування анонімного пожертвування"
+
+#, python-brace-format
+msgid "payment of {link_open}expense #{invoice_id}{link_close} to {payee}"
+msgstr "сплата {link_open}рахунку #{invoice_id}{link_close} для {payee}"
+
+#, python-brace-format
+msgid "donation to {0}"
+msgstr "пожертвування для {0}"
+
+msgid "There were no transactions during this period."
+msgstr "За даний період не було транзакцій."
+
+msgid "Adding Money"
+msgstr "Додати гроші"
+
+msgid "We don't allow adding money when your donations are already funded by your income. If this is a problem for you please send an email to support@liberapay.com explaining why."
+msgstr "Ви не можете додавати гроші, якщо ваші пожертвування повністю забезпечуються за рахунок пожертвувань, які роблять вам. Якщо це проблема для вас, будь ласка, надішліть листа на адресу support@liberapay.com та поясніть чому."
+
+#, python-brace-format
+msgid "You have a pending {payment_method} payment for {money_amount}. {link_open}Details{link_close}"
+msgstr "У вас незавершений платіж {payment_method} на {money_amount}, {link_open}Детальніше{link_close}"
+
+msgid "Please choose a payment method to add money:"
+msgstr "Оберіть спосіб оплати, щоб додати гроші:"
+
+msgid "Credit/Debit Card"
+msgstr "Кредитна/Дебетова картка"
+
+msgid "Easy and instantaneous"
+msgstr "Легкий та миттєвий"
+
+#, python-brace-format
+msgid "Fees: {0}% + {1}"
+msgstr "Комісії: {0}% + {1}"
+
+msgid "To an account in Europe"
+msgstr "Для рахунків в Європі"
+
+msgid "Currently unavailable"
+msgstr ""
+
+msgid "Cheapest for small amounts¹"
+msgstr "Найдешевший для малих сум¹"
+
+msgid "Cheaper¹ but cumbersome"
+msgstr "Дешевше¹, але незручно"
+
+#, python-brace-format
+msgid "Fee: {0}%"
+msgstr "Комісія: {0}%"
+
+msgid "Eurozone only"
+msgstr "Тільки Єврозона"
+
+msgid "Best for regular payments"
+msgstr "Кращий варіант для регулярних платежів"
+
+msgid "You haven't set up any donations yet, once you do you'll be prompted to add money to your account."
+msgstr "Ви ще не налаштували пожертвування. Як тільки ви це зробите, вас попросять додати гроші в аккаунт."
+
+msgid "About Fees"
+msgstr "Про комісії"
+
+#, python-brace-format
+msgid "The fees are those of our payment processors, Liberapay is only funded by the donations to {0}its own account{1}."
+msgstr "Комісії стягуються нашими платіжними системами, Liberapay фінансується тільки за рахунок пожертвувань на {0}власний рахунок{1}."
+
+msgid "¹ Unless your bank also charges you for the transfer. We have no control or visibility over that."
+msgstr "¹ В випадку, якщо ваш банк також не стягує комісію за переказ. Ми не знаємо і не контролюємо це."
+
+msgid "An unknown error occurred."
+msgstr "Виникла невідома помилка."
+
+msgid "The email has been sent."
+msgstr "Електронний лист відправлено."
+
+msgid "This payment method is currently unavailable. We apologize for the inconvenience."
+msgstr ""
+
+msgid "Why are you trying to put more money into your wallet? Please contact support@liberapay.com if you have a legitimate reason."
+msgstr "Чому ви намагаєтесь додати гроші в гаманець? Зв'яжіться з support@liberapay.com, якщо у вас є вагома причина."
+
+#, python-brace-format
+msgid "'{0}' is not an acceptable amount (min={1}, max={2})"
+msgstr "'{0}' не є допустимою сумою (мінімум={1}, максимум={2})"
+
+msgid "This bank wire has been canceled."
+msgstr "Цей банківський переказ було відхилено."
+
+#, python-brace-format
+msgid "The attempt to prepare a bank wire transfer of {0} has failed. Error message: {1}"
+msgstr "Спроба підготувати банківський переказ {0} не вдалася. Повідомлення про помилку: {1}"
+
+msgid "Email me this information"
+msgstr "Відправити мені цю інформацію поштою"
+
+msgid "Wire reference codes are not reusable. It's not yet possible to set up a recurrent transfer from your bank account to Liberapay."
+msgstr "Коди для вказаних банківських переказів не можуть використовуватися повторно. На даний момент неможливо налаштувати регулярний банківський платіж з вашого банківського рахунку в Liberapay."
+
+msgid "We will send you an email once we know whether your payment has succeeded or failed."
+msgstr "Ми надішлемо вам листа, як тільки дізнаємось, успішно пройшов платіж або ні."
+
+msgid "You have disabled some or all email notifications about bank wires."
+msgstr "Ви відключили частину або усі повідомлення поштою про банківські перекази."
+
+msgid "Changed your mind? Cancel the payment to avoid receiving a failure notification next month:"
+msgstr "Передумали? Скасуйте платіж, щоб не отримувати повідомлення про помилку в наступному місяці:"
+
+msgid "Request in progress, please wait…"
+msgstr "Запит виконується, будь ласка, зачекайте…"
+
+#, python-brace-format
+msgid "Adding money to Liberapay via bank wire incurs a fee of {0}% from our payment processor."
+msgstr "Додавання грошей в Liberapay банківським переказом спричинить за собою стягнення комісії в {0}% нашою платіжною системою."
+
+msgid "Money sent by bank wire does not arrive instantly, but most transfers are completed within 4 business days."
+msgstr "Гроші, надіслані через банківський переказ, не надходять одночасно, але більшість платежів завершуються протягом 4 робочих днів."
+
+msgid "Please select a precomputed amount or input a custom one."
+msgstr "Оберіть суму з пропонованого або введіть довільно."
+
+#, python-brace-format
+msgid "{0} ({2}% fee included)"
+msgstr "{0}% (включаючи {2}% комісії)"
+
+#, python-brace-format
+msgid "Your donations will be funded for {n} week"
+msgid_plural "Your donations will be funded for {n} weeks"
+msgstr[0] "Ваші пожертвування забезпечені на {n} тиждень"
+msgstr[1] "Ваші пожертвування забезпечені на {n} тижні"
+msgstr[2] "Ваші пожертвування забезпечені на {n} тижнів"
+
+#, python-brace-format
+msgid "<unused singular (hash=578803aaecf90d69fa606ab0f5a693e9)>"
+msgid_plural "Your donations will be funded for {n} weeks ({0})"
+msgstr[0] "unused"
+msgstr[1] "Ваші пожертвування забезпечені на {n} тижні ({0})"
+msgstr[2] "Ваші пожертвування забезпечені на {n} тижнів ({0})"
+
+#, python-brace-format
+msgid "{n} month"
+msgid_plural "{n} months"
+msgstr[0] "{n} місяць"
+msgstr[1] "{n} місяці"
+msgstr[2] "{n} місяців"
+
+#, python-brace-format
+msgid "Custom amount (min={0}, max={1})"
+msgstr "Довільна сума (мінімум={0}, максимум={1})"
+
+msgid "The provided postal address is incomplete."
+msgstr "Надана поштова адреса є неповною."
+
+msgid "The saved card data was not sufficient to complete the payment, please input your full card details to retry."
+msgstr "Збережених даних карти було недостатньо для завершення оплати, введіть інформацію про карту повністю та спробуйте ще раз."
+
+#, python-brace-format
+msgid "{0} have been taken from your credit card, {1} went to your Liberapay wallet, {2} were paid in transaction fees."
+msgstr "З вашої кредитної карти знято {0}, {1} зараховано на гаманець Liberapay, комісія складає {2}."
+
+#, python-brace-format
+msgid "The attempt to take {0} from your credit card has failed. Error message: {1}"
+msgstr "Спроба зняти {0} з вашої кредитної картки не вдалася. Повідомлення про помилку: {1}"
+
+msgid "View Receipt"
+msgstr "Переглянути квитанцію"
+
+#, python-brace-format
+msgid "Adding money to Liberapay via credit/debit card incurs a fee of {0}% + {1}."
+msgstr "Додавання грошей в Liberapay з кредитної/дебетової картки спричинить за собою стягнення комісії в {0}% + {1}."
+
+msgid "Card payments are instantenous, and we will attempt to pull the full amount you choose as soon as you click the \"Proceed\" button below."
+msgstr "Оплата картою відбувається миттєво та ми спробуємо зняти вказану суму цілком, коли ви натиснете на кнопку \"Далі\" нижче."
+
+msgid "Billing Address (optional)"
+msgstr "Платіжна адреса (опціонально)"
+
+msgid "Card payments can sometimes be rejected when a billing address isn't provided, or if it doesn't match the card holder's address of record. To our knowledge only cards issued in the United States, the United Kingdom and Australia are currently checked in this manner."
+msgstr "Платіжні картки іноді можуть бути відхилені, якщо платіжна адреса не надана, або якщо вона не відповідає адресі власника картки запису. На нашу думку, в даний час перевіряються лише картки, випущені в Сполучених Штатах, Великої Британії та Австралії."
+
+msgid "Saved address:"
+msgstr "Збережена адреса:"
+
+msgid "Input the billing address"
+msgstr "Введіть платіжну адресу"
+
+msgid "Card"
+msgstr "Картка"
+
+msgid "Warning: some of the card data you have input seems to be invalid. Proceed anyway?"
+msgstr "Увага: схоже, що частина даних картки, яку ви ввели, неправильна. Все одно продовжити?"
+
+msgid "The request failed. Please make sure your browser is up-to-date, and disable any extension that blocks requests (e.g. NoScript), then try again."
+msgstr "Запит завершився невдало. Переконайтеся, що ваш браузер оновлено, і відключить усі розширення, котрі блокують ваші запити (наприклад NoScript), потім спробуйте ще раз."
+
+msgid "Card number"
+msgstr "Номер картки"
+
+msgid "The main number on the card, between 8 and 19 digits"
+msgstr "Основний номер картки, від 8 до 19 цифр"
+
+msgid "This card number seems to be invalid, are you sure you didn't make a mistake?"
+msgstr "Схоже, номер картки неправильний, ви впевнені, що не зробили помилок?"
+
+msgid "This card number is invalid."
+msgstr "Неправильний номер картки."
+
+msgid "MM/YY"
+msgstr "ММ/РР"
+
+msgid "Expiration date (4 digits)"
+msgstr "Дійсна до (4 цифри)"
+
+msgid "This expiration date is invalid."
+msgstr "Неправильна дата закінчення дії."
+
+msgid "CVV"
+msgstr "Код перевірки справжності"
+
+msgid "Verification code, usually 3 digits located on the back of the card"
+msgstr "Код підтвердження, зазвичай 3 цифри на зворотній стороні картки"
+
+msgid "This verification code seems to be invalid, are you sure you didn't make a mistake?"
+msgstr "Схоже, код підтвердження неправильний, ви впевнені, що не зробили помилок?"
+
+msgid "Remember the card number for next time"
+msgstr "Використати цей номер картки в наступний раз"
+
+msgid "Your card data is sent directly to our payment partner's system through an encrypted connection."
+msgstr "Дані вашої карти надсилаються напряму в нашу партнерську платіжну систему з використанням захищеного з'єднання."
+
+#, python-brace-format
+msgid "Direct debits in {currency} are not possible from {country}."
+msgstr "Пряме дебетування в валюті {currency} неможливо з країни {country}."
+
+#, python-brace-format
+msgid "{0} have been debited from your bank account, {1} went to your Liberapay wallet, {2} were paid in transaction fees."
+msgstr "З вашого банківського рахунку було знято {0}, {1} пішло на ваш гаманець Liberapay, {2} пішло на оплату комісій за переказ."
+
+#, python-brace-format
+msgid "A direct debit of {0} has been initiated. If the transfer is successful {1} will arrive in your Liberapay wallet and {2} will be paid in fees."
+msgstr "Було ініційовано пряме дебетування {0}. Якщо переказ пройде успішно, на ваш гаманець Liberapay прийде {1}, та {2} піде на оплату комісій."
+
+msgid "Direct debits take approximately 4 business days to complete."
+msgstr "Пряме дебетування займе приблизно 4 робочих днів."
+
+#, python-brace-format
+msgid "Adding money to Liberapay via direct debit incurs a fee of {0}."
+msgstr "За додання грошей в Liberapay через пряме дебетування стягується комісія в {0}."
+
+msgid "Bank Account"
+msgstr "Банківський рахунок"
+
+msgid "IBAN"
+msgstr "IBAN (Міжнародний номер банк. рахунку)"
+
+msgid "Use another account"
+msgstr "Використовуйте інший рахунок"
+
+msgid "This IBAN is invalid."
+msgstr "Неправильний IBAN."
+
+msgid "The following fields are about the legal owner of the bank account."
+msgstr "Наступні поля про законного власника банківського рахунку."
+
+msgid "The amount cannot be zero."
+msgstr "Сума не може дорівнювати нулю."
+
+#, python-brace-format
+msgid "The transaction fee would be high: {0}% ({1}/{2}). Proceed anyway?"
+msgstr "Комісія транзакції буде високою: {0}% ({1}/{2}). Все одно продовжити?"
+
+msgid "Withdrawing Money"
+msgstr "Зняття грошей"
+
+#, python-brace-format
+msgid "{0} have been taken from your Liberapay wallet. If the transfer is successful {1} will land in your bank account and {2} will be paid in fees."
+msgstr "{0} було знято з вашого гаманця Liberapay. Якщо переказ буде успішний, на ваш банківський рахунок надійде {1}, а комісія складе {2}."
+
+#, python-brace-format
+msgid "The attempt to send {0} to your bank account has failed. Error message: {1}"
+msgstr "Спроба нарахувати {0} на ваш банківський рахунок не вдалася. Повідомлення про помилку: {1}"
+
+msgid "Unfortunately you cannot withdraw that money yet, it is still in quarantine."
+msgstr "На жаль, поки ви не можете зняти ці гроші, так як вони ще в карантині."
+
+#, python-brace-format
+msgid "Out of that, {0} is available for withdrawal, the rest is still in quarantine."
+msgstr "{0} з цього доступно для зняття, інше все ще в карантині."
+
+#, python-brace-format
+msgid "We quarantine money for {0} to protect ourselves from credit card fraud, sorry for the inconvenience."
+msgstr "Ми тримаємо гроші в карантині {0}, щоб захиститися від шахрайства з кредитними картками. Приносимо вибачення за створені незручності."
+
+msgid "Which currency do you want to withdraw?"
+msgstr "В якій валюті ви бажаєте вивести?"
+
+#, python-brace-format
+msgid "Withdrawing euros to a SEPA bank account is free, transfers to other countries cost {0} each. Withdrawing US dollars costs {1} per transfer regardless of the destination country."
+msgstr "Переказ євро на рахунок в єдиній зоні платежів в євро (SEPA) безкоштовно, перекази в інші країни коштують {0} кожен. Переказ американських доларів коштує {1} за переказ незалежно від країни призначення."
+
+#, python-brace-format
+msgid "Withdrawing euros to a SEPA bank account is free, transfers to other countries cost {0} each."
+msgstr "Переказ євро на рахунок в єдиній зоні платежів в євро безкоштовний, перекази в інші країни коштують {0} кожен."
+
+#, python-brace-format
+msgid "Withdrawing US dollars costs {0} per transfer, whatever the destination country is."
+msgstr "Переказ доларів США коштує {0} за переказ, незалежно від країни отримувача."
+
+#, python-brace-format
+msgid "You should keep at least {0} in your wallet to fund your donations this week."
+msgstr "Вам потрібно мати щонайменше {0} в гаманці, щоб фінансувати ваші пожертвування на цьому тижні."
+
+msgid "Bank account"
+msgstr "Банківський рахунок"
+
+msgid "Routing Number"
+msgstr "Код банку"
+
+msgid "Account Number"
+msgstr "Номер рахунку"
+
+msgid "Bank Account Type"
+msgstr "Тип банківського рахунку"
+
+msgid "Bank Name"
+msgstr "Назва банку"
+
+msgid "Institution Number"
+msgstr "Номер установи"
+
+msgid "Branch Code"
+msgstr "Код підрозділу"
+
+msgid "Sort Code"
+msgstr "Код сортування"
+
+msgid "SEPA / IBAN"
+msgstr "SEPA / IBAN"
+
+msgid "USA"
+msgstr "США"
+
+msgid "Canada"
+msgstr "Канада"
+
+msgid "UK"
+msgstr "Великобританія"
+
+msgid "Other"
+msgstr "Інше"
+
+msgid "checking"
+msgstr "перевірка"
+
+msgid "savings"
+msgstr "збереження"
+
+msgid "SWIFT codes are 8 or 11 characters long. The first 6 characters are letters, the rest can be letters or digits. Example: CMBRFR2BCME"
+msgstr "Коди SWIFT довжиною від 8 до 11 символів. Перші 6 символів - літери. Інші можуть бути літерами або цифрами. Наприклад: CMBRFR2BCME"
+
+msgid "only letters (a-z) and digits (0-9) are allowed"
+msgstr "допустимі тільки латинські літери (a-z) та цифри (0-9)"
+
+msgid "This account number is invalid."
+msgstr "Неправильний номер рахунку."
+
+msgid "The bank account must belong to you, sending money to third parties is not allowed."
+msgstr "Ваш банківський рахунок повинен належати вам, пересилання грошей третім особам заборонено."
+
+#, python-brace-format
+msgid "Account number: {0}"
+msgstr "Номер рахунку: {0}"
+
+msgid "Debit"
+msgstr "Дебет"
+
+msgid "Credit"
+msgstr "Кредит"
+
+msgid "Date"
+msgstr "Дата"
+
+#, python-brace-format
+msgid "Balance at the beginning: {0}"
+msgstr "Баланс на початок періоду: {0}"
+
+#, python-brace-format
+msgid "Fee: {0}"
+msgstr "Комісія: {0}"
+
+#, python-brace-format
+msgid "Balance at the end: {0}"
+msgstr "Баланс на кінець періоду: {0}"
+
+#, python-brace-format
+msgid "Account balance: {0}"
+msgstr "Баланс рахунку: {0}"
+
+#, python-brace-format
+msgid "I donate {0} per week"
+msgstr "Я роблю пожертвування на {0} в тиждень"
+
+#, python-brace-format
+msgid "I receive {0} per week,{newline} my goal is {1}"
+msgstr "Я отримую {0} в тиждень,{newline} моя мета {1}"
+
+#, python-brace-format
+msgid "I receive {0} per week"
+msgstr "Я отримую {0} в тиждень"
+
+#, python-brace-format
+msgid "We donate {0} per week"
+msgstr "Ми робимо пожертвування на {0} в тиждень"
+
+#, python-brace-format
+msgid "We receive {0} per week,{newline} our goal is {1}"
+msgstr "Ми отримуємо {0} в тиждень,{newline} наша мета {1}"
+
+#, python-brace-format
+msgid "We receive {0} per week"
+msgstr "Ми отримуємо {0} в тиждень"
+
+msgid "Donation Button"
+msgstr "Кнопка для пожертвувань"
+
+msgid "Use this code to add a donation button on your website:"
+msgstr "Використайте цей код, щоб додати кнопку для пожертвувань на ваш сайт:"
+
+msgid "Here's what it looks like:"
+msgstr "Ось як вона виглядає:"
+
+msgid "And here's what it looks like with JavaScript turned off:"
+msgstr "А ось як вона виглядає з вимкнутим JavaScript:"
+
+msgid "Giving & Receiving Widgets"
+msgstr "Віджети одержуваних та віддаваємих сум"
+
+msgid "Use this code to add to your website a widget which displays the amount of donations you're receiving on Liberapay:"
+msgstr "Використайте цей код, щоб додати на ваш сайт віджет, котрий показує кількість грошей, котрі ви отримуєте в Liberapay:"
+
+#, python-brace-format
+msgid "This widget is not available because it is not compatible with the {link_open}privacy settings{link_close} you have chosen."
+msgstr "Цей віджет недоступний, тому що він не сумісний з {link_open}налаштунками конфіденційності{link_close}, які ви обрали."
+
+msgid "Or, if you'd like a widget that shows how much you're giving:"
+msgstr "Або якщо ви бажаєте віджет, котрий показує, як багато ви віддаєте:"
+
+#, python-brace-format
+msgid "Badges from {link_open}Shields.io{link_close}"
+msgstr "Значки {link_open}Shields.io{link_close}"
+
+msgid "Use these code snippets to add a badge to your website or README:"
+msgstr "Використовуйте ці фрагменти коду, щоб додати значок до вашого сайту або в README:"
+
+msgid "To contact us privately:"
+msgstr "Щоб зв'язатися з нами конфіденційно:"
+
+msgid "Send us an email"
+msgstr "Надішліть нам листа"
+
+msgid "We are currently able to answer in English and French."
+msgstr "В даний час ми можемо відповісти англійською та французькою мовами."
+
+msgid "We currently don't have a phone number."
+msgstr "Наразі у нас немає номера телефону."
+
+msgid "To report a problem or make a suggestion in English:"
+msgstr "Щоб повідомити про проблему або внести пропозицію на английській мові:"
+
+msgid "Open an issue on GitHub"
+msgstr "Відкрити тему в GitHub"
+
+msgid "Other communication channels:"
+msgstr "Інші способи зв'язку:"
+
+msgid "How is Liberapay funded?"
+msgstr "Як фінансується Liberapay?"
+
+#, python-brace-format
+msgid "Liberapay is funded {0}on Liberapay{1}."
+msgstr "Liberapay фінансується {0}через Liberapay{1}."
+
+msgid "Who can use Liberapay?"
+msgstr "Хто може користуватися Liberapay?"
+
+msgid "In theory, anyone who has a bank account. In practice, payments may not work depending on where you live. Please contact us if you encounter any problems."
+msgstr "В теорії, будь-хто у кого є банківський рахунок. На практиці, платежі можуть не працювати, в залежності від вашого місця проживання. Будь ласка, зв'яжіться з нами, якщо у вас виникнуть будь-які проблеми."
+
+msgid "Liberapay is designed for long-term stable funding and only supports recurring gifts."
+msgstr "Liberapay призначений для довгострокового стабільного фінансування та підтримує тільки періодичні пожертвування."
+
+msgid "What are the differences between Liberapay and other recurrent crowdfunding platforms like Patreon?"
+msgstr "В чому різниця між Liberapay та іншими сайтами періодичного краудфандингу, як Patreon?"
+
+msgid "Liberapay is only for donations, meaning that transactions must not be linked to a contract nor a promise of recompense."
+msgstr "Liberapay використовується лише для пожертвувань, а це означає, що транзакції не повинні бути пов'язані з контрактом або обіцянкою винагороди."
+
+msgid "Liberapay is an open project structured around a non-profit organization, which sets it apart from commercial platforms like Patreon and Tipeee."
+msgstr "Liberapay відкритий проект, створений некомерційною організацією, що виділяє його з таких комерційних сайтів як Patreon або Tipeee."
+
+#, python-brace-format
+msgid "We care about internationalization, our service supports multiple currencies and is translated into many languages ({link_open}you can contribute{link_close})."
+msgstr "Ми дбаємо про інтернаціоналізацію, наші служби підтримують різні валюти та переведені на безліч мов. ({link_open}ви можете внести свій внесок{link_close})."
+
+#, python-brace-format
+msgid "If you'd like more details, the Snowdrift.coop folks have compiled {0}a big list{1} of crowdfunding platforms and the differences between them."
+msgstr "Якщо вам потрібно більше деталей, хлопці з Snowdrift.coop зібрали {0}великий перелік{1} сайтів краудфандингу та відмінностей між ними."
+
+msgid "Does Liberapay respect financial regulations?"
+msgstr "Чи дотримується Liberapay фінансового регламенту?"
+
+msgid "Yes. Liberapay is based in France and complies with the European Union's financial regulations. Our payment processors are all properly licensed, and they help us block fraud, money laundering, and terrorism financing."
+msgstr "Так. Liberapay знаходиться у Франції та підпорядковується фінансовому регламенту Євросоюзу. Усі наші платіжні системи ліцензовані належним чином, вони допомагають нам боротися з шахрайством та фінансуванням тероризму."
+
+msgid "How do I know that my donation won't go to an impostor?"
+msgstr "Як я зможу дізнатися що моє пожертвування не піде самозванцю?"
+
+#, python-brace-format
+msgid "You can usually check the authenticity of a Liberapay profile by looking at the social accounts connected to it. Only someone who controls a social account can connect it to a Liberapay profile, because the process includes an authentication step. You can also look for a link to a Liberapay profile in a project's official website. Finally if you have doubts about a specific account you can ask us and we'll look into it."
+msgstr "Ви можете зазвичай перевіряти автентичність Liberapay профілю, переглянувши аккаунти соціальних мереж, прив'язаних до нього. Тільки та особа яка контролює аккаунт в соц.мережах може з'єднати їі до профілю Liberapay, оскільки процес включає етап аутентифікації. Ви також можете відшукати посилання на профіль Liberapay на офіційних сторінках проекту. Та нарешті, якщо ви маєте сумніви щодо конкретного аккаунту, ви можете запитати нас і ми розглянемо це питання."
+
+msgid "How do I know that my pledges won't be claimed by an impostor?"
+msgstr "Як я зможу дізнатись, що моя обіцянка не піде самозванцю?"
+
+#, python-brace-format
+msgid "A pledge is linked to an account on another platform (e.g. {platform}) and it can only be claimed by someone who controls this account."
+msgstr "Обіцянка яка з'єднанна до аккаунта в іншій платформі (наприклад {platform}), може бути забрана тільки особою яка контролює цей аккаунт."
+
+msgid "Which currencies are supported?"
+msgstr "Які валюти підтримуються?"
+
+msgid "We currently support most credit and debit cards (VISA and MasterCard), as well as bank wires and direct debits (SEPA only). More options will be added in the future."
+msgstr "В даний момент ми підтримуємо більшість кредитних та дебетових карт (VISA та MasterCard), а також банківські перекази та пряме дебетування (тільки в єдиній зоні платежів євро). В майбутньому буде додано більше варіантів."
+
+msgid "What are the payment processing fees?"
+msgstr "Скільки складає комісія за переказ?"
+
+msgid "The fees depend on the payment method as well as the currency."
+msgstr "Комісія залежить від способу оплати, та також від валюти."
+
+msgid "When adding money into Liberapay the fees are:"
+msgstr "Коли гроші додаються в Liberapay, комісії такі:"
+
+#, python-brace-format
+msgid "{0}% + {1}"
+msgstr "{0}% + {1}"
+
+msgid "Bank wire"
+msgstr "Банківський переказ"
+
+#, python-brace-format
+msgid "{0}%"
+msgstr "{0}%"
+
+msgid "Direct debit"
+msgstr "Пряме дебетування"
+
+msgid "not supported"
+msgstr "не підтримується"
+
+msgid "The fees listed above are only those from our payment processors, your bank can also charge you for each transaction, especially international ones. We have no control or visibility over your bank's fees."
+msgstr "Вказані вище комісії - це тільки комісії наших платіжних систем, ваш банк може стягувати з вас додаткову комісію за кожний переказ, особливо за міжнародний. Ми не контролюємо та не знаємо про комісії вашого банку."
+
+msgid "There are no fees for transfers between Liberapay users."
+msgstr "За перекази між користувачами Liberapay комісія не стягується."
+
+msgid "Is there a minimum or maximum amount I can give or receive?"
+msgstr "Чи існує мінімальна або максимальна сума, яку я можу віддавати або отримувати?"
+
+#, python-brace-format
+msgid "There are no restrictions on the total amount you can give or receive, but for legal reasons you will need to provide identity documents if you give more than {0}, or receive more than {1}, per year."
+msgstr "Загальна сума яку ви можете віддавати або отримувати, не обмежена, але з юридичних причин, вам потрібно буде надати документи, які засвідчують особу, якщо ви віддаєте більше ніж {0}, або отримуєте більше ніж {1} в рік."
+
+#, python-brace-format
+msgid "The minimum you can give any user is {0}. To minimize processing fees, we charge your credit card at least {1} at a time (the money is stored in your Liberapay wallet and transferred to others during Payday)."
+msgstr "Мінімальна сума, яку ви можете віддати будь-якому користувачу, складає {0}. Щоб мінімізувати комісію за переказ, ми знімаємо з вашої кредитної карти мінімум {1} за раз (гроші зберігаються в вашому гаманці Liberapay та переказуються іншим в час дня виплат)."
+
+#, python-brace-format
+msgid "The maximum you can give any one user is {0} per week. This helps to stabilize income by reducing how dependent it is on a few large patrons."
+msgstr "Ви можете давати одному користувачу максимум {0} в тиждень. Це допомагає стабілізувати дохід, зменшуючи його залежність від невеличкої кількості щирих спонсорів."
+
+msgid "Do I have to pay taxes on the income I receive from Liberapay?"
+msgstr "Чи повинен я сплачувати податки з доходу, котрий я отримую від Liberapay?"
+
+msgid "We don't know, it's up to you to figure out your country's tax rules."
+msgstr "Ми не знаємо, вам самим доведеться з'ясовувати правила оподаткування у вашій країні."
+
+msgid "Are donations through Liberapay tax-deductible?"
+msgstr "Чи застосовуються до пожертвувань Liberapay податкові вирахування?"
+
+msgid "Probably not, but it depends on the tax rules of your country."
+msgstr "Вірогідно ні, але це залежіть від правил оподаткування вашої країни."
+
+msgid "You can get updates from us on the following social networks:"
+msgstr "Ви можете слідкувати за новинами в наступних соціальних мережах:"
+
+#, python-brace-format
+msgid "You can also follow the {1}development of the Liberapay software{0}, the {2}adventures of the Liberapay legal entity{0}, and the {3}general discussions of the Liberapay team{0}."
+msgstr "Ви також можете слідкувати за {1}розробкою програмного забезпечення Liberapay{0}, {2}пригодами юридичної особи Liberapay{0} та за {3}обговоренням команди Liberapay{0}."
+
+msgid "What is Liberapay?"
+msgstr "Що таке Liberapay?"
+
+msgid "Liberapay is a way to donate money recurrently to people whose work you appreciate."
+msgstr "Liberapay - це спосіб робити періодичні грошові пожертвування людям, чию роботу ви цінуєте."
+
+#, python-brace-format
+msgid "Payments come with no strings attached. You don't know exactly who is giving to you, and donations are capped at {0} per week per donor to dampen undue influence."
+msgstr "Виплати надходять без усяких умов. Ви точно не знаєте, хто платить вам, а суми платежів обмежені {0} в тиждень від одного спонсора, щоб згладити надмірний вплив."
+
+msgid "Donations are public. By default, the total amount you give and the total amount you receive are public (you can opt out of sharing this info)."
+msgstr "Пожертвування публічні. За замовчуванням, загальна сума, яку ви віддаєте та загальна сума, яку ви отримуєте, видна усім (ви можете налаштувати відображення цієї інформації)."
+
+#, python-brace-format
+msgid "Liberapay does not take a cut of payments, the service is funded by the donations to {1}its own account{0}. So, recipients get the full value of the donations, but there are {2}payment processing fees{0} when moving money in or out of Liberapay."
+msgstr "Liberapay не бере комісію з платежів, сайт фінансується за рахунок пожертвувань на {1}його власний рахунок{0}. Таким чином, отримувачі отримують всю суму пожертвувань, але існують {2}комісії обробки платежів{0} при переказі грошей в або із Liberapay."
+
+#, python-brace-format
+msgid "Liberapay is an open project, you can help us {1}translate it{0}, {2}improve its code{0}, and {3}manage its legal entity{0}. If you do so you'll be able to join {4}the Liberapay team{0} and receive a share of the money that our users donate to keep the service running."
+msgstr "Liberapay відкритий проект, ви можете допомогти нам {1}перекласти його{0}, {2}покращити код{0} або {3}керувати його юридичною особою{0}. Якщо ви зробите це, то зможете вступити в {4}команду Liberapay{0} та отримати частину грошей, котрими жертвують наші користувачі, щоб сайт продовжував працювати."
+
+msgid "Why should you donate?"
+msgstr "Чому ви повинні робити пожертвування?"
+
+msgid "Who is Liberapay?"
+msgstr "Хто створив Liberapay?"
+
+#, python-brace-format
+msgid "Liberapay is a non-profit organization {0}founded in 2015 in France{1} by {2} and {3}."
+msgstr "Liberapay - некомерційна організація, {0}заснована в 2015 у Франції{1} двома особами: {2} та {3}."
+
+msgid "Legal Information"
+msgstr "Юридична інформація"
+
+msgid "This website is managed by Liberapay, a non-profit organization legally founded in 2015 in France (identifier: W144000981)."
+msgstr "Цей сайт управляється Liberapay, некомерційною організацією, офіційно зареєстрованої в 2015 у Франції (ідентифікатор: W144000981)."
+
+msgid "Liberapay is registered as a distributor of e-money in the European Union. With the help of our partners we monitor transactions for possible fraud, money laundering, and terrorism financing, as required by financial regulations."
+msgstr "Liberapay зареєстрований як дистриб'ютор електронних грошей в Євросоюзі. За допомогою наших партнерів ми перевіряємо перекази на наявності можливого шахрайства, відмивання грошей та фінансування тероризму, як того вимагає фінансовий регламент."
+
+msgid "Postal address:"
+msgstr "Поштова адреса:"
+
+#, python-brace-format
+msgid "This website is hosted on {0} by:"
+msgstr "Сайт запущений на {0}, хостинг для сайту надав:"
+
+#, python-brace-format
+msgid "The publication director is Liberapay's legal representative, currently {0}."
+msgstr "Директор зі зв'язків із громадськістю є юридичним представником Liberapay, в даний момент це {0}."
+
+msgid "Terms of Service"
+msgstr "Умови використання"
+
+msgid "Terms of Use of the MangoPay Electronic Money"
+msgstr "Умови використання електронних грошей MangoPay"
+
+#, python-brace-format
+msgid "{0} is our payments partner, you have to accept their terms of service to be able to fully use Liberapay."
+msgstr "{0} є нашим партнером, вам потрібно прийняти їхні умови використання, щоб користуватися Liberapay без обмежень."
+
+msgid "Privacy Policy"
+msgstr "Політика конфіденційності"
+
+msgid "We do our best to protect everyone's privacy: we do not attempt to track people who visit our website, we strive to collect only the personal information we actually need, and we don't sell it to anyone."
+msgstr "Ми зробимо все можливе, щоб зберегти вашу конфіденційність: ми не намагаємося відслідковувати людей, які відвідують наш веб-сайт, ми прагнемо збирати тільки ту персональну інформацію, яку нам дійсно потрібна, та ми нікому її не продаємо."
+
+msgid "You need to log in to access this page."
+msgstr "Вам потрібно увійти, щоб отримати доступ до цієї сторінки."
+
+msgid "Quarantine"
+msgstr "Карантин"
+
+msgid "Concretely, you are prevented from withdrawing the quarantined money from your Liberapay account to your bank account."
+msgstr "Зокрема, вам не дозволяється виводити гроші, котрі знаходяться в карантині, з аккаунта Liberapay на ваш банківський рахунок."
+
+msgid "Chargebacks"
+msgstr "Відшкодування платежів"
+
+msgid "If despite our fraud prevention efforts you receive money whose origin is revealed to be fraudulent, it falls on you to pay it back."
+msgstr "Якщо, незважаючи на наші зусилля щодо запобігання шахрайства, ви отримали гроші, чиє джерело виявилося незаконним, ви зобов'язані їх повернути."
+
+msgid "Safety"
+msgstr "Безпека"
+
+msgid "We guarantee that the funds you put in our custody will not be lost in case of bankruptcy, whether it affects us or a third party to whom we have delegated the custody of the funds."
+msgstr "Ми гарантуємо, що гроші, які ви віддали нам на збереження, не будуть втрачені у випадку нашого банкрутства або банкрутства третіх осіб, яким ми доручили збереження грошей."
+
+msgid "Wallets"
+msgstr "Гаманці"
+
+msgid "A user's money is held in their wallet. It's like an online bank account, but more limited."
+msgstr "Гроші користувача зберігаються в його гаманці. Це як онлайн-рахунок в банку, але більш обмежений."
+
+msgid "Payday"
+msgstr "День виплат"
+
+#, python-brace-format
+msgid "Payday is when donations are actually executed. It's a program ({0}this one{1}) that we run every Wednesday."
+msgstr "День виплат - це фактично час виплат пожертвувань. Це програма ({0}ось ця{1}), яку ми запускаємо щосереди."
+
+#, python-brace-format
+msgid "Liberapay was launched {0} ago and has {1} users."
+msgstr "Liberapay запущено {0} тому, зареєстровано {1} користувачів."
+
+#, python-brace-format
+msgid "{0} is escrowed within Liberapay."
+msgstr "{0} депонується всередині Liberapay."
+
+#, python-brace-format
+msgid "The last payday was {0} ago and transferred {1} between {2} users."
+msgstr "Останній день виплат був {0} тому, було нараховано {1} між {2} користувачами."
+
+#, python-brace-format
+msgid "{0} participants gave money."
+msgstr "{0} учасників віддали гроші."
+
+#, python-brace-format
+msgid "{0} received money."
+msgstr "{0} отримали гроші."
+
+#, python-brace-format
+msgid "{0} did both."
+msgstr "{0} зробили і те, і інше."
+
+#, python-brace-format
+msgid "On average, people who donate give {0} each to one other user."
+msgid_plural "On average, people who donate give {0} each to {n} other users."
+msgstr[0] "В середньому кожна людина, яка робить пожертвування, віддає {0} кожному користувачу."
+msgstr[1] "В середньому кожна людина, яка робить пожертвування, віддає {0} кожним {n} користувачам."
+msgstr[2] "В середньому кожна людина, яка робить пожертвування, віддає {0} кожним {n} користувачам."
+
+msgid "Open Accounts"
+msgstr "Відкриті рахунки"
+
+msgid "Number of open individual and organization accounts on Liberapay"
+msgstr "Кількість відкритих особистих рахунків та рахунків організацій в Liberapay"
+
+msgid "Active Users"
+msgstr "Активні користувачі"
+
+msgid "Users that gave and/or received money within Liberapay (per week)"
+msgstr "Користувачі, які дають та/або віддають гроші за допомогою Liberapay (в тиждень)"
+
+msgid "Weekly Gifts (€)"
+msgstr "Щотижнева сума обороту (€)"
+
+msgid "Money transferred within Liberapay (per week)"
+msgstr "Суми грошей, перераховані в межах Liberapay (в тиждень)"
+
+msgid "Deposits (€)"
+msgstr "Зарахування (€)"
+
+msgid "Money moved into Liberapay"
+msgstr "Гроші нараховані в Liberapay"
+
+msgid "Withdrawals (€)"
+msgstr "Зняття (€)"
+
+msgid "Money moved out of Liberapay"
+msgstr "Гроші виведені з Liberapay"
+
+msgid "A Liberapay team coordinates donations from multiple donors to multiple donees. Donors choose how much they want to give, donees decide how to share the money, Liberapay computes and executes the transfers from donors to donees."
+msgstr "Команда Liberapay координує пожертвування від безліч спонсорів до безліч отримувачів. Спонсори обирають, як багато вони хочуть віддати, отримувачі вирішують, як розподіляти гроші, Liberapay розраховує так здійснює перекази від спонсорів отримувачам."
+
+msgid "Teams are for peer-to-peer donations, they can't be used by a legal entity to distribute donations to its members."
+msgstr "Команди створені для однорангових пожертвувань, їх не можна використовувати юридичними особами, щоб розподіляти пожертвування між їх учасниками."
+
+msgid "Creating a team"
+msgstr "Створення команди"
+
+#, python-brace-format
+msgid "You need to {0}sign into your own account{1} first."
+msgstr "Спочатку вам {0}потрібно увійти в ваш аккаунт{1}."
+
+msgid "Becoming a team member"
+msgstr "Як стати учасником команди"
+
+msgid "Once you have contributed to a team's project, ask its members to invite you. Don't forget to tell them what your username is."
+msgstr "Коли ви зробили внесок в проект команди, спитайте її учасників, щоб вас запросили. Не забудьте повідомити їм ваше ім'я користувача."
+
+msgid "Sharing the money"
+msgstr "Розподілення грошей"
+
+msgid "Teams don't have a hierarchy, all their members are equal and set their own take."
+msgstr "В командах нема ієрархії, усі їх учасники рівні та встановлюють свої власні бажані виручки."
+
+#, python-brace-format
+msgid "You can change your takes from {0}your teams dashboard{1}. It contains tables that show the nominal takes of all members for the next and previous payday, as well as an estimate of the actual amounts of money they'll receive in the next payday."
+msgstr "Можна змінювати ваші виручки з {0}панелі керування вашими командами{1}. В ній є таблиця, яка показує номінальні виручки усіх учасників за наступний та попередній день виплат, а також оцінку фактичної суми грошей, яку вони отримають в наступний день виплат."
+
+msgid "The nominal takes are the raw numbers that the members input themselves, the actual takes are computed by the system: first it sums up the nominal takes, then it computes the percentage that each take represents, and finally it applies those percentages to the available income. Nominal takes also act as maximums: the actual takes are never higher than the nominal ones, even if additional income is available."
+msgstr "Номінальні виручки - це просто числа, які учасники вводять самі, а актуальні виручки розраховуються системою: спочатку вона підсумовує номінальні виручки, потім вираховує, скільки процентів складає кожна виручка, та наприкінці вона застосовує ці проценти до доступного доходу. Номінальні виручки також грають роль максимумів: актуальна виручка ніколи не буде вищою номінальної, навіть якщо є додатковий дохід."
+
+msgid "You may wonder why we treat nominal takes as maximums instead of simple percentages. It's because having maximums allows a team to have unused income (called “leftover”), and that is good in several ways. Firstly, it provides a “cushion” that stabilizes the income of the team's members. Secondly, it eases the integration of new members into a team, because as they increase their takes they reduce the leftover instead of affecting the income of the other members. Thirdly, it allows our software to adjust the amounts that donors actually transfer to the team's members, in a way that balances the donors' contributions over time, thus making the system more fair. Finally, it encourages donating to a team even if it has already reached its funding goal, which is good for the stability of the team's income."
+msgstr "Ви можете задати запитання, чому ми трактуємо номінальні виручки як максимум замість простих процентів. Це тому, що наявність максимумів дозволяє командам мати невикористаний дохід (так званий \"залишок\") і це добре з декількох причин. По перше, це створює \"подушку\", яка стабілізує дохід учасників. По друге, це полегшує інтеграцію нових учасників в команду, так як, збільшуючи свою виручку, вони зменшують залишок, а не впливають на дохід інших користувачів. По третє, це дозволяє нашому програмному забезпеченню регулювати суми, які донори насправді перераховують учасникам команди, в тому сенсі, що це з часом балансує внесок донора, роблячи систему більш справедливою. Нарешті, це заохочує робити пожертвування команді, навіть якщо вона досягла мети фінансування, що добре для стабільності доходу команди."
+
+msgid "Regulation of take amounts"
+msgstr "Регулювання суми виручки"
+
+msgid "When this feature is enabled for a team, its members can't raise their takes higher than a maximum computed on the basis of the nominal takes at the time of the previous payday. This mechanism is meant to encourage inviting new contributors to join the team, by ensuring that they won't take a disproportionate share of the income in their first weeks."
+msgstr "Коли ця властивість встановлена для команди, її учасники не можуть завищувати свою виручку більше максимума, вираховуємого на основі номінальної виручки попереднього дня виплат. Цей механізм покликаний заохочувати запрошування нових учасників в команду, гарантуючи, що вони не будуть забирати непропорційну долю доходу в перший же тиждень."
+
+msgid "The limit works like this: you can always increase your take to 1.00 if it was below that, you can double your take compared to the previous week, you can raise your take to claim the team's leftover income, and you can bring your take up to the level of the median take in the previous payday. Whichever of these possibilities results in the highest amount is your maximum take for the week."
+msgstr "Обмеження діє наступним чином: ви завжди можете збільшити вашу виручку до 1.00, якщо вона була нижче цього значення, ви можете збільшити вашу виручку з порівняннями минулого тижня, та ви можете збільшити вашу виручку до рівня середньої виручки в минулий день виплат. Ваша виручка за тиждень збільшиться до максимального з цих значень."
+
+msgid "Takes are not limited if the team has only one member, or if the previous week's takes were all zero (which is the case for any new team that has been created after the most recent payday)."
+msgstr "Виручка не обмежена. якщо в команді є тільки один учасник або якщо виручка за минулий тиждень дорівнює нулю (це буває, коли нова команда створена після останнього дня виплат)."
+
+msgid "Removing team membership"
+msgstr "Вихід з команди"
+
+#, python-brace-format
+msgid "You can leave a team from {0}your teams dashboard{1}."
+msgstr "Ви можете покинути команду, використовуючи {0}панель керування командами{1}."
+
+msgid "Kicking a member out of a team is not implemented yet. Please contact support with evidence that the member needs to be kicked out and that there is consensus on that among the other members."
+msgstr "Видалення учасника з команди ще не реалізовано. Надайте службі підтримки докази того, що учасника потрібно видалити з команди, та що це одноголосна думка інших учасників."
+
+#, python-brace-format
+msgid "Last changed {timedelta} ago by {username}."
+msgstr "Було змінено {timedelta} тому користувачем {username}."
+
+msgid "Communities allow you to find people that work on things you care about. You can also subscribe to their newsletters to stay informed."
+msgstr "Спільноти дозволяють знаходити людей, які працюють над важливими для нас речами. Ви також можете підписатися на їх новинні розсилки, щоб бути в курсі."
+
+msgid "Start a new community"
+msgstr "Створити нову спільноту"
+
+#, python-brace-format
+msgid "There is {n} community on Liberapay."
+msgid_plural "There are {n} communities on Liberapay."
+msgstr[0] "В Liberapay {n} спільнота."
+msgstr[1] "В Liberapay {n} спільноти."
+msgstr[2] "В Liberapay {n} спільнот."
+
+msgid "Search communities"
+msgstr "Пошук спільнот"
+
+msgid "Popular Communities"
+msgstr "Популярні спільноти"
+
+msgid "Top Communities In Your Language"
+msgstr "Топ спільнот на вашій мові"
+
+msgid "Sorry, we haven't found any. Why don't you start one?"
+msgstr "На жаль, ми поки що не знайшли нічого. Чому б не створити його?"
+
+msgid "Which platform would you like to explore?"
+msgstr "Яку платформу ви бажаєте переглянути?"
+
+#, python-brace-format
+msgid "{n} connected account"
+msgid_plural "{n} connected accounts"
+msgstr[0] "{n} підключений аккаунт"
+msgstr[1] "{n} підключених аккаунти"
+msgstr[2] "{n} підключених аккаунтів"
+
+#, python-brace-format
+msgid "Explore {0}"
+msgstr "Перелік {0}"
+
+#, python-brace-format
+msgid "Explore Your {0} Contacts"
+msgstr "Перелік ваших {0} контактів"
+
+#, python-brace-format
+msgid "<unused singular (hash=913600022f5361dd8872dc74f6b023e8)>"
+msgid_plural "Here are {n} random Liberapay users who have connected their {0} account:"
+msgstr[0] "unused"
+msgstr[1] "Ось {n} випадкових користувача Liberapay, які підключили свій аккаунт {0}:"
+msgstr[2] "Ось {n} випадкових користувачів Liberapay, який підключили свій аккаунт {0}:"
+
+#, python-brace-format
+msgid "<unused singular (hash=fa66aed7cc36b8a0d266394a9f2b8fef)>"
+msgid_plural "This page shows {n} Liberapay users who have connected their {0} account, in reverse chronological order."
+msgstr[0] "unused"
+msgstr[1] "{0} на цій сторінці {n} користувача Liberapay, які підключили свій аккаунт {0}, у зворотному хронологічному порядку."
+msgstr[2] "{0} на цій сторінці {n} користувачів Liberapay, які підключили свій аккаунт {0}, у зворотному хронологічному порядку."
+
+#, python-brace-format
+msgid "Here is the {n} Liberapay user who has connected their {0} account:"
+msgid_plural "Here are the {n} Liberapay users who have connected their {0} account:"
+msgstr[0] "Ось {n} користувач Liberapay, який підключив свій аккаунт {0}:"
+msgstr[1] "Ось {n} користувача Liberapay, які підключили свій аккаунт {0}:"
+msgstr[2] "Ось {n} користувачів Liberapay, які підключили свій аккаунт {0}:"
+
+msgid "Explore other platforms:"
+msgstr "Перелік інших платформ:"
+
+msgid "Liberapay provides several ways of finding great people to donate to:"
+msgstr "В Liberapay є кілька способів знайти гідних людей, щоб зробити їм пожертвування:"
+
+msgid "A team is a group of users working on a specific project."
+msgstr "Команда - це група користувачів, працюючих над конкретним проектом."
+
+msgid "Explore Teams"
+msgstr "Перелік команд"
+
+msgid "Great nonprofits and companies trying to improve the world."
+msgstr "Гідні некомерційні та комерційні організаціі, які намагаються поліпшити світ."
+
+msgid "Explore Organizations"
+msgstr "Перелік Організацій"
+
+msgid "People like you who contribute to the commons (art, knowledge, software, etc). "
+msgstr "Люди як ви, які вносять внесок в розвиток суспільства (мистецтво, наука, програмне забезпечення та інше). "
+
+msgid "Explore Individuals"
+msgstr "Перелік приватних осіб"
+
+msgid "Liberapay allows pledging to fund people who haven't joined the site yet."
+msgstr "Liberapay дозволяє обіцяти робити пожертвування, щоб фінансувати людей, які ще не приєдналися до сайту."
+
+msgid "Explore Pledges"
+msgstr "Перелік подарунків"
+
+msgid "A repository contains a project's data, for example the source code of an application."
+msgstr "Репозитарій містить дані проекту, наприклад, вихідний код додатку."
+
+msgid "See the most popular repositories belonging to Liberapay users, and browse lists of repos that you've starred on other platforms."
+msgstr "Переглядайте найпопулярніші репозитарії, які належать користувачам Liberapay, а також переліки репозитаріїв, які ви відслідковуєте на інших сайтах."
+
+msgid "Explore Repositories"
+msgstr "Перелік репозитаріїв"
+
+msgid "Browse the accounts that Liberapay users have on other platforms. Find your contacts by connecting your own accounts."
+msgstr "Переглядайте аккаунти користувачів Liberapay, які вже є на інших сайтах. Шукайте знайомих з інших сайтів, з'єднуючи свої аккаунти."
+
+msgid "Explore Social Networks"
+msgstr "Перелік соціальних мереж"
+
+msgid "Explore Communities"
+msgstr "Перелік спільнот"
+
+#, python-brace-format
+msgid "The top {0} individuals on Liberapay are:"
+msgstr "Топ {0} приватних осіб в Liberapay:"
+
+#, python-brace-format
+msgid "List of individuals on Liberapay, page {number} of {total}:"
+msgstr "Перелік приватних осіб в Liberapay, сторінка {number} з {total}:"
+
+#, python-brace-format
+msgid "The top {0} organizations on Liberapay are:"
+msgstr "Топ {0} організацій в Liberapay:"
+
+#, python-brace-format
+msgid "List of organizations on Liberapay, page {number} of {total}:"
+msgstr "Перелік організацій в Liberapay, сторінка {number} з {total}:"
+
+msgid "Create an organization account"
+msgstr "Створити аккаунт організації"
+
+msgid "Top pledges"
+msgstr "Найдорожчі подарунки"
+
+msgid "There are no unclaimed donations right now."
+msgstr "В даний момент нема незатребованих пожертвуваннь."
+
+msgid "Make a pledge"
+msgstr "Зробити подарунок"
+
+msgid "Do you have someone in mind?"
+msgstr "У вас є хто-небудь на прикметі?"
+
+msgid "We can help you find pledgees if you connect your accounts:"
+msgstr "Ми можемо допомогти знайти тих, кого ви бажаєте спонсорувати, якщо ви підключите ваші акаунти:"
+
+#, python-brace-format
+msgid "The most popular repository currently linked to a Liberapay account is:"
+msgid_plural "The {n} most popular repositories currently linked to a Liberapay account are:"
+msgstr[0] "Найпопулярніший репозитарій, пов'язаний з аккаунтом Liberapay:"
+msgstr[1] "{n} найпопулярніших репозитаріів, пов'язаних з аккаунтом Liberapay:"
+msgstr[2] "{n} найпопулярніших репозитаріів, пов'язаних з аккаунтом Liberapay:"
+
+#, python-brace-format
+msgid "List of repositories currently linked to a Liberapay account, page {number} of {total}:"
+msgstr "Перелік репозитаріїв, пов'язаних з аккаунтом Liberapay, сторінка {number} з {total}:"
+
+#, python-brace-format
+msgid "by {author_name}"
+msgstr "від {author_name}"
+
+msgid "Stars"
+msgstr "Обране"
+
+msgid "Browse your favorite repositories"
+msgstr "Перегляд обраних репозитаріїв"
+
+msgid "Link your repositories to your profile"
+msgstr "Зв'язати репозитарії з вашим профілем"
+
+#, python-brace-format
+msgid "The top team on Liberapay is:"
+msgid_plural "The top {n} teams on Liberapay are:"
+msgstr[0] "Найбільш спонсорована команда в Liberapay:"
+msgstr[1] "Найбільш {n} спонсоровані команди в Liberapay:"
+msgstr[2] "Найбільш {n} спонсорованих команд в Liberapay:"
+
+#, python-brace-format
+msgid "List of teams on Liberapay, page {number} of {total}:"
+msgstr "Перелік команд в Liberapay, сторінка {number} з {total}:"
+
+msgid "Create a team"
+msgstr "Створити команду"
+
+#, python-brace-format
+msgid "{0} community settings"
+msgstr "Налаштунки спільноти {0}"
+
+msgid "Sidebar text"
+msgstr "Текст на бічній панелі"
+
+#, python-brace-format
+msgid "This community was created {0} ago and has {n} member."
+msgid_plural "This community was created {0} ago and has {n} members."
+msgstr[0] "Ця спільнота була створена {0} тому та нараховує {n} учасника."
+msgstr[1] "Ця спільнота була створена {0} тому та нараховує {n} учасника."
+msgstr[2] "Ця спільнота була створена {0} тому та нараховує {n} учасників."
+
+#, python-brace-format
+msgid ""
+"Are you a contributor in the {0} community? Then join it on Liberapay!\n"
+"Soon you'll be able to advertise your community projects here and post status updates about your work."
+msgstr ""
+"Ви робите внесок в спільноту {0}? Тоді приєднайтеся до неї в Liberapay!\n"
+"Після цього ви зможете рекламувати проекти вашій спільноті та публікувати оновлення про стан вашої роботи."
+
+msgid "Join"
+msgstr "Приєднатися"
+
+msgid "New Members"
+msgstr "Нові учасники"
+
+msgid "Community newsletters will help you stay informed about what's going on and which projects need support. They're not operational yet but you can already subscribe."
+msgstr "Інформаційні бюлетені спільноти допоможуть вам бути в курсі того, що відбувається, та які проекти потребують підтримки. Бюлетені ще не функціонують, але ви вже можете підписуватися на них."
+
+#, python-brace-format
+msgid "{n} subscriber"
+msgid_plural "{n} subscribers"
+msgstr[0] "{n} підписник"
+msgstr[1] "{n} підписника"
+msgstr[2] "{n} підписників"
+
+msgid "Use underscores (_) instead of spaces. All unicode alphanumeric characters are allowed, as well as dots (.) and dashes (-)."
+msgstr "Використовуйте підкреслення (_) замість пробілів. Дозволені всі алфавітно-цифрові символи Юнікоду, в тому числі крапки (.) та дефіс (-)."
+
+msgid "Language of the name"
+msgstr "Мова назви"
+
+msgid "We help you fund the creators and projects you appreciate."
+msgstr "Ми допомагаємо вам фінансувати авторів та проекти, які ви цінуєте."
+
+msgid "Liberapay is a recurrent donations platform."
+msgstr "Liberapay - це платформа для періодичних пожертвувань."
+
+msgid "Receive"
+msgstr "Отримуйте пожертвування"
+
+msgid "Are you a creator of commons? Do you make free art, spread free knowledge, write free software? Or something else that can be funded by recurrent donations?"
+msgstr "Ви вносите внесок в розвиток спільноти? Ви створюєте вільне мистецтво, розповсюджуєте вільні знання, пишете безкоштовне програмне забезпечення? Або щось інше, яке може бути профінансоване періодичними пожертвуваннями?"
+
+msgid "Yes? Then Liberapay is for you! Create your account, fill your profile, and ask your audience to financially support your work."
+msgstr "Так? Тоді Liberapay для вас! Створіть аккаунт, заповнюйте профіль та попросіть вашу аудиторію підтримати вашу роботу фінансово."
+
+msgid "Create your account"
+msgstr "Створити аккаунт"
+
+#, python-brace-format
+msgid "You receive {0} per week."
+msgstr "Ви отримуєте {0} в тиждень."
+
+#, python-brace-format
+msgid "You are currently refusing donations, you can change that {0}on your profile{1}."
+msgstr "В даний момент ви відмовляєтесь від пожертвувань, можна змінити це {0}в вашому профілі{1}."
+
+#, python-brace-format
+msgid "Congratulations, you have reached your goal of receiving {0} per week!"
+msgstr "Вітаємо, ви досягли вашої мети отримувати {0} в тиждень!"
+
+msgid "To receive money, do something awesome and then tell people about it:"
+msgstr "Щоб отримати гроші, зробіть що-небудь дивовижне та розкажіть людям про це:"
+
+#, python-brace-format
+msgid "{0}Fill out your profile{1}."
+msgstr "{0}Заповнити профіль{1}."
+
+#, python-brace-format
+msgid "{0}Embed our widgets{1} on your blog/website."
+msgstr "{0}вбудувати віджети{1} в ваш блог/сайт."
+
+msgid "Contact the people who benefit from your work and ask them to support you."
+msgstr "Зв'яжіться з людьми, які витягають вигоду з вашої роботи, та попросіть їх підтримати вас."
+
+msgid "We need to know who you are before we can legally start to collect money for you."
+msgstr "Ми повинні знати, хто ви, перш ніж ми зможемо легально почати збирати гроші для вас."
+
+msgid "How it works for donors"
+msgstr "Як це працює для спонсорів"
+
+msgid "1. Set up a donation"
+msgstr "1. Налаштуйте пожертвування"
+
+msgid "Find someone you want to give money to, then choose an amount and a period (weekly, monthly, or yearly)."
+msgstr "Знайдіть когось, кому ви бажаєте дати гроші, потім оберіть суму та період (щотижнево, щомісячно або щорічно)."
+
+msgid "2. Add money"
+msgstr "2. Внесіть гроші"
+
+#, python-brace-format
+msgid "On Liberapay donations are funded in advance. You have control over how much money you put in and when. Adding more money at once results in a lower percentage of {0}transaction fees{1}."
+msgstr "В Liberapay пожертвування фінансуються заздалегідь. Вам необхідно контролювати, скільки грошей ви вносите та коли. Внесення більшої суми за раз знижує процент {0}комісії за переказ{1}."
+
+msgid "3. Keep your donation funded"
+msgstr "3. Підтримайте фінансування ваших пожертвувань"
+
+msgid "When your account no longer contains enough money to fund your donations we send you a notification via email so you can add money again. Or you can discontinue your donation."
+msgstr "Коли на вашому аккаунті стає недостатньо грошей, щоб фінансувати пожертвування, ми надсилаємо вам повідомлення поштою, так що ви можете додати гроші. Або ви можете припинити робити пожертвування."
+
+msgid "How it works for creators"
+msgstr "Як це працює для авторів"
+
+msgid "1. Create your account"
+msgstr "1. Створіть аккаунт"
+
+msgid "An email address is all you'll need. No PayPal account required."
+msgstr "Вам потрібна тільки адреса електронної пошти. Аккаунт PayPal не потрібний."
+
+msgid "2. Fill out your profile"
+msgstr "2. Заповніть свій профіль"
+
+msgid "Explain what you do, why you've chosen to ask for donations, what the money will be used for, etc."
+msgstr "Поясніть, що ви робите, чому ви вирішили просити робити пожертвування, як будуть використовуватися гроші і так далі."
+
+msgid "3. Reach out to your audience"
+msgstr "3. Зверніться до вашої аудиторії"
+
+msgid "How it works internally"
+msgstr "Як це працює зсередини"
+
+#, python-brace-format
+msgid "Liberapay is run transparently by a {1}non-profit organization{0}, its {2}source code{0} is public."
+msgstr "Liberapay прозоро керується {1}некомерційною організацією{0}, його {2}вихідний код{0} є відкритим."
+
+#, python-brace-format
+msgid "We rely on your support to keep Liberapay running and {link_start}improving{link_end}."
+msgstr "Ми сподіваємося на вашу підтримку, щоб продовжити підтримувати та {link_start}розвивати{link_end} Liberapay."
+
+msgid "Fund Liberapay"
+msgstr "Фінансувати Liberapay"
+
+msgid "Features"
+msgstr "Особливості"
+
+#, python-brace-format
+msgid "A team allows members of a project to receive money and share it, without having to set up a legal entity. {0}Learn more…{1}"
+msgstr "Команда дозволяє учасникам проекту отримувати гроші і розподіляти їх, без створення юридичної особи. {0}Дізнатися більше... {1}"
+
+msgid "Multiple languages"
+msgstr "Різні мови"
+
+#, python-brace-format
+msgid "Our service is currently available in {n} language."
+msgid_plural "Our service is currently available in {n} languages."
+msgstr[0] "Наш сервіс в даний момент доступний на {n} мові."
+msgstr[1] "Наш сервіс в даний момент доступний на {n} мовах."
+msgstr[2] "Наш сервіс в даний момент доступний на {n} мовах."
+
+#, python-brace-format
+msgid "It's also partially translated into {n} other language ({link_open}you can contribute{link_close})."
+msgid_plural "It's also partially translated into {n} other languages ({link_open}you can contribute{link_close})."
+msgstr[0] "Він також частково перекладений на {n} іншу мову ({link_open}ви можете внести свій внесок{link_close})."
+msgstr[1] "Він також частково перекладений на {n} інші мови ({link_open}ви можете внести свій внесок{link_close})."
+msgstr[2] "Він також частково перекладений на {n} інших мовах ({link_open}ви можете внести свій внесок{link_close})."
+
+#, python-brace-format
+msgid "<unused singular (hash=e8738ad6e84751becc01756b41d4dc45)>"
+msgid_plural "Your profile descriptions and other texts can be published in up to {n} languages."
+msgstr[0] "unused"
+msgstr[1] "Опис вашого профілю та інші тексти можна публікувати на {n} мовах."
+msgstr[2] "Опис вашого профілю та інші тексти можна публікувати на {n} мовах."
+
+msgid "Multiple currencies"
+msgstr "Різні валюти"
+
+msgid "We currently support two currencies: the euro (€) and the US dollar ($). We do not handle crypto-currencies like bitcoin."
+msgstr "В даний момент ми підтримуємо дві валюти: євро (€) та долар США ($). Ми не працюємо з криптовалютами, наприклад з біткоіном."
+
+msgid "Integrations"
+msgstr "Інтеграції"
+
+#, python-brace-format
+msgid "<unused singular (hash=299a6b08add23ce80f4607e9a9e15261)>"
+msgid_plural "You can link to your profile the accounts you own on {platform1}, {platform2}, {platform3}, and {n} other platforms."
+msgstr[0] "unused"
+msgstr[1] "Ви можете зв'язати ваш профіль з вашими аккаунтами в {platform1}, {platform2}, {platform3} та {n} інших платформах."
+msgstr[2] "Ви можете зв'язати ваш профіль з вашими аккаунтами в {platform1}, {platform2}, {platform3} та {n} іншими платформами."
+
+#, python-brace-format
+msgid "You can also easily list on your profile the repositories you contribute to on {platforms_list}."
+msgstr "Ви також можете легко перерахувати в вашому профілі репозитарії, в які ви вносите внесок в {platforms_list}."
+
+msgid "Liberapay allows you to pledge to donate to people who haven't joined the site yet. The donation will automatically start if they sign up to receive it. We'll send you a notification when that happens."
+msgstr "Liberapay дозволяє робити подарунки людям, які ще не приєдналися до сайту. Пожертвування автоматично почнуться, якщо вони зареєструються, щоб отримати його. Ми надішлемо вам повідомлення, якщо це трапиться."
+
+msgid "Sponsors"
+msgstr "Спонсори"
+
+#, python-brace-format
+msgid "Donations from businesses and nonprofits are welcome on Liberapay. If you have any questions, don't hesitate to {0}contact us{1}."
+msgstr "Пожертвування від бізнесу та некомерційних організацій завжди бажані в Liberapay. Якщо у вас є запитання, не соромтеся {0}зв'язатися з нами{1}."
+
+#, python-brace-format
+msgid "There is currently {n} sponsor on the platform, this section is our way of thanking them."
+msgid_plural "There are currently {n} sponsors on the platform, this section is our way of thanking them."
+msgstr[0] "В даний момент на сайті {n} спонсор, цей розділ - наш спосіб подякувати їм."
+msgstr[1] "В даний момент на сайті {n} спонсора, цей розділ - наш спосіб подякувати їм."
+msgstr[2] "В даний момент на сайті {n} спонсорів, цей розділ - наш спосіб подякувати їм."
+
+msgid "The list below is rotated pseudorandomly."
+msgstr "Перелік нижче оновлюється псевдовипадковим чином."
+
+msgid "Thanks"
+msgstr "Дякуємо"
+
+msgid "Liberapay benefits from sponsored accounts on the following open source services:"
+msgstr "Liberapay отримує перевагу від спонсорських аккаунтів на наступних платформах з відкритим кодом:"
+
+msgid "Recent Activity"
+msgstr "Нещодавна активність"
+
+#, python-brace-format
+msgid "<unused singular (hash=4f244253609169be367af59d103aa723)>"
+msgid_plural "{n} user accounts have been created in the past month. The most recent was {0} ago."
+msgstr[0] "unused"
+msgstr[1] "В минулому місяці було створено {n} призначених для користувача аккаунта. Останній був створений {0} тому."
+msgstr[2] "В минулому місяці було створено {n} призначених для користувача аккаунтів. Останній був створений {0} тому."
+
+#, python-brace-format
+msgid "<unused singular (hash=e5b7d2c32b1e52c487dbaf69fc0de6a6)>"
+msgid_plural "{n} new donations have been started in the past month, increasing total weekly funding by {money_amount}."
+msgstr[0] "unused"
+msgstr[1] "{n} нових пожервуваннь було почато в минулому місяці, що збільшило загальне щотижневе фінансування на {money_amount}."
+msgstr[2] "{n} нових пожервуваннь було почато в минулому місяці, що збільшило загальне щотижневе фінансування на {money_amount}."
+
+#, python-brace-format
+msgid "<unused singular (hash=ac451209b33be4d9667ad1626138debd)>"
+msgid_plural "{n} new {link_open}pledges{link_close} have been made in the past month, adding {money_amount} of weekly donations waiting to be claimed."
+msgstr[0] "unused"
+msgstr[1] "{n} нових {link_open}подарунки{link_close} було зроблено в минулому місяці, що додало {money_amount} до щотижневих пожертвувань, які очікують подання заявки."
+msgstr[2] "{n} нових {link_open}подарунків{link_close} було зроблено в минулому місяці, що додало {money_amount} до щотижневих пожертвувань, які очікують подання заявки."
+
+#, python-brace-format
+msgid "<unused singular (hash=d75fb4039659890366270f5c2f3af63a)>"
+msgid_plural "{money_amount} were transferred last week between {n} users."
+msgstr[0] "unused"
+msgstr[1] "{money_amount} було перераховано минулого тижня між {n} користувачами."
+msgstr[2] "{money_amount} було перераховано минулого тижня між {n} користувачами."
+
+msgid "More stats"
+msgstr "Більше статистики"
+
+msgid "Learn more"
+msgstr "Дізнатися більше"
+
+msgid "Follow us"
+msgstr "Підписуйтесь на нас"
+
+msgid "Log In"
+msgstr "Увійти"
+
+#, python-brace-format
+msgid "Fetching your account data from {platform} has failed (error code {x}). If the problem persists please contact support@liberapay.com."
+msgstr "Отримання даних вашого аккаунта з {platform} не вдалося (код помилки {x}). Якщо проблема збережеться, зв'яжіться з support@liberapay.com."
+
+msgid "Migrating from Gratipay"
+msgstr "Міграція з Gratipay"
+
+msgid "Oops, you need to go back to Gratipay and log in before starting the migration."
+msgstr "Упс, вам потрібно повернутися в Gratipay та увійти в систему перед початком міграції."
+
+msgid "Go back"
+msgstr "Назад"
+
+#, python-brace-format
+msgid "Welcome, {username}!"
+msgstr "Ласкаво просимо, {username}!"
+
+#, python-brace-format
+msgid "Please confirm that you want us to create a Liberapay account for you and import data from {platform}."
+msgstr "Будь ласка, підтвердіть, що ви бажаєте, щоб ми створили аккаунт Liberapay для вас та імпортували дані з {platform}."
+
+#, python-brace-format
+msgid "Here is an overview of what we will import from {platform}:"
+msgstr "Ось перегляд того, що буде імпортовано з {platform}:"
+
+msgid "basic account data (username, avatar, some privacy settings, etc)"
+msgstr "базові дані аккаунта (ім'я користувача, аватар, деякі налаштунки конфіденційності та інше)"
+
+msgid "profile descriptions"
+msgstr "опис профілю"
+
+msgid "teams (we will create them for you)"
+msgstr "команди (ми створимо їх для вас)"
+
+msgid "ongoing donations (if the donee hasn't joined Liberapay yet a pledge will be created instead)"
+msgstr "майбутні пожертвування (якщо дароотримувач ще не приєднався до Liberapay, замість цього буде створений подарунок)"
+
+#, python-brace-format
+msgid "elsewhere accounts (e.g. if your Twitter account is connected to your {platform} account it will also be linked on Liberapay)"
+msgstr "інші аккаунти (наприклад, якщо ваш Twitter аккаунт з'єднаний з аккаунтом {platform}, він також буде з'єднаний з Liberapay)"
+
+#, python-brace-format
+msgid "email addresses (we won't ask you to prove ownership when it's already been verified by {platform})"
+msgstr "адреса електронної пошти (ми не будемо вас просити її підтверджувати, якщо вона вже перевірена сайтом {platform})"
+
+msgid "and what we cannot import:"
+msgstr "та те, чого ми не можемо імпортувати:"
+
+msgid "any saved credit card number"
+msgstr "будь які збережені номера кредитних карт"
+
+msgid "any money currently in the account"
+msgstr "будь-які гроші на рахунку"
+
+msgid "the account's history (ledger, etc)"
+msgstr "історія рахунку (бухгалтерська книга та інше)"
+
+msgid "any paypal address (our payment processor doesn't support paypal yet)"
+msgstr "будь-яка адреса paypal (наша платіжна система ще не підтримує paypal)"
+
+#, python-brace-format
+msgid "Please input an email address (your {platform} account doesn't have a primary one):"
+msgstr "Введіть адресу електронної пошти (у вашого аккаунту в {platform} нема основної адреси):"
+
+msgid "Proceed"
+msgstr "Продовжити"
+
+msgid "Does this existing account belong to you?"
+msgstr "Цей існуючий аккаунт належить вам?"
+
+msgid "If this address belongs to you please log in before continuing:"
+msgstr "Якщо ця адреса належить вам, то увійдіть в систему для продовження:"
+
+msgid "Otherwise please input an email address which does belong to you:"
+msgstr "В іншому випадку введіть адресу електронної пошти, яка дійсно належить вам:"
+
+#, python-brace-format
+msgid "The data import from {platform} has been successfully completed."
+msgstr "Імпорт даних з {platform} успішно завершено."
+
+#, python-brace-format
+msgid "Your username \"{0}\" was the same as your team's name, so it was attributed to the team instead of your personal account."
+msgstr "Ваше ім'я користувача \"{0}\" співпадає з назвою вашої команди, тому воно буде віднесено до команди, замість особистого аккаунта."
+
+#, python-brace-format
+msgid "{n} profile statement was imported."
+msgid_plural "{n} profile statements were imported."
+msgstr[0] "Було імпортовано {n} запис про профіль."
+msgstr[1] "Було імпортовано {n} записи про профіль."
+msgstr[2] "Були імпортовано {n} записів про профіль."
+
+#, python-brace-format
+msgid "The import failed, sorry. The error has been recorded, we'll fix it as soon as possible. Identifier: {0}."
+msgstr "Збій імпорту, вибачте. Помилку збережено та ми виправимо її як можна швидше. Ідентифікатор: {0}."
+
+#, python-brace-format
+msgid "{n} elsewhere account was imported:"
+msgid_plural "{n} elsewhere accounts were imported:"
+msgstr[0] "Було імпортовано {n} інший аккаунт:"
+msgstr[1] "Було імпортовано {n} інших аккаунти:"
+msgstr[2] "Були імпортовані {n} інших аккаунтів:"
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" has been linked to your Liberapay profile."
+msgstr "Аккаунт {elsewhere_platform} \"{account_name}\" зв'язаний з вашим профілем Liberapay."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" was already linked to your Liberapay profile."
+msgstr "Аккаунт {elsewhere_platform} \"{account_name}\" вже зв'язаний з вашим аккаунтом Liberapay."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" could not be linked to your Liberapay profile because another {elsewhere_platform} account was already linked."
+msgstr "Аккаунт {elsewhere_platform} \"{account_name}\" не може бути зв'язаний з вашим профілем Liberapay, тому що з ним зв'язаний інший аккаунт {elsewhere_platform}."
+
+#, python-brace-format
+msgid "The {elsewhere_platform} account \"{account_name}\" could not be linked to your Liberapay profile because it was already linked to another account."
+msgstr "Аккаунт {elsewhere_platform} \"{account_name}\" не може бути зв'язаний з вашим профілем Liberapay, тому що він вже зв'язаний з іншим аккаунтом."
+
+msgid "Manage this team"
+msgstr "Керування цією командою"
+
+#, python-brace-format
+msgid "This team was not recreated because an account named \"{0}\" already exists."
+msgstr "Ця команда не буде перестворена, тому що аккаунт під назвою \"{0}\" вже існує."
+
+msgid "No teams were imported."
+msgstr "Жодної команди не було імпортовано."
+
+msgid "Donations"
+msgstr "Пожертвування"
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} has been recreated on Liberapay and allocated to {name2} based on email address matching."
+msgstr "Ваше пожертвування {money_amount} в тиждень для {name} в {platform} було перестворено в Liberapay та призначене користувачу {name2} на основі співпадіння адреси електронної пошти."
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} has been recreated on Liberapay as a pledge to the {elsewhere_platform} user {name2}."
+msgstr "Ваше пожертвування {money_amount} в тиждень для {name} в {platform} було перестворено в Liberapay як подарунок для користувача {name2} з сайту {elsewhere_platform}."
+
+#, python-brace-format
+msgid "Your donation of {money_amount} per week to {name} on {platform} was not recreated because {name2} has opted out of receiving donations on Liberapay."
+msgstr "Ваше пожертвування {money_amount} в тиждень для {name} в {platform} не було перестворено, тому що {name2} відключив отримання пожертвувань в Liberapay."
+
+msgid "Manage your donations"
+msgstr "Керування вашими пожертвуваннями"
+
+msgid "Email addresses"
+msgstr "Адреса електронної пошти"
+
+#, python-brace-format
+msgid "The email address {0} has been linked to your Liberapay account."
+msgstr "Адресу електронної пошти {0} зв'язано з вашим аккаунтом Liberapay."
+
+#, python-brace-format
+msgid "The email address {0} has been linked to your Liberapay account, however it still needs to be verified."
+msgstr "Адреса електронної пошти {0} зв'язана з вашим аккаунтом Liberapay, але його досі потрібно підтвердити."
+
+#, python-brace-format
+msgid "The email address {0} was already linked to your account."
+msgstr "Адреса електронної пошти {0} вже зв'язано з вашим аккаунтом."
+
+#, python-brace-format
+msgid "The email address {0} could not be linked to your account because it was already connected to another account."
+msgstr "Адресу електронної пошти {0} не може бути зв'язано з вашим аккаунтом, тому що вона вже зв'язана з іншим аккаунтом."
+
+#, python-brace-format
+msgid ""
+"We were unable to determine if you are a member of the {0} team on {1}.\n"
+"\n"
+"Please {2}check that you gave us the necessary permissions{3}."
+msgstr ""
+"Ми не змогли визначити, чи є ви учасником команди {0} в {1}\n"
+"\n"
+"{2}Перевірте, що ви дали нам усі необхідні права{3}."
+
+#, python-brace-format
+msgid "Are you really an administrator of the {0} team?"
+msgstr "Ви дійсно адміністратор команди {0}?"
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone who isn't an administrator of the {1} team. Please sign out and {2}try again{3}."
+msgstr "Спроба заявити права на цей аккаунт не увінчалася успіхом, тому що ви увійшли в {0} як хтось, хто не є адміністратором команди {1}. Вийдіть та {2}спробуйте ще раз{3}."
+
+#, python-brace-format
+msgid "Are you really {0}?"
+msgstr "Ви дійсно {0}?"
+
+#, python-brace-format
+msgid "Your attempt to claim this account failed because you're logged into {0} as someone else. Please sign out and {1}try again{2}."
+msgstr "Спроба заявити права на цей аккаунт не увінчалася успіхом, тому що ви увійшли в {0} як хтось інший. Вийдіть та {1}спробуйте ще раз{2}."
+
+#, python-brace-format
+msgid "{0} is a private team"
+msgstr "{0} - прихована команда"
+
+#, python-brace-format
+msgid "{0} is a big team"
+msgstr "{0} - велика команда"
+
+#, python-brace-format
+msgid "{0} is a team with {n} public member"
+msgid_plural "{0} is a team with {n} public members"
+msgstr[0] "{0} - команда з {n} відкритим учасником"
+msgstr[1] "{0} - команда з {n} відкритими учасниками"
+msgstr[2] "{0} - команда з {n} відкритими учасниками"
+
+msgid "Explore unclaimed donations"
+msgstr "Переглянути незатребовані пожертвування"
+
+#, python-brace-format
+msgid "This page is dedicated to the {platform} user {user_name}:"
+msgstr "Ця сторінка присвячена користувачу {platform} з {user_name}:"
+
+#, python-brace-format
+msgid "Profile on {0}"
+msgstr "Профіль в {0}"
+
+#, python-brace-format
+msgid "A Liberapay user has pledged to donate {0} per week to {1}."
+msgid_plural "{n} Liberapay users have pledged to donate a total of {0} per week to {1}."
+msgstr[0] "Користувач Liberapay пообіцяв робити пожертвування в {0} в тиждень для {1}."
+msgstr[1] "{n} користувача Liberapay пообіцяли робити пожертвування на загальну суму {0} в тиждень для {1}."
+msgstr[2] "{n} користувачів Liberapay пообіцяли робити пожертвування на загальну суму {0} в тиждень для {1}."
+
+#, python-brace-format
+msgid "{0} has opted out of Liberapay"
+msgstr "{0} покинув Liberapay"
+
+#, python-brace-format
+msgid "If you are an administrator of this {0} team account, you can unlock it to allow people to pledge tips to your team on Liberapay."
+msgstr "Якщо ви адміністратор аккаунта цієї команди {0}, то ви можете розблокувати її, щоб дозволити людям робити подарунки вашій команді в Liberapay."
+
+#, python-brace-format
+msgid "If you are {username} on {platform}, you can unlock your account to allow people to pledge to donate to you on Liberapay."
+msgstr "Якщо ви {username} в {platform}, то ви можете розблокувати ваш аккаунт, щоб дозволити людям робити вам подарунки в Liberapay."
+
+msgid "Unlock"
+msgstr "Розблокувати"
+
+msgid "You can donate directly to the team's members:"
+msgstr "Ви можете робити пожертвування учасникам команди напряму:"
+
+#, python-brace-format
+msgid "{0} declines donations"
+msgstr "{0} відмовляється приймати пожертвування"
+
+#, python-brace-format
+msgid "{0} accepts donations"
+msgstr "{0} приймає пожертвування"
+
+#, python-brace-format
+msgid "{0} opted out of Liberapay"
+msgstr "{0} покинув Liberapay"
+
+#, python-brace-format
+msgid "{0} hasn't joined Liberapay yet"
+msgstr "{0} ще не приєднався до Liberapay"
+
+#, python-brace-format
+msgid "Are you {0}?"
+msgstr "Ви {0}?"
+
+#, python-brace-format
+msgid "Are you an administrator of this {0} team account? Connect it to your Liberapay account."
+msgstr "Ви адміністратор аккаунта команди {0}? Підключіть його до свого аккаунту Liberapay."
+
+msgid "Connect team account"
+msgstr "Підключити аккаунт команди"
+
+msgid "We never collect money for you unless you join."
+msgstr "Ми ніколи не будемо збирати гроші для вас, поки ви не приєднаєтеся."
+
+#, python-brace-format
+msgid "Connect this {0} account to your Liberapay profile."
+msgstr "Підключити аккаунт {0} в вашому профілю Liberapay."
+
+msgid "Don't like what you see?"
+msgstr "Не подобається те, що ви бачите?"
+
+#, python-brace-format
+msgid "If you are an owner of this {0} account, you can explicitly opt out of Liberapay by locking it. We don't allow new pledges to locked accounts."
+msgstr "Якщо ви власник цього {0} аккаунта, то ви можете явно покинути Liberapay, заблокувавши його. Ми не даємо робити нові подарунки для заблокованих аккаунтів."
+
+msgid "Lock"
+msgstr "Заблокувати"
+
+msgid "Liberapay is a way to thank and support your favorite artists, musicians, writers, programmers, etc. by setting up a small weekly cash gift to them."
+msgstr "Liberapay - це спосіб подякувати та підтримувати своїх улюблених виконавців, музикантів, письменників, програмістів тощо, створюючи невеликий щотижневий грошовий подарунок для них."
+
+#, python-brace-format
+msgid "{0} returned this error message: {1}"
+msgstr "{0} повернув повідомлення про помилку: {1}"
+
+msgid "Social Explorer"
+msgstr "Соціальний оглядач"
+
+#, python-brace-format
+msgid "Note: privacy settings may prevent Liberapay from seeing some of your {0} friends."
+msgstr "Примітка: налаштунки приватності можуть не дозволити Liberapay виявити деяких з ваших друзів {0}."
+
+#, python-brace-format
+msgid "Please refresh your {0} connection to find your friends from there."
+msgstr "Оновити підключення аккаунта з {0}, щоб знайти ваших друзів звідси."
+
+msgid "Refresh"
+msgstr "Оновити"
+
+#, python-brace-format
+msgid "Connect your {0} account to find your friends from there."
+msgstr "Підключити аккаунт {0}, щоб знайти ваших друзів звідси."
+
+msgid "No friends found."
+msgstr "Не знайдено жодного друга."
+
+#, python-brace-format
+msgid "You have {n} friend on {0}."
+msgid_plural "You have {n} friends on {0}."
+msgstr[0] "У вас {n} друг в {0}."
+msgstr[1] "У вас {n} друга в {0}."
+msgstr[2] "У вас {n} друзів в {0}."
+
+msgid "On Liberapay?"
+msgstr "В Liberapay?"
+
+msgid "Receives"
+msgstr "Отримує"
+
+msgid "Support"
+msgstr "Підтримка"
+
+msgid "hidden"
+msgstr "приховано"
+
+#, python-brace-format
+msgid "{0} doesn't accept donations"
+msgstr "{0} не приймає пожертвування"
+
+msgid "The address you provided is not valid: it doesn't contain any “@” symbol."
+msgstr "Уведена вами адреса неправильна: вона не містить символу \"@\"."
+
+#, python-brace-format
+msgid "'{0}' is not a valid domain name."
+msgstr "'{0}' неправильне ім'я домену."
+
+msgid "Which account?"
+msgstr "Який аккаунт?"
+
+#, python-brace-format
+msgid "Please enter the name of the {0} account you would like to connect:"
+msgstr "Введіть назву аккаунта {0}, який ви бажаєте підключити:"
+
+#, python-brace-format
+msgid "{0} username"
+msgstr "Ім'я користувача {0}"
+
+#, python-brace-format
+msgid "Please enter the address of the {0} account you would like to connect:"
+msgstr "Введіть адресу аккаунта {0}, яку ви бажаєте підключити:"
+
+msgid "Please Confirm"
+msgstr "Будь ласка, підтвердіть"
+
+#, python-brace-format
+msgid "{0} is connected to {1} on Liberapay. Transfer it?"
+msgstr "{0} підключений до {1} в Liberapay. Перенести?"
+
+msgid "How the accounts are now"
+msgstr "В якому стані аккаунти зараз"
+
+msgid "How the accounts will be after the transfer"
+msgstr "В якому стані аккаунти будуть після перенесення"
+
+msgid "Abandoned:"
+msgstr "Покинутий:"
+
+msgid "Transfer the account"
+msgstr "Перенести аккаунт"
+
+msgid "Sorry, we didn't find anything matching your query."
+msgstr "На жаль, ми не знайшли нічого, що відповідає вашому запиту."
+
+msgid "Whose work do you appreciate?"
+msgstr "Чию роботу ви цінуєте?"
+
+msgid "Found a matching username"
+msgid_plural "Found matching usernames"
+msgstr[0] "Знайти відповідне ім'я користувача"
+msgstr[1] "Знайти відповідні імена користувачів"
+msgstr[2] "Знайти відповідні імена користувачів"
+
+msgid "Found a matching community name"
+msgid_plural "Found matching community names"
+msgstr[0] "Знайти відповідне ім'я спільноти"
+msgstr[1] "Знайти відповідні назви спільнот"
+msgstr[2] "Знайти відповідні назви спільнот"
+
+#, python-brace-format
+msgid "{n} member"
+msgid_plural "{n} members"
+msgstr[0] "{n} учасник"
+msgstr[1] "{n} учасника"
+msgstr[2] "{n} учасників"
+
+msgid "Found a matching repository"
+msgid_plural "Found matching repositories"
+msgstr[0] "Знайти відповідний репозитарій"
+msgstr[1] "Знайти відповідні репозитарії"
+msgstr[2] "Знайти відповідні репозитарії"
+
+#, python-brace-format
+msgid "{username} has a repository named {repo_name} in their {platform} account"
+msgstr "У {username} є репозитарій під назвою {repo_name} в його аккаунті {platform}"
+
+msgid "Found a matching user statement"
+msgid_plural "Found matching user statements"
+msgstr[0] "Знайти відповідний опис користувача"
+msgstr[1] "Знайти відповідний опис користувачів"
+msgstr[2] "Знайти відповідний опис користувачів"
+
+msgid "Didn't find who you were looking for?"
+msgstr "Не знайшли того, кого шукали?"
+
+msgid "You can also pledge to people who haven't joined Liberapay yet:"
+msgstr "Ви можете робити подарунки людям, які ще не приєдналися до Liberapay:"
+
+msgid "Sign In"
+msgstr "Увійти"
+
+msgid "If you already have an account, log in:"
+msgstr "Якщо у вас вже є аккаунт, увійдіть в систему:"
+
+msgid "Otherwise, sign up:"
+msgstr "В іншому випадку зареєструйтеся:"
+
+msgid "Sign Out"
+msgstr "Вийти"
+
+msgid "Sign Up"
+msgstr "Зареєструватися"
+
+#, python-brace-format
+msgid "You are already logged in as {0}."
+msgstr "Ви вже авторизовані як {0}."

@@ -1,0 +1,17 @@
+% macro icon_span(classes)
+    <span class="{{ classes }}" aria-hidden="true"></span>
+% endmacro
+
+% macro glyphicon(name, sr='')
+    <span class="glyphicon glyphicon-{{ name }}" aria-hidden="true"></span>
+    % if sr
+        <span class="sr-only">{{ sr }}</span>
+    % endif
+% endmacro
+
+% macro fontawesome(name, sr='')
+    <span class="fa fa-{{ name }}" aria-hidden="true"></span>
+    % if sr
+        <span class="sr-only">{{ sr }}</span>
+    % endif
+% endmacro

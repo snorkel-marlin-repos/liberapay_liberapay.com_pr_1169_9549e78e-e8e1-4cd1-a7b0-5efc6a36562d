@@ -1,0 +1,27 @@
+% extends "templates/base.html"
+
+% block subnav
+    {% set pages = ([
+        ('/giving/', _('Giving')),
+        ('/receiving/', _('Receiving')),
+        ('/wallet/', _('Wallet')),
+        ('/settings/', _('Settings')),
+        ('/identity', _('Identity')),
+    ] if participant.is_person else [
+        ('/receiving/', _('Receiving')),
+    ]) + [
+        ('/emails/', _('Emails')),
+        ('/widgets/', _('Widgets')),
+    ] + ([
+        ('/admin', 'Admin')
+    ] if user.is_admin else []) %}
+    % from "templates/nav.html" import nav with context
+    <div class="collapse-md">
+    <button class="btn btn-default" type="button"
+            data-toggle="collapse" data-target="#subnav-collapse"
+            >{{ title + (': ' + subhead if subhead else '') }} <span class="caret"></span></button>
+    <ul class="nav nav-tabs" id="subnav-collapse">
+        {{ nav(pages, base='/'+participant.username) }}
+    </ul>
+    </div>
+% endblock

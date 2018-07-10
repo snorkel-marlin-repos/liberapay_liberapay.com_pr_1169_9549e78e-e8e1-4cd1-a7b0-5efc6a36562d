@@ -1,0 +1,8 @@
+from liberapay.utils import get_participant
+
+[---]
+
+participant = get_participant(state, restrict=True)
+response.redirect(participant.path('edit/communities'), code=307)
+
+[---] application/json
